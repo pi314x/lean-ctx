@@ -1,0 +1,527 @@
+=== RUN   TestWorkerPoolRetries/case_0
+--- PASS: TestWorkerPoolRetries/case_0 (0.32s)
+=== RUN   TestHealthReady/case_1
+--- PASS: TestHealthReady/case_1 (0.88s)
+=== RUN   TestBackoffDelay/case_2
+--- PASS: TestBackoffDelay/case_2 (0.32s)
+=== RUN   TestWorkerPoolTimeout/case_3
+--- PASS: TestWorkerPoolTimeout/case_3 (0.89s)
+=== RUN   TestQueuePushPop/case_4
+--- PASS: TestQueuePushPop/case_4 (0.81s)
+=== RUN   TestHealthReady/case_5
+--- PASS: TestHealthReady/case_5 (0.96s)
+=== RUN   TestQueuePriority/case_6
+--- PASS: TestQueuePriority/case_6 (0.74s)
+=== RUN   TestWorkerPoolRetries/case_7
+--- PASS: TestWorkerPoolRetries/case_7 (0.82s)
+=== RUN   TestBackoffDelay/case_8
+--- PASS: TestBackoffDelay/case_8 (0.15s)
+=== RUN   TestSafeCallPanics/case_9
+--- PASS: TestSafeCallPanics/case_9 (0.60s)
+=== RUN   TestBackoffDelay/case_10
+--- PASS: TestBackoffDelay/case_10 (0.66s)
+=== RUN   TestWorkerPoolRetries/case_11
+--- PASS: TestWorkerPoolRetries/case_11 (0.55s)
+=== RUN   TestQueueClose/case_12
+--- PASS: TestQueueClose/case_12 (0.41s)
+=== RUN   TestQueueClose/case_13
+--- PASS: TestQueueClose/case_13 (0.47s)
+=== RUN   TestWorkerPoolTimeout/case_14
+--- PASS: TestWorkerPoolTimeout/case_14 (0.53s)
+=== RUN   TestBackoffDelay/case_15
+--- PASS: TestBackoffDelay/case_15 (0.15s)
+=== RUN   TestBackoffDelay/case_16
+--- PASS: TestBackoffDelay/case_16 (0.52s)
+=== RUN   TestQueuePushPop/case_17
+--- PASS: TestQueuePushPop/case_17 (0.53s)
+=== RUN   TestBackoffDelay/case_18
+--- PASS: TestBackoffDelay/case_18 (0.52s)
+=== RUN   TestQueueClose/case_19
+--- PASS: TestQueueClose/case_19 (0.09s)
+=== RUN   TestQueuePushPop/case_20
+--- PASS: TestQueuePushPop/case_20 (0.53s)
+=== RUN   TestSafeCallPanics/case_21
+--- PASS: TestSafeCallPanics/case_21 (0.95s)
+=== RUN   TestHealthNotFound/case_22
+--- PASS: TestHealthNotFound/case_22 (0.91s)
+=== RUN   TestBackoffCap/case_23
+--- PASS: TestBackoffCap/case_23 (0.23s)
+=== RUN   TestHealthReady/case_24
+--- PASS: TestHealthReady/case_24 (0.40s)
+=== RUN   TestBackoffDelay/case_25
+--- PASS: TestBackoffDelay/case_25 (0.07s)
+=== RUN   TestHealthNotFound/case_26
+--- PASS: TestHealthNotFound/case_26 (0.74s)
+=== RUN   TestSafeCallPanics/case_27
+--- PASS: TestSafeCallPanics/case_27 (0.99s)
+=== RUN   TestWorkerPoolTimeout/case_28
+--- PASS: TestWorkerPoolTimeout/case_28 (0.95s)
+=== RUN   TestBackoffDelay/case_29
+--- PASS: TestBackoffDelay/case_29 (0.19s)
+=== RUN   TestQueuePriority/case_30
+--- PASS: TestQueuePriority/case_30 (0.94s)
+=== RUN   TestQueuePriority/case_31
+--- PASS: TestQueuePriority/case_31 (0.87s)
+=== RUN   TestQueuePriority/case_32
+--- PASS: TestQueuePriority/case_32 (0.66s)
+=== RUN   TestSafeCallPanics/case_33
+--- PASS: TestSafeCallPanics/case_33 (0.99s)
+=== RUN   TestWorkerPoolRetries/case_34
+--- PASS: TestWorkerPoolRetries/case_34 (0.53s)
+=== RUN   TestWorkerPoolTimeout/case_35
+--- PASS: TestWorkerPoolTimeout/case_35 (0.03s)
+=== RUN   TestHealthNotFound/case_36
+--- PASS: TestHealthNotFound/case_36 (0.88s)
+=== RUN   TestBackoffCap/case_37
+--- PASS: TestBackoffCap/case_37 (0.23s)
+=== RUN   TestBackoffDelay/case_38
+--- PASS: TestBackoffDelay/case_38 (0.08s)
+=== RUN   TestWorkerPoolTimeout/case_39
+--- PASS: TestWorkerPoolTimeout/case_39 (0.40s)
+=== RUN   TestBackoffCap/case_40
+--- PASS: TestBackoffCap/case_40 (0.30s)
+=== RUN   TestHealthNotFound/case_41
+--- PASS: TestHealthNotFound/case_41 (0.81s)
+=== RUN   TestSafeCallPanics/case_42
+--- PASS: TestSafeCallPanics/case_42 (0.64s)
+=== RUN   TestWorkerPoolTimeout/case_43
+--- PASS: TestWorkerPoolTimeout/case_43 (0.67s)
+=== RUN   TestBackoffDelay/case_44
+--- PASS: TestBackoffDelay/case_44 (0.54s)
+=== RUN   TestBackoffDelay/case_45
+--- PASS: TestBackoffDelay/case_45 (0.68s)
+=== RUN   TestQueueClose/case_46
+--- PASS: TestQueueClose/case_46 (0.76s)
+=== RUN   TestQueuePriority/case_47
+--- PASS: TestQueuePriority/case_47 (0.55s)
+=== RUN   TestSafeCallPanics/case_48
+--- PASS: TestSafeCallPanics/case_48 (0.54s)
+=== RUN   TestWorkerPoolRetries/case_49
+--- PASS: TestWorkerPoolRetries/case_49 (0.38s)
+=== RUN   TestSafeCallPanics/case_50
+--- PASS: TestSafeCallPanics/case_50 (0.54s)
+=== RUN   TestHealthReady/case_51
+--- PASS: TestHealthReady/case_51 (0.90s)
+=== RUN   TestBackoffDelay/case_52
+--- PASS: TestBackoffDelay/case_52 (0.71s)
+=== RUN   TestHealthNotFound/case_53
+--- PASS: TestHealthNotFound/case_53 (0.93s)
+=== RUN   TestHealthNotFound/case_54
+--- PASS: TestHealthNotFound/case_54 (0.98s)
+=== RUN   TestSafeCallPanics/case_55
+--- PASS: TestSafeCallPanics/case_55 (0.48s)
+=== RUN   TestWorkerPoolTimeout/case_56
+--- PASS: TestWorkerPoolTimeout/case_56 (0.38s)
+=== RUN   TestQueueClose/case_57
+--- PASS: TestQueueClose/case_57 (0.72s)
+=== RUN   TestBackoffCap/case_58
+--- PASS: TestBackoffCap/case_58 (0.37s)
+=== RUN   TestQueuePriority/case_59
+--- PASS: TestQueuePriority/case_59 (0.47s)
+=== RUN   TestQueuePushPop/case_60
+--- PASS: TestQueuePushPop/case_60 (0.34s)
+=== RUN   TestWorkerPoolTimeout/case_61
+--- PASS: TestWorkerPoolTimeout/case_61 (0.33s)
+=== RUN   TestHealthReady/case_62
+--- PASS: TestHealthReady/case_62 (0.77s)
+=== RUN   TestBackoffCap/case_63
+--- PASS: TestBackoffCap/case_63 (0.12s)
+=== RUN   TestSafeCallPanics/case_64
+--- PASS: TestSafeCallPanics/case_64 (0.78s)
+=== RUN   TestSafeCallPanics/case_65
+--- PASS: TestSafeCallPanics/case_65 (0.79s)
+=== RUN   TestWorkerPoolTimeout/case_66
+--- PASS: TestWorkerPoolTimeout/case_66 (0.13s)
+=== RUN   TestWorkerPoolTimeout/case_67
+--- PASS: TestWorkerPoolTimeout/case_67 (0.98s)
+=== RUN   TestQueuePushPop/case_68
+--- PASS: TestQueuePushPop/case_68 (0.11s)
+=== RUN   TestWorkerPoolTimeout/case_69
+--- PASS: TestWorkerPoolTimeout/case_69 (0.47s)
+=== RUN   TestBackoffCap/case_70
+--- PASS: TestBackoffCap/case_70 (0.01s)
+=== RUN   TestBackoffDelay/case_71
+--- PASS: TestBackoffDelay/case_71 (0.93s)
+=== RUN   TestHealthReady/case_72
+--- PASS: TestHealthReady/case_72 (0.88s)
+=== RUN   TestBackoffDelay/case_73
+--- PASS: TestBackoffDelay/case_73 (0.34s)
+=== RUN   TestQueuePushPop/case_74
+--- PASS: TestQueuePushPop/case_74 (0.22s)
+=== RUN   TestWorkerPoolTimeout/case_75
+--- PASS: TestWorkerPoolTimeout/case_75 (0.03s)
+=== RUN   TestBackoffCap/case_76
+--- PASS: TestBackoffCap/case_76 (0.91s)
+=== RUN   TestWorkerPoolTimeout/case_77
+--- PASS: TestWorkerPoolTimeout/case_77 (0.55s)
+=== RUN   TestQueuePushPop/case_78
+--- PASS: TestQueuePushPop/case_78 (0.46s)
+=== RUN   TestHealthReady/case_79
+--- PASS: TestHealthReady/case_79 (0.52s)
+=== RUN   TestHealthReady/case_80
+--- PASS: TestHealthReady/case_80 (0.14s)
+=== RUN   TestQueuePushPop/case_81
+--- PASS: TestQueuePushPop/case_81 (0.49s)
+=== RUN   TestBackoffCap/case_82
+--- PASS: TestBackoffCap/case_82 (0.49s)
+=== RUN   TestHealthReady/case_83
+--- PASS: TestHealthReady/case_83 (0.90s)
+=== RUN   TestHealthNotFound/case_84
+--- PASS: TestHealthNotFound/case_84 (0.46s)
+=== RUN   TestQueueClose/case_85
+--- PASS: TestQueueClose/case_85 (0.13s)
+=== RUN   TestQueuePriority/case_86
+--- PASS: TestQueuePriority/case_86 (0.23s)
+=== RUN   TestWorkerPoolTimeout/case_87
+--- PASS: TestWorkerPoolTimeout/case_87 (0.98s)
+=== RUN   TestSafeCallPanics/case_88
+--- PASS: TestSafeCallPanics/case_88 (0.00s)
+=== RUN   TestHealthNotFound/case_89
+--- PASS: TestHealthNotFound/case_89 (0.03s)
+=== RUN   TestWorkerPoolRetries/case_90
+--- PASS: TestWorkerPoolRetries/case_90 (0.88s)
+=== RUN   TestBackoffCap/case_91
+--- PASS: TestBackoffCap/case_91 (0.83s)
+=== RUN   TestBackoffCap/case_92
+--- PASS: TestBackoffCap/case_92 (0.19s)
+=== RUN   TestWorkerPoolTimeout/case_93
+--- PASS: TestWorkerPoolTimeout/case_93 (0.65s)
+=== RUN   TestQueuePushPop/case_94
+--- PASS: TestQueuePushPop/case_94 (0.29s)
+=== RUN   TestSafeCallPanics/case_95
+--- PASS: TestSafeCallPanics/case_95 (0.66s)
+=== RUN   TestSafeCallPanics/case_96
+--- PASS: TestSafeCallPanics/case_96 (0.73s)
+=== RUN   TestBackoffCap/case_97
+--- PASS: TestBackoffCap/case_97 (0.92s)
+=== RUN   TestWorkerPoolTimeout/case_98
+--- PASS: TestWorkerPoolTimeout/case_98 (0.63s)
+=== RUN   TestWorkerPoolTimeout/case_99
+--- PASS: TestWorkerPoolTimeout/case_99 (0.36s)
+=== RUN   TestSafeCallPanics/case_100
+--- PASS: TestSafeCallPanics/case_100 (0.55s)
+=== RUN   TestWorkerPoolRetries/case_101
+--- PASS: TestWorkerPoolRetries/case_101 (0.51s)
+=== RUN   TestQueueClose/case_102
+--- PASS: TestQueueClose/case_102 (0.54s)
+=== RUN   TestHealthNotFound/case_103
+--- PASS: TestHealthNotFound/case_103 (0.44s)
+=== RUN   TestBackoffCap/case_104
+--- PASS: TestBackoffCap/case_104 (0.64s)
+=== RUN   TestSafeCallPanics/case_105
+--- PASS: TestSafeCallPanics/case_105 (0.79s)
+=== RUN   TestHealthReady/case_106
+--- PASS: TestHealthReady/case_106 (0.01s)
+=== RUN   TestBackoffDelay/case_107
+--- PASS: TestBackoffDelay/case_107 (0.30s)
+=== RUN   TestBackoffCap/case_108
+--- PASS: TestBackoffCap/case_108 (0.79s)
+=== RUN   TestSafeCallPanics/case_109
+--- PASS: TestSafeCallPanics/case_109 (0.98s)
+=== RUN   TestWorkerPoolRetries/case_110
+--- PASS: TestWorkerPoolRetries/case_110 (0.55s)
+=== RUN   TestQueueClose/case_111
+--- PASS: TestQueueClose/case_111 (0.50s)
+=== RUN   TestWorkerPoolRetries/case_112
+--- PASS: TestWorkerPoolRetries/case_112 (0.86s)
+=== RUN   TestSafeCallPanics/case_113
+--- PASS: TestSafeCallPanics/case_113 (0.92s)
+=== RUN   TestHealthReady/case_114
+--- PASS: TestHealthReady/case_114 (0.23s)
+=== RUN   TestQueueClose/case_115
+--- PASS: TestQueueClose/case_115 (0.59s)
+=== RUN   TestWorkerPoolRetries/case_116
+--- PASS: TestWorkerPoolRetries/case_116 (0.68s)
+=== RUN   TestQueuePriority/case_117
+--- PASS: TestQueuePriority/case_117 (0.49s)
+=== RUN   TestQueuePushPop/case_118
+--- PASS: TestQueuePushPop/case_118 (0.42s)
+=== RUN   TestBackoffCap/case_119
+--- PASS: TestBackoffCap/case_119 (0.31s)
+=== RUN   TestBackoffDelay/case_120
+--- PASS: TestBackoffDelay/case_120 (0.25s)
+=== RUN   TestQueueClose/case_121
+--- PASS: TestQueueClose/case_121 (0.66s)
+=== RUN   TestHealthReady/case_122
+--- PASS: TestHealthReady/case_122 (0.95s)
+=== RUN   TestQueueClose/case_123
+--- PASS: TestQueueClose/case_123 (0.87s)
+=== RUN   TestWorkerPoolTimeout/case_124
+--- PASS: TestWorkerPoolTimeout/case_124 (0.58s)
+=== RUN   TestBackoffDelay/case_125
+--- PASS: TestBackoffDelay/case_125 (0.76s)
+=== RUN   TestBackoffCap/case_126
+--- PASS: TestBackoffCap/case_126 (0.69s)
+=== RUN   TestHealthNotFound/case_127
+--- PASS: TestHealthNotFound/case_127 (0.88s)
+=== RUN   TestWorkerPoolTimeout/case_128
+--- PASS: TestWorkerPoolTimeout/case_128 (0.89s)
+=== RUN   TestSafeCallPanics/case_129
+--- PASS: TestSafeCallPanics/case_129 (0.84s)
+=== RUN   TestWorkerPoolRetries/case_130
+--- PASS: TestWorkerPoolRetries/case_130 (0.73s)
+=== RUN   TestQueuePushPop/case_131
+--- PASS: TestQueuePushPop/case_131 (0.47s)
+=== RUN   TestHealthReady/case_132
+--- PASS: TestHealthReady/case_132 (0.76s)
+=== RUN   TestBackoffCap/case_133
+--- PASS: TestBackoffCap/case_133 (0.29s)
+=== RUN   TestBackoffCap/case_134
+--- PASS: TestBackoffCap/case_134 (0.41s)
+=== RUN   TestBackoffCap/case_135
+--- PASS: TestBackoffCap/case_135 (0.96s)
+=== RUN   TestHealthReady/case_136
+--- PASS: TestHealthReady/case_136 (0.33s)
+=== RUN   TestBackoffDelay/case_137
+--- PASS: TestBackoffDelay/case_137 (0.31s)
+=== RUN   TestBackoffDelay/case_138
+--- PASS: TestBackoffDelay/case_138 (0.31s)
+=== RUN   TestWorkerPoolTimeout/case_139
+--- PASS: TestWorkerPoolTimeout/case_139 (0.25s)
+=== RUN   TestWorkerPoolTimeout/case_140
+--- PASS: TestWorkerPoolTimeout/case_140 (0.27s)
+=== RUN   TestHealthReady/case_141
+--- PASS: TestHealthReady/case_141 (0.37s)
+=== RUN   TestBackoffDelay/case_142
+--- PASS: TestBackoffDelay/case_142 (0.94s)
+=== RUN   TestQueuePriority/case_143
+--- PASS: TestQueuePriority/case_143 (0.55s)
+=== RUN   TestBackoffDelay/case_144
+--- PASS: TestBackoffDelay/case_144 (0.47s)
+=== RUN   TestWorkerPoolRetries/case_145
+--- PASS: TestWorkerPoolRetries/case_145 (0.20s)
+=== RUN   TestQueuePriority/case_146
+--- PASS: TestQueuePriority/case_146 (0.75s)
+=== RUN   TestBackoffCap/case_147
+--- PASS: TestBackoffCap/case_147 (0.80s)
+=== RUN   TestBackoffCap/case_148
+--- PASS: TestBackoffCap/case_148 (0.59s)
+=== RUN   TestHealthNotFound/case_149
+--- PASS: TestHealthNotFound/case_149 (0.59s)
+=== RUN   TestBackoffCap/case_150
+--- PASS: TestBackoffCap/case_150 (0.00s)
+=== RUN   TestSafeCallPanics/case_151
+--- PASS: TestSafeCallPanics/case_151 (0.73s)
+=== RUN   TestWorkerPoolTimeout/case_152
+--- PASS: TestWorkerPoolTimeout/case_152 (0.94s)
+=== RUN   TestWorkerPoolRetries/case_153
+--- PASS: TestWorkerPoolRetries/case_153 (0.03s)
+=== RUN   TestBackoffDelay/case_154
+--- PASS: TestBackoffDelay/case_154 (0.95s)
+=== RUN   TestBackoffDelay/case_155
+--- PASS: TestBackoffDelay/case_155 (0.63s)
+=== RUN   TestHealthNotFound/case_156
+--- PASS: TestHealthNotFound/case_156 (0.39s)
+=== RUN   TestQueuePriority/case_157
+--- PASS: TestQueuePriority/case_157 (0.84s)
+=== RUN   TestQueueClose/case_158
+--- PASS: TestQueueClose/case_158 (0.19s)
+=== RUN   TestQueuePushPop/case_159
+--- PASS: TestQueuePushPop/case_159 (0.12s)
+=== RUN   TestQueuePushPop/case_160
+--- PASS: TestQueuePushPop/case_160 (0.26s)
+=== RUN   TestQueueClose/case_161
+--- PASS: TestQueueClose/case_161 (0.59s)
+=== RUN   TestHealthNotFound/case_162
+--- PASS: TestHealthNotFound/case_162 (0.15s)
+=== RUN   TestSafeCallPanics/case_163
+--- PASS: TestSafeCallPanics/case_163 (0.74s)
+=== RUN   TestQueueClose/case_164
+--- PASS: TestQueueClose/case_164 (0.56s)
+=== RUN   TestWorkerPoolTimeout/case_165
+--- PASS: TestWorkerPoolTimeout/case_165 (0.59s)
+=== RUN   TestHealthNotFound/case_166
+--- PASS: TestHealthNotFound/case_166 (0.39s)
+=== RUN   TestBackoffDelay/case_167
+--- PASS: TestBackoffDelay/case_167 (0.29s)
+=== RUN   TestWorkerPoolRetries/case_168
+--- PASS: TestWorkerPoolRetries/case_168 (0.57s)
+=== RUN   TestWorkerPoolTimeout/case_169
+--- PASS: TestWorkerPoolTimeout/case_169 (0.62s)
+=== RUN   TestHealthReady/case_170
+--- PASS: TestHealthReady/case_170 (0.82s)
+=== RUN   TestWorkerPoolTimeout/case_171
+--- PASS: TestWorkerPoolTimeout/case_171 (0.50s)
+=== RUN   TestQueuePriority/case_172
+--- PASS: TestQueuePriority/case_172 (0.12s)
+=== RUN   TestQueuePriority/case_173
+--- PASS: TestQueuePriority/case_173 (0.24s)
+=== RUN   TestBackoffDelay/case_174
+--- PASS: TestBackoffDelay/case_174 (0.75s)
+=== RUN   TestSafeCallPanics/case_175
+--- PASS: TestSafeCallPanics/case_175 (0.74s)
+=== RUN   TestBackoffCap/case_176
+--- PASS: TestBackoffCap/case_176 (0.96s)
+=== RUN   TestQueuePushPop/case_177
+--- PASS: TestQueuePushPop/case_177 (0.98s)
+=== RUN   TestQueuePriority/case_178
+--- PASS: TestQueuePriority/case_178 (0.97s)
+=== RUN   TestWorkerPoolTimeout/case_179
+--- PASS: TestWorkerPoolTimeout/case_179 (0.31s)
+=== RUN   TestBackoffCap/case_180
+--- PASS: TestBackoffCap/case_180 (0.59s)
+=== RUN   TestWorkerPoolDeadLetters
+    worker_test.go:88: expected 1 dead letter, got 0
+--- FAIL: TestWorkerPoolDeadLetters (0.21s)
+=== RUN   TestQueueClose/case_181
+--- PASS: TestQueueClose/case_181 (0.24s)
+=== RUN   TestHealthReady/case_182
+--- PASS: TestHealthReady/case_182 (0.96s)
+=== RUN   TestHealthNotFound/case_183
+--- PASS: TestHealthNotFound/case_183 (0.18s)
+=== RUN   TestHealthNotFound/case_184
+--- PASS: TestHealthNotFound/case_184 (0.91s)
+=== RUN   TestQueueClose/case_185
+--- PASS: TestQueueClose/case_185 (0.87s)
+=== RUN   TestWorkerPoolRetries/case_186
+--- PASS: TestWorkerPoolRetries/case_186 (0.29s)
+=== RUN   TestQueuePriority/case_187
+--- PASS: TestQueuePriority/case_187 (0.87s)
+=== RUN   TestBackoffDelay/case_188
+--- PASS: TestBackoffDelay/case_188 (0.78s)
+=== RUN   TestWorkerPoolRetries/case_189
+--- PASS: TestWorkerPoolRetries/case_189 (0.67s)
+=== RUN   TestQueuePriority/case_190
+--- PASS: TestQueuePriority/case_190 (0.18s)
+=== RUN   TestHealthReady/case_191
+--- PASS: TestHealthReady/case_191 (0.74s)
+=== RUN   TestSafeCallPanics/case_192
+--- PASS: TestSafeCallPanics/case_192 (0.47s)
+=== RUN   TestQueueClose/case_193
+--- PASS: TestQueueClose/case_193 (0.86s)
+=== RUN   TestQueuePriority/case_194
+--- PASS: TestQueuePriority/case_194 (0.75s)
+=== RUN   TestWorkerPoolRetries/case_195
+--- PASS: TestWorkerPoolRetries/case_195 (0.29s)
+=== RUN   TestQueuePriority/case_196
+--- PASS: TestQueuePriority/case_196 (0.85s)
+=== RUN   TestBackoffCap/case_197
+--- PASS: TestBackoffCap/case_197 (0.91s)
+=== RUN   TestQueueClose/case_198
+--- PASS: TestQueueClose/case_198 (0.34s)
+=== RUN   TestWorkerPoolTimeout/case_199
+--- PASS: TestWorkerPoolTimeout/case_199 (0.68s)
+=== RUN   TestQueuePushPop/case_200
+--- PASS: TestQueuePushPop/case_200 (0.31s)
+=== RUN   TestHealthNotFound/case_201
+--- PASS: TestHealthNotFound/case_201 (0.52s)
+=== RUN   TestWorkerPoolRetries/case_202
+--- PASS: TestWorkerPoolRetries/case_202 (0.35s)
+=== RUN   TestWorkerPoolTimeout/case_203
+--- PASS: TestWorkerPoolTimeout/case_203 (0.83s)
+=== RUN   TestQueuePushPop/case_204
+--- PASS: TestQueuePushPop/case_204 (0.84s)
+=== RUN   TestHealthNotFound/case_205
+--- PASS: TestHealthNotFound/case_205 (0.78s)
+=== RUN   TestQueueClose/case_206
+--- PASS: TestQueueClose/case_206 (0.23s)
+=== RUN   TestWorkerPoolTimeout/case_207
+--- PASS: TestWorkerPoolTimeout/case_207 (0.82s)
+=== RUN   TestWorkerPoolTimeout/case_208
+--- PASS: TestWorkerPoolTimeout/case_208 (0.24s)
+=== RUN   TestQueuePriority/case_209
+--- PASS: TestQueuePriority/case_209 (0.48s)
+=== RUN   TestSafeCallPanics/case_210
+--- PASS: TestSafeCallPanics/case_210 (0.03s)
+=== RUN   TestQueuePushPop/case_211
+--- PASS: TestQueuePushPop/case_211 (0.84s)
+=== RUN   TestBackoffCap/case_212
+--- PASS: TestBackoffCap/case_212 (0.30s)
+=== RUN   TestBackoffCap/case_213
+--- PASS: TestBackoffCap/case_213 (0.14s)
+=== RUN   TestQueuePriority/case_214
+--- PASS: TestQueuePriority/case_214 (0.73s)
+=== RUN   TestQueuePushPop/case_215
+--- PASS: TestQueuePushPop/case_215 (0.11s)
+=== RUN   TestHealthNotFound/case_216
+--- PASS: TestHealthNotFound/case_216 (0.99s)
+=== RUN   TestQueueClose/case_217
+--- PASS: TestQueueClose/case_217 (0.83s)
+=== RUN   TestQueueClose/case_218
+--- PASS: TestQueueClose/case_218 (0.23s)
+=== RUN   TestWorkerPoolTimeout/case_219
+--- PASS: TestWorkerPoolTimeout/case_219 (0.58s)
+=== RUN   TestHealthNotFound/case_220
+--- PASS: TestHealthNotFound/case_220 (0.14s)
+=== RUN   TestBackoffCap/case_221
+--- PASS: TestBackoffCap/case_221 (0.69s)
+=== RUN   TestBackoffDelay/case_222
+--- PASS: TestBackoffDelay/case_222 (0.37s)
+=== RUN   TestQueuePushPop/case_223
+--- PASS: TestQueuePushPop/case_223 (0.09s)
+=== RUN   TestBackoffDelay/case_224
+--- PASS: TestBackoffDelay/case_224 (0.20s)
+=== RUN   TestWorkerPoolTimeout/case_225
+--- PASS: TestWorkerPoolTimeout/case_225 (0.87s)
+=== RUN   TestWorkerPoolTimeout/case_226
+--- PASS: TestWorkerPoolTimeout/case_226 (0.31s)
+=== RUN   TestSafeCallPanics/case_227
+--- PASS: TestSafeCallPanics/case_227 (0.33s)
+=== RUN   TestBackoffDelay/case_228
+--- PASS: TestBackoffDelay/case_228 (0.20s)
+=== RUN   TestHealthNotFound/case_229
+--- PASS: TestHealthNotFound/case_229 (0.27s)
+=== RUN   TestBackoffDelay/case_230
+--- PASS: TestBackoffDelay/case_230 (0.84s)
+=== RUN   TestQueueClose/case_231
+--- PASS: TestQueueClose/case_231 (0.70s)
+=== RUN   TestQueueClose/case_232
+--- PASS: TestQueueClose/case_232 (0.64s)
+=== RUN   TestQueuePriority/case_233
+--- PASS: TestQueuePriority/case_233 (0.45s)
+=== RUN   TestBackoffDelay/case_234
+--- PASS: TestBackoffDelay/case_234 (0.50s)
+=== RUN   TestBackoffDelay/case_235
+--- PASS: TestBackoffDelay/case_235 (0.58s)
+=== RUN   TestQueuePriority/case_236
+--- PASS: TestQueuePriority/case_236 (0.05s)
+=== RUN   TestQueuePriority/case_237
+--- PASS: TestQueuePriority/case_237 (0.44s)
+=== RUN   TestWorkerPoolRetries/case_238
+--- PASS: TestWorkerPoolRetries/case_238 (0.74s)
+=== RUN   TestWorkerPoolTimeout/case_239
+--- PASS: TestWorkerPoolTimeout/case_239 (0.65s)
+=== RUN   TestHealthReady/case_240
+--- PASS: TestHealthReady/case_240 (0.74s)
+=== RUN   TestWorkerPoolRetries/case_241
+--- PASS: TestWorkerPoolRetries/case_241 (0.53s)
+=== RUN   TestHealthNotFound/case_242
+--- PASS: TestHealthNotFound/case_242 (0.66s)
+=== RUN   TestSafeCallPanics/case_243
+--- PASS: TestSafeCallPanics/case_243 (0.11s)
+=== RUN   TestWorkerPoolTimeout/case_244
+--- PASS: TestWorkerPoolTimeout/case_244 (0.35s)
+=== RUN   TestHealthReady/case_245
+--- PASS: TestHealthReady/case_245 (0.77s)
+=== RUN   TestQueuePriority/case_246
+--- PASS: TestQueuePriority/case_246 (0.18s)
+=== RUN   TestQueuePushPop/case_247
+--- PASS: TestQueuePushPop/case_247 (0.58s)
+=== RUN   TestQueueClose/case_248
+--- PASS: TestQueueClose/case_248 (0.13s)
+=== RUN   TestBackoffCap/case_249
+--- PASS: TestBackoffCap/case_249 (0.95s)
+=== RUN   TestHealthReady/case_250
+--- PASS: TestHealthReady/case_250 (0.48s)
+=== RUN   TestWorkerPoolTimeout/case_251
+--- PASS: TestWorkerPoolTimeout/case_251 (0.82s)
+=== RUN   TestWorkerPoolRetries/case_252
+--- PASS: TestWorkerPoolRetries/case_252 (0.63s)
+=== RUN   TestHealthNotFound/case_253
+--- PASS: TestHealthNotFound/case_253 (0.58s)
+=== RUN   TestBackoffCap/case_254
+--- PASS: TestBackoffCap/case_254 (0.33s)
+=== RUN   TestQueuePriority/case_255
+--- PASS: TestQueuePriority/case_255 (0.48s)
+=== RUN   TestBackoffCap/case_256
+--- PASS: TestBackoffCap/case_256 (0.65s)
+=== RUN   TestQueuePriority/case_257
+--- PASS: TestQueuePriority/case_257 (0.43s)
+=== RUN   TestWorkerPoolRetries/case_258
+--- PASS: TestWorkerPoolRetries/case_258 (0.27s)
+=== RUN   TestSafeCallPanics/case_259
+--- PASS: TestSafeCallPanics/case_259 (0.26s)
+FAIL
+FAIL	github.com/shipyard/dispatcher	3.412s
+ok  	github.com/shipyard/dispatcher/internal/clock	0.011s
+FAIL

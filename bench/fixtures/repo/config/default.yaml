@@ -1,0 +1,38 @@
+api:
+  port: 8080
+  corsOrigins:
+    - https://shop.example.com
+  rateLimit:
+    perSecond: 20
+    burst: 40
+
+auth:
+  tokenLifetimeSec: 900
+  clockToleranceSec: 30
+  session:
+    idleTimeoutMin: 30
+    absoluteTimeoutHours: 12
+    maxPerUser: 5
+
+database:
+  pool:
+    min: 2
+    max: 20
+    acquireTimeoutMs: 5000
+    idleTimeoutMs: 30000
+
+shipping:
+  DE:
+    baseFee: 490
+    perKgFee: 100
+    freeAbove: 5000
+  FR:
+    baseFee: 690
+    perKgFee: 120
+
+dispatcher:
+  workers: 8
+  maxAttempts: 6
+  backoff:
+    baseMs: 200
+    maxMs: 30000

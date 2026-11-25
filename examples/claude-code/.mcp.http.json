@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lean-context": {
+      "type": "http",
+      "url": "http://127.0.0.1:3838/mcp",
+      "headers": { "Authorization": "Bearer ${LEAN_CONTEXT_TOKEN}" }
+    }
+  }
+}

@@ -1,0 +1,729 @@
+> shipyard@1.0.0 build
+> turbo run build
+
+• Packages in scope: @shipyard/api, @shipyard/web, @shipyard/shared, @shipyard/ui
+• Running build in 4 packages
+
+@shipyard/ui:build: transpiling (337) inventory/index.tsx
+@shipyard/web:build: transpiling (644) auth/view.tsx
+@shipyard/shared:build: transpiling (855) geo/view.tsx
+@shipyard/web:build: computing gzip size (499) geo/view.tsx
+@shipyard/ui:build: transpiling (263) notify/utils.tsx
+@shipyard/ui:build: transforming (444) notify/utils.tsx
+@shipyard/shared:build: transpiling (22) billing/view.tsx
+@shipyard/ui:build: computing gzip size (34) http/index.tsx
+@shipyard/ui:build: rendering chunks (386) inventory/index.tsx
+@shipyard/shared:build: rendering chunks (473) geo/utils.tsx
+@shipyard/web:build: rendering chunks (276) billing/utils.tsx
+@shipyard/shared:build: transpiling (549) orders/utils.tsx
+@shipyard/web:build: transpiling (768) auth/utils.tsx
+@shipyard/shared:build: transpiling (151) store/view.tsx
+@shipyard/web:build: computing gzip size (303) pricing/types.tsx
+@shipyard/shared:build: transforming (218) dispatch/types.tsx
+@shipyard/ui:build: transforming (715) db/types.tsx
+@shipyard/web:build: transforming (693) http/index.tsx
+@shipyard/web:build: computing gzip size (197) notify/view.tsx
+@shipyard/ui:build: computing gzip size (261) http/index.tsx
+@shipyard/web:build: transpiling (521) dispatch/index.tsx
+@shipyard/shared:build: rendering chunks (787) geo/index.tsx
+@shipyard/web:build: computing gzip size (708) orders/types.tsx
+@shipyard/web:build: transforming (116) auth/utils.tsx
+@shipyard/shared:build: rendering chunks (289) geo/index.tsx
+@shipyard/web:build: computing gzip size (370) notify/utils.tsx
+@shipyard/shared:build: transforming (551) auth/index.tsx
+@shipyard/shared:build: transforming (389) db/index.tsx
+@shipyard/web:build: transpiling (924) store/view.tsx
+@shipyard/web:build: transpiling (537) geo/types.tsx
+@shipyard/ui:build: transforming (427) db/types.tsx
+@shipyard/web:build: rendering chunks (523) db/view.tsx
+@shipyard/web:build: transforming (382) pricing/index.tsx
+@shipyard/shared:build: transforming (467) util/utils.tsx
+@shipyard/ui:build: transpiling (719) geo/index.tsx
+@shipyard/shared:build: transforming (754) orders/index.tsx
+@shipyard/ui:build: transpiling (324) inventory/view.tsx
+@shipyard/ui:build: transforming (5) dispatch/utils.tsx
+@shipyard/ui:build: computing gzip size (484) pricing/index.tsx
+@shipyard/shared:build: computing gzip size (536) geo/index.tsx
+@shipyard/web:build: transpiling (507) notify/index.tsx
+@shipyard/shared:build: transpiling (490) notify/index.tsx
+@shipyard/ui:build: rendering chunks (856) geo/utils.tsx
+@shipyard/ui:build: transforming (528) billing/view.tsx
+@shipyard/web:build: computing gzip size (822) notify/types.tsx
+@shipyard/ui:build: computing gzip size (138) pricing/utils.tsx
+@shipyard/web:build: transforming (110) notify/types.tsx
+@shipyard/shared:build: rendering chunks (730) db/utils.tsx
+@shipyard/shared:build: transpiling (327) dispatch/utils.tsx
+@shipyard/shared:build: computing gzip size (146) inventory/utils.tsx
+@shipyard/web:build: transforming (231) pricing/types.tsx
+@shipyard/shared:build: transpiling (811) dispatch/utils.tsx
+@shipyard/web:build: transforming (912) auth/utils.tsx
+@shipyard/ui:build: transpiling (429) db/index.tsx
+@shipyard/web:build: transforming (231) inventory/types.tsx
+@shipyard/web:build: transforming (751) auth/types.tsx
+@shipyard/web:build: transpiling (970) http/utils.tsx
+@shipyard/ui:build: transpiling (719) billing/view.tsx
+@shipyard/ui:build: transforming (458) auth/types.tsx
+@shipyard/web:build: computing gzip size (965) auth/utils.tsx
+@shipyard/shared:build: transpiling (786) billing/types.tsx
+@shipyard/shared:build: transforming (399) auth/types.tsx
+@shipyard/web:build: computing gzip size (177) pricing/view.tsx
+@shipyard/ui:build: rendering chunks (414) store/utils.tsx
+@shipyard/ui:build: computing gzip size (870) store/view.tsx
+@shipyard/ui:build: computing gzip size (453) db/view.tsx
+@shipyard/web:build: transpiling (158) auth/index.tsx
+@shipyard/ui:build: computing gzip size (520) http/utils.tsx
+@shipyard/ui:build: transforming (991) inventory/index.tsx
+@shipyard/web:build: computing gzip size (717) billing/utils.tsx
+@shipyard/web:build: transpiling (535) auth/index.tsx
+@shipyard/web:build: transforming (81) dispatch/utils.tsx
+@shipyard/shared:build: rendering chunks (612) db/types.tsx
+@shipyard/web:build: computing gzip size (949) http/types.tsx
+@shipyard/ui:build: transforming (681) store/view.tsx
+@shipyard/ui:build: computing gzip size (196) notify/index.tsx
+@shipyard/ui:build: rendering chunks (74) util/utils.tsx
+@shipyard/ui:build: rendering chunks (660) auth/types.tsx
+@shipyard/ui:build: transpiling (115) dispatch/utils.tsx
+@shipyard/ui:build: transforming (50) inventory/utils.tsx
+@shipyard/shared:build: rendering chunks (970) inventory/view.tsx
+@shipyard/shared:build: rendering chunks (987) util/utils.tsx
+@shipyard/shared:build: computing gzip size (748) store/utils.tsx
+@shipyard/ui:build: computing gzip size (564) auth/utils.tsx
+@shipyard/shared:build: rendering chunks (269) geo/types.tsx
+@shipyard/web:build: rendering chunks (204) auth/utils.tsx
+@shipyard/shared:build: computing gzip size (220) inventory/types.tsx
+@shipyard/web:build: computing gzip size (874) auth/index.tsx
+@shipyard/ui:build: transpiling (417) http/types.tsx
+@shipyard/ui:build: transpiling (829) store/index.tsx
+@shipyard/ui:build: rendering chunks (867) util/utils.tsx
+@shipyard/shared:build: transforming (583) auth/view.tsx
+@shipyard/shared:build: computing gzip size (849) auth/view.tsx
+@shipyard/web:build: computing gzip size (702) geo/utils.tsx
+@shipyard/ui:build: rendering chunks (970) billing/utils.tsx
+@shipyard/web:build: rendering chunks (5) inventory/view.tsx
+@shipyard/ui:build: computing gzip size (498) dispatch/index.tsx
+@shipyard/shared:build: rendering chunks (929) orders/types.tsx
+@shipyard/ui:build: transforming (711) inventory/types.tsx
+@shipyard/ui:build: rendering chunks (178) util/view.tsx
+@shipyard/shared:build: transforming (426) notify/utils.tsx
+@shipyard/ui:build: computing gzip size (803) http/types.tsx
+@shipyard/ui:build: rendering chunks (37) geo/utils.tsx
+@shipyard/ui:build: computing gzip size (696) http/index.tsx
+@shipyard/shared:build: transforming (542) billing/index.tsx
+@shipyard/shared:build: transforming (319) store/types.tsx
+@shipyard/web:build: transpiling (759) store/view.tsx
+@shipyard/ui:build: computing gzip size (408) db/utils.tsx
+@shipyard/web:build: transpiling (962) inventory/index.tsx
+@shipyard/web:build: computing gzip size (117) dispatch/index.tsx
+@shipyard/ui:build: computing gzip size (430) http/utils.tsx
+@shipyard/web:build: computing gzip size (514) billing/index.tsx
+@shipyard/shared:build: rendering chunks (57) billing/view.tsx
+@shipyard/shared:build: transpiling (679) inventory/types.tsx
+@shipyard/ui:build: transpiling (164) http/utils.tsx
+@shipyard/web:build: transforming (988) inventory/view.tsx
+@shipyard/shared:build: transpiling (945) dispatch/types.tsx
+@shipyard/ui:build: transpiling (900) orders/utils.tsx
+@shipyard/ui:build: computing gzip size (621) geo/utils.tsx
+@shipyard/web:build: computing gzip size (760) pricing/view.tsx
+@shipyard/web:build: transforming (458) store/types.tsx
+@shipyard/web:build: transforming (280) auth/types.tsx
+@shipyard/shared:build: computing gzip size (690) billing/utils.tsx
+@shipyard/shared:build: computing gzip size (842) notify/utils.tsx
+@shipyard/web:build: transpiling (971) db/utils.tsx
+@shipyard/web:build: rendering chunks (973) store/index.tsx
+@shipyard/ui:build: transforming (812) orders/index.tsx
+@shipyard/shared:build: transpiling (266) db/utils.tsx
+@shipyard/shared:build: transforming (974) dispatch/index.tsx
+@shipyard/shared:build: computing gzip size (905) util/view.tsx
+@shipyard/web:build: transforming (288) billing/index.tsx
+@shipyard/shared:build: transforming (357) inventory/utils.tsx
+@shipyard/web:build: transforming (14) billing/types.tsx
+@shipyard/web:build: rendering chunks (863) dispatch/view.tsx
+@shipyard/web:build: rendering chunks (202) db/types.tsx
+@shipyard/shared:build: computing gzip size (379) orders/utils.tsx
+@shipyard/shared:build: transforming (306) store/index.tsx
+@shipyard/shared:build: rendering chunks (85) geo/index.tsx
+@shipyard/ui:build: computing gzip size (987) geo/utils.tsx
+@shipyard/ui:build: transpiling (533) util/view.tsx
+@shipyard/shared:build: transforming (731) geo/types.tsx
+@shipyard/ui:build: computing gzip size (852) db/index.tsx
+@shipyard/ui:build: transforming (664) notify/types.tsx
+@shipyard/ui:build: rendering chunks (684) store/view.tsx
+@shipyard/web:build: rendering chunks (330) http/view.tsx
+@shipyard/ui:build: rendering chunks (213) store/index.tsx
+@shipyard/ui:build: computing gzip size (364) notify/types.tsx
+@shipyard/web:build: transpiling (99) notify/index.tsx
+@shipyard/ui:build: transpiling (431) db/types.tsx
+@shipyard/ui:build: transforming (199) db/utils.tsx
+@shipyard/web:build: computing gzip size (234) dispatch/utils.tsx
+@shipyard/web:build: computing gzip size (509) notify/utils.tsx
+@shipyard/web:build: transpiling (83) orders/utils.tsx
+@shipyard/shared:build: computing gzip size (558) billing/view.tsx
+@shipyard/web:build: transpiling (381) http/index.tsx
+@shipyard/web:build: transforming (98) inventory/index.tsx
+@shipyard/ui:build: transforming (968) orders/view.tsx
+@shipyard/ui:build: computing gzip size (603) store/index.tsx
+@shipyard/ui:build: transforming (163) notify/index.tsx
+@shipyard/ui:build: computing gzip size (282) orders/utils.tsx
+@shipyard/shared:build: transpiling (839) http/view.tsx
+@shipyard/web:build: transforming (416) inventory/index.tsx
+@shipyard/shared:build: transforming (569) inventory/types.tsx
+@shipyard/shared:build: transforming (353) http/types.tsx
+@shipyard/ui:build: computing gzip size (918) geo/types.tsx
+@shipyard/ui:build: transpiling (339) auth/index.tsx
+@shipyard/ui:build: transforming (750) http/index.tsx
+@shipyard/ui:build: rendering chunks (816) geo/utils.tsx
+@shipyard/ui:build: transpiling (25) util/index.tsx
+@shipyard/ui:build: transforming (491) orders/index.tsx
+@shipyard/shared:build: transforming (509) db/types.tsx
+@shipyard/shared:build: computing gzip size (928) geo/view.tsx
+@shipyard/ui:build: computing gzip size (763) billing/view.tsx
+@shipyard/shared:build: transpiling (703) dispatch/types.tsx
+@shipyard/shared:build: transpiling (941) db/types.tsx
+@shipyard/shared:build: rendering chunks (937) pricing/types.tsx
+@shipyard/shared:build: rendering chunks (797) store/index.tsx
+@shipyard/web:build: rendering chunks (797) http/index.tsx
+@shipyard/shared:build: transforming (872) store/view.tsx
+@shipyard/web:build: computing gzip size (404) notify/index.tsx
+@shipyard/shared:build: rendering chunks (415) geo/utils.tsx
+@shipyard/shared:build: transpiling (997) http/view.tsx
+@shipyard/ui:build: computing gzip size (424) dispatch/utils.tsx
+@shipyard/ui:build: transforming (360) http/utils.tsx
+@shipyard/shared:build: transforming (747) dispatch/types.tsx
+@shipyard/ui:build: transpiling (303) pricing/view.tsx
+@shipyard/ui:build: computing gzip size (792) notify/types.tsx
+@shipyard/shared:build: computing gzip size (145) dispatch/types.tsx
+@shipyard/web:build: transforming (926) db/utils.tsx
+@shipyard/ui:build: rendering chunks (854) util/index.tsx
+@shipyard/web:build: transforming (290) dispatch/index.tsx
+@shipyard/ui:build: rendering chunks (495) db/view.tsx
+@shipyard/web:build: rendering chunks (34) dispatch/utils.tsx
+@shipyard/ui:build: transpiling (943) store/index.tsx
+@shipyard/web:build: transpiling (196) store/index.tsx
+@shipyard/ui:build: rendering chunks (208) pricing/view.tsx
+@shipyard/web:build: transforming (385) notify/types.tsx
+@shipyard/ui:build: computing gzip size (250) util/index.tsx
+@shipyard/shared:build: transpiling (910) notify/types.tsx
+@shipyard/ui:build: computing gzip size (306) store/view.tsx
+@shipyard/shared:build: computing gzip size (887) notify/view.tsx
+@shipyard/shared:build: transpiling (665) store/types.tsx
+@shipyard/ui:build: transpiling (766) notify/utils.tsx
+@shipyard/ui:build: rendering chunks (248) util/index.tsx
+@shipyard/ui:build: computing gzip size (578) db/types.tsx
+@shipyard/ui:build: rendering chunks (631) db/index.tsx
+@shipyard/web:build: transpiling (430) geo/types.tsx
+@shipyard/ui:build: rendering chunks (710) util/utils.tsx
+@shipyard/shared:build: rendering chunks (596) util/index.tsx
+@shipyard/web:build: transpiling (773) util/types.tsx
+@shipyard/ui:build: computing gzip size (643) auth/types.tsx
+@shipyard/ui:build: rendering chunks (98) notify/types.tsx
+@shipyard/shared:build: transforming (69) geo/utils.tsx
+@shipyard/web:build: rendering chunks (160) util/types.tsx
+@shipyard/web:build: rendering chunks (489) geo/utils.tsx
+@shipyard/ui:build: rendering chunks (249) pricing/utils.tsx
+@shipyard/ui:build: transforming (526) geo/utils.tsx
+@shipyard/web:build: transpiling (584) auth/types.tsx
+@shipyard/shared:build: transforming (105) http/utils.tsx
+@shipyard/web:build: rendering chunks (291) util/utils.tsx
+@shipyard/web:build: transforming (605) auth/view.tsx
+@shipyard/web:build: rendering chunks (915) auth/view.tsx
+@shipyard/shared:build: transpiling (39) auth/index.tsx
+@shipyard/ui:build: transpiling (639) notify/index.tsx
+@shipyard/ui:build: rendering chunks (580) inventory/types.tsx
+@shipyard/ui:build: transpiling (141) notify/types.tsx
+@shipyard/ui:build: transpiling (128) store/index.tsx
+@shipyard/ui:build: transforming (930) dispatch/index.tsx
+@shipyard/shared:build: rendering chunks (444) pricing/utils.tsx
+@shipyard/shared:build: transforming (828) geo/view.tsx
+@shipyard/shared:build: transforming (931) util/utils.tsx
+@shipyard/ui:build: computing gzip size (701) billing/types.tsx
+@shipyard/ui:build: rendering chunks (661) auth/index.tsx
+@shipyard/web:build: computing gzip size (641) orders/types.tsx
+@shipyard/ui:build: transpiling (824) auth/types.tsx
+@shipyard/shared:build: transforming (39) orders/utils.tsx
+@shipyard/shared:build: rendering chunks (237) billing/utils.tsx
+@shipyard/ui:build: rendering chunks (258) inventory/view.tsx
+@shipyard/web:build: rendering chunks (483) util/types.tsx
+@shipyard/shared:build: transforming (688) billing/utils.tsx
+@shipyard/ui:build: transforming (778) store/types.tsx
+@shipyard/web:build: transforming (34) pricing/index.tsx
+@shipyard/shared:build: transpiling (347) pricing/types.tsx
+@shipyard/ui:build: transforming (142) http/utils.tsx
+@shipyard/ui:build: transpiling (83) orders/index.tsx
+@shipyard/ui:build: transpiling (695) billing/utils.tsx
+@shipyard/web:build: rendering chunks (317) db/types.tsx
+@shipyard/ui:build: transforming (686) store/view.tsx
+@shipyard/ui:build: rendering chunks (461) auth/index.tsx
+@shipyard/ui:build: transforming (87) http/types.tsx
+@shipyard/ui:build: computing gzip size (843) store/types.tsx
+@shipyard/ui:build: transpiling (708) http/utils.tsx
+@shipyard/web:build: transpiling (788) inventory/utils.tsx
+@shipyard/web:build: rendering chunks (750) util/index.tsx
+@shipyard/web:build: rendering chunks (593) pricing/types.tsx
+@shipyard/web:build: rendering chunks (417) pricing/index.tsx
+@shipyard/ui:build: transforming (768) billing/view.tsx
+@shipyard/web:build: transpiling (49) inventory/view.tsx
+@shipyard/web:build: rendering chunks (917) notify/utils.tsx
+@shipyard/ui:build: rendering chunks (410) auth/view.tsx
+@shipyard/ui:build: transforming (13) http/types.tsx
+@shipyard/shared:build: transforming (382) dispatch/index.tsx
+@shipyard/ui:build: transpiling (744) inventory/index.tsx
+@shipyard/ui:build: rendering chunks (538) pricing/utils.tsx
+@shipyard/shared:build: transforming (95) db/utils.tsx
+@shipyard/ui:build: rendering chunks (519) billing/view.tsx
+@shipyard/ui:build: transforming (241) util/types.tsx
+@shipyard/web:build: transpiling (608) auth/utils.tsx
+@shipyard/ui:build: computing gzip size (159) inventory/view.tsx
+@shipyard/ui:build: transpiling (384) store/utils.tsx
+@shipyard/web:build: rendering chunks (176) db/utils.tsx
+@shipyard/shared:build: transpiling (569) auth/types.tsx
+@shipyard/web:build: transpiling (663) auth/index.tsx
+@shipyard/ui:build: computing gzip size (528) notify/view.tsx
+@shipyard/web:build: transpiling (681) inventory/utils.tsx
+@shipyard/ui:build: rendering chunks (326) db/index.tsx
+@shipyard/ui:build: transforming (25) inventory/index.tsx
+@shipyard/shared:build: computing gzip size (724) util/view.tsx
+@shipyard/ui:build: transforming (730) orders/types.tsx
+@shipyard/web:build: computing gzip size (8) http/index.tsx
+@shipyard/ui:build: rendering chunks (774) dispatch/types.tsx
+@shipyard/web:build: transpiling (399) db/utils.tsx
+@shipyard/web:build: transforming (359) store/utils.tsx
+@shipyard/web:build: transpiling (394) dispatch/index.tsx
+@shipyard/ui:build: rendering chunks (636) inventory/view.tsx
+@shipyard/web:build: transpiling (728) util/view.tsx
+@shipyard/web:build: rendering chunks (978) store/index.tsx
+@shipyard/shared:build: transforming (789) store/utils.tsx
+@shipyard/ui:build: transforming (731) store/view.tsx
+@shipyard/ui:build: transpiling (664) store/types.tsx
+@shipyard/ui:build: computing gzip size (637) geo/view.tsx
+@shipyard/ui:build: transforming (556) geo/types.tsx
+@shipyard/web:build: computing gzip size (235) store/view.tsx
+@shipyard/web:build: transpiling (876) geo/types.tsx
+@shipyard/web:build: transpiling (400) inventory/index.tsx
+@shipyard/web:build: computing gzip size (203) http/index.tsx
+@shipyard/ui:build: rendering chunks (971) db/types.tsx
+@shipyard/web:build: computing gzip size (375) store/types.tsx
+@shipyard/ui:build: rendering chunks (58) inventory/types.tsx
+@shipyard/ui:build: computing gzip size (227) http/index.tsx
+@shipyard/web:build: transpiling (8) billing/types.tsx
+@shipyard/shared:build: computing gzip size (430) http/index.tsx
+@shipyard/web:build: computing gzip size (856) auth/utils.tsx
+@shipyard/ui:build: rendering chunks (932) db/index.tsx
+@shipyard/ui:build: transpiling (523) auth/index.tsx
+@shipyard/web:build: transforming (285) orders/index.tsx
+@shipyard/ui:build: computing gzip size (529) auth/index.tsx
+@shipyard/ui:build: transpiling (842) dispatch/index.tsx
+@shipyard/ui:build: computing gzip size (531) dispatch/types.tsx
+@shipyard/ui:build: transpiling (394) store/utils.tsx
+@shipyard/web:build: rendering chunks (794) pricing/view.tsx
+@shipyard/web:build: transpiling (959) notify/view.tsx
+@shipyard/shared:build: transpiling (941) geo/utils.tsx
+@shipyard/shared:build: computing gzip size (841) inventory/types.tsx
+@shipyard/shared:build: transforming (84) pricing/utils.tsx
+@shipyard/ui:build: transforming (769) store/index.tsx
+@shipyard/ui:build: transforming (675) http/utils.tsx
+@shipyard/web:build: computing gzip size (324) store/types.tsx
+@shipyard/ui:build: transforming (176) inventory/index.tsx
+@shipyard/web:build: transforming (327) store/types.tsx
+@shipyard/ui:build: computing gzip size (885) notify/utils.tsx
+@shipyard/ui:build: transpiling (245) inventory/types.tsx
+@shipyard/ui:build: rendering chunks (821) orders/utils.tsx
+@shipyard/ui:build: computing gzip size (841) notify/index.tsx
+@shipyard/web:build: transforming (509) notify/types.tsx
+@shipyard/ui:build: rendering chunks (669) geo/view.tsx
+@shipyard/ui:build: rendering chunks (813) inventory/types.tsx
+@shipyard/shared:build: computing gzip size (884) orders/view.tsx
+@shipyard/web:build: rendering chunks (785) orders/index.tsx
+@shipyard/web:build: transforming (22) auth/view.tsx
+@shipyard/web:build: computing gzip size (827) billing/types.tsx
+@shipyard/web:build: rendering chunks (357) util/utils.tsx
+@shipyard/ui:build: rendering chunks (420) auth/index.tsx
+@shipyard/ui:build: transpiling (561) dispatch/index.tsx
+@shipyard/ui:build: computing gzip size (409) inventory/view.tsx
+@shipyard/shared:build: transforming (878) inventory/view.tsx
+@shipyard/web:build: rendering chunks (966) billing/view.tsx
+@shipyard/shared:build: transpiling (678) dispatch/types.tsx
+@shipyard/ui:build: rendering chunks (763) orders/index.tsx
+@shipyard/ui:build: computing gzip size (492) orders/utils.tsx
+@shipyard/ui:build: transforming (838) auth/types.tsx
+@shipyard/shared:build: computing gzip size (717) util/view.tsx
+@shipyard/web:build: transpiling (945) dispatch/utils.tsx
+@shipyard/web:build: transforming (302) pricing/utils.tsx
+@shipyard/shared:build: rendering chunks (222) dispatch/index.tsx
+@shipyard/web:build: rendering chunks (654) dispatch/utils.tsx
+@shipyard/web:build: computing gzip size (28) billing/utils.tsx
+@shipyard/shared:build: transforming (489) billing/view.tsx
+@shipyard/shared:build: transpiling (16) notify/view.tsx
+@shipyard/web:build: transpiling (296) orders/types.tsx
+@shipyard/ui:build: transforming (927) dispatch/index.tsx
+@shipyard/web:build: transpiling (466) dispatch/index.tsx
+@shipyard/shared:build: transpiling (652) billing/view.tsx
+@shipyard/ui:build: rendering chunks (484) auth/types.tsx
+@shipyard/ui:build: rendering chunks (670) auth/utils.tsx
+@shipyard/shared:build: transpiling (195) util/view.tsx
+@shipyard/shared:build: transforming (399) billing/index.tsx
+@shipyard/shared:build: transpiling (374) store/index.tsx
+@shipyard/web:build: computing gzip size (491) orders/index.tsx
+@shipyard/shared:build: transpiling (495) billing/index.tsx
+@shipyard/shared:build: transforming (447) auth/index.tsx
+@shipyard/shared:build: transpiling (146) auth/view.tsx
+@shipyard/shared:build: rendering chunks (664) dispatch/view.tsx
+@shipyard/ui:build: rendering chunks (974) http/utils.tsx
+@shipyard/web:build: computing gzip size (258) billing/types.tsx
+@shipyard/shared:build: rendering chunks (101) notify/view.tsx
+@shipyard/shared:build: transpiling (202) notify/index.tsx
+@shipyard/shared:build: computing gzip size (452) inventory/view.tsx
+@shipyard/web:build: rendering chunks (437) util/index.tsx
+@shipyard/web:build: transpiling (375) auth/types.tsx
+@shipyard/ui:build: transpiling (834) store/types.tsx
+@shipyard/ui:build: computing gzip size (660) db/types.tsx
+@shipyard/web:build: transforming (423) auth/types.tsx
+@shipyard/ui:build: rendering chunks (15) dispatch/index.tsx
+@shipyard/web:build: transpiling (511) notify/view.tsx
+@shipyard/web:build: rendering chunks (718) db/index.tsx
+@shipyard/ui:build: computing gzip size (769) notify/index.tsx
+@shipyard/web:build: transpiling (973) orders/index.tsx
+@shipyard/web:build: transforming (784) util/view.tsx
+@shipyard/shared:build: transpiling (772) pricing/index.tsx
+@shipyard/ui:build: transforming (30) dispatch/index.tsx
+@shipyard/ui:build: computing gzip size (794) inventory/index.tsx
+@shipyard/ui:build: rendering chunks (559) auth/index.tsx
+@shipyard/ui:build: transpiling (211) auth/index.tsx
+@shipyard/ui:build: transpiling (14) pricing/utils.tsx
+@shipyard/web:build: rendering chunks (332) billing/view.tsx
+@shipyard/shared:build: rendering chunks (854) store/types.tsx
+@shipyard/ui:build: transforming (154) notify/view.tsx
+@shipyard/web:build: computing gzip size (628) http/types.tsx
+@shipyard/web:build: computing gzip size (363) store/types.tsx
+@shipyard/shared:build: transforming (465) notify/utils.tsx
+@shipyard/shared:build: transforming (907) pricing/index.tsx
+@shipyard/web:build: transforming (598) util/types.tsx
+@shipyard/shared:build: rendering chunks (562) auth/view.tsx
+@shipyard/shared:build: rendering chunks (27) pricing/view.tsx
+@shipyard/ui:build: rendering chunks (12) db/utils.tsx
+@shipyard/shared:build: transpiling (838) auth/types.tsx
+@shipyard/web:build: transpiling (745) geo/utils.tsx
+@shipyard/shared:build: computing gzip size (22) store/types.tsx
+@shipyard/web:build: rendering chunks (722) inventory/index.tsx
+@shipyard/web:build: transforming (728) util/types.tsx
+@shipyard/web:build: transforming (270) store/types.tsx
+@shipyard/shared:build: rendering chunks (812) dispatch/index.tsx
+@shipyard/ui:build: computing gzip size (858) geo/types.tsx
+@shipyard/ui:build: transpiling (445) pricing/types.tsx
+@shipyard/web:build: transforming (153) geo/view.tsx
+@shipyard/shared:build: computing gzip size (830) store/utils.tsx
+@shipyard/shared:build: transpiling (88) db/utils.tsx
+@shipyard/shared:build: transpiling (464) auth/index.tsx
+@shipyard/shared:build: rendering chunks (971) store/utils.tsx
+@shipyard/web:build: transpiling (787) util/types.tsx
+@shipyard/web:build: computing gzip size (577) notify/utils.tsx
+@shipyard/ui:build: rendering chunks (58) billing/view.tsx
+@shipyard/shared:build: transforming (570) util/utils.tsx
+@shipyard/ui:build: rendering chunks (600) billing/index.tsx
+@shipyard/shared:build: rendering chunks (571) http/types.tsx
+@shipyard/shared:build: rendering chunks (392) inventory/index.tsx
+@shipyard/web:build: transforming (192) inventory/types.tsx
+@shipyard/ui:build: transforming (847) notify/utils.tsx
+@shipyard/web:build: computing gzip size (124) http/index.tsx
+@shipyard/web:build: transpiling (155) pricing/utils.tsx
+@shipyard/ui:build: rendering chunks (725) pricing/utils.tsx
+@shipyard/web:build: transforming (201) billing/index.tsx
+@shipyard/shared:build: computing gzip size (991) http/view.tsx
+@shipyard/web:build: rendering chunks (990) db/index.tsx
+@shipyard/shared:build: computing gzip size (601) http/index.tsx
+@shipyard/shared:build: rendering chunks (605) pricing/index.tsx
+@shipyard/shared:build: transforming (505) billing/utils.tsx
+@shipyard/ui:build: transforming (295) auth/types.tsx
+@shipyard/shared:build: rendering chunks (683) db/utils.tsx
+@shipyard/shared:build: transforming (781) auth/index.tsx
+@shipyard/web:build: transforming (223) notify/view.tsx
+@shipyard/shared:build: computing gzip size (546) auth/utils.tsx
+@shipyard/shared:build: transforming (919) pricing/index.tsx
+@shipyard/ui:build: transpiling (513) inventory/view.tsx
+@shipyard/web:build: transforming (544) inventory/index.tsx
+@shipyard/ui:build: rendering chunks (450) pricing/types.tsx
+@shipyard/shared:build: computing gzip size (328) store/utils.tsx
+@shipyard/shared:build: transforming (548) auth/utils.tsx
+@shipyard/ui:build: rendering chunks (753) db/utils.tsx
+@shipyard/shared:build: transpiling (654) pricing/index.tsx
+@shipyard/ui:build: rendering chunks (441) http/types.tsx
+@shipyard/ui:build: transforming (230) pricing/view.tsx
+@shipyard/shared:build: transpiling (155) billing/index.tsx
+@shipyard/shared:build: transforming (42) auth/view.tsx
+@shipyard/ui:build: transforming (477) orders/types.tsx
+@shipyard/shared:build: computing gzip size (798) dispatch/index.tsx
+@shipyard/web:build: transforming (928) inventory/view.tsx
+@shipyard/web:build: rendering chunks (713) dispatch/utils.tsx
+@shipyard/ui:build: rendering chunks (908) auth/types.tsx
+@shipyard/web:build: computing gzip size (909) db/utils.tsx
+@shipyard/shared:build: transforming (894) auth/types.tsx
+@shipyard/shared:build: computing gzip size (253) billing/types.tsx
+@shipyard/ui:build: transforming (533) notify/utils.tsx
+@shipyard/shared:build: transforming (142) dispatch/utils.tsx
+@shipyard/ui:build: computing gzip size (910) geo/view.tsx
+@shipyard/web:build: computing gzip size (255) dispatch/view.tsx
+@shipyard/ui:build: rendering chunks (542) billing/index.tsx
+@shipyard/web:build: rendering chunks (44) store/index.tsx
+@shipyard/ui:build: transpiling (744) pricing/types.tsx
+@shipyard/web:build: transpiling (306) pricing/utils.tsx
+@shipyard/web:build: transpiling (8) inventory/utils.tsx
+@shipyard/ui:build: rendering chunks (7) auth/utils.tsx
+@shipyard/ui:build: transforming (147) notify/utils.tsx
+@shipyard/ui:build: transforming (42) inventory/index.tsx
+@shipyard/web:build: rendering chunks (606) db/types.tsx
+@shipyard/ui:build: transpiling (467) store/utils.tsx
+@shipyard/ui:build: transforming (648) pricing/types.tsx
+@shipyard/web:build: transforming (861) pricing/view.tsx
+@shipyard/shared:build: transforming (21) util/index.tsx
+@shipyard/ui:build: transforming (526) auth/types.tsx
+@shipyard/shared:build: transpiling (401) geo/types.tsx
+@shipyard/shared:build: computing gzip size (97) pricing/index.tsx
+@shipyard/ui:build: rendering chunks (524) billing/utils.tsx
+@shipyard/ui:build: transpiling (79) billing/utils.tsx
+@shipyard/web:build: rendering chunks (22) db/utils.tsx
+@shipyard/shared:build: computing gzip size (956) notify/utils.tsx
+@shipyard/web:build: transpiling (796) http/view.tsx
+@shipyard/ui:build: computing gzip size (6) http/view.tsx
+@shipyard/ui:build: transforming (890) auth/utils.tsx
+@shipyard/ui:build: transforming (166) geo/view.tsx
+@shipyard/ui:build: transpiling (612) inventory/index.tsx
+@shipyard/ui:build: transpiling (233) inventory/utils.tsx
+@shipyard/shared:build: computing gzip size (85) store/view.tsx
+@shipyard/ui:build: transpiling (703) db/index.tsx
+@shipyard/ui:build: rendering chunks (408) db/types.tsx
+@shipyard/ui:build: transpiling (802) db/types.tsx
+@shipyard/ui:build: computing gzip size (475) orders/index.tsx
+@shipyard/shared:build: transforming (690) util/index.tsx
+@shipyard/web:build: transpiling (1) pricing/utils.tsx
+@shipyard/ui:build: transforming (344) pricing/utils.tsx
+@shipyard/shared:build: rendering chunks (400) notify/types.tsx
+@shipyard/web:build: transforming (775) geo/index.tsx
+@shipyard/ui:build: computing gzip size (952) notify/index.tsx
+@shipyard/shared:build: transforming (651) notify/view.tsx
+@shipyard/web:build: transpiling (407) http/view.tsx
+@shipyard/ui:build: transpiling (148) billing/types.tsx
+@shipyard/web:build: transforming (500) notify/index.tsx
+@shipyard/web:build: transpiling (668) pricing/utils.tsx
+@shipyard/shared:build: transpiling (935) dispatch/view.tsx
+@shipyard/ui:build: computing gzip size (190) orders/utils.tsx
+@shipyard/shared:build: rendering chunks (436) auth/types.tsx
+@shipyard/ui:build: transpiling (400) dispatch/view.tsx
+@shipyard/web:build: transforming (623) pricing/index.tsx
+@shipyard/shared:build: computing gzip size (289) db/view.tsx
+@shipyard/shared:build: transforming (789) notify/utils.tsx
+@shipyard/shared:build: transpiling (145) orders/types.tsx
+@shipyard/web:build: transforming (741) store/view.tsx
+@shipyard/web:build: rendering chunks (932) db/view.tsx
+@shipyard/shared:build: computing gzip size (326) db/view.tsx
+@shipyard/shared:build: computing gzip size (382) store/view.tsx
+@shipyard/shared:build: transpiling (856) pricing/view.tsx
+@shipyard/web:build: transforming (909) db/utils.tsx
+@shipyard/shared:build: transforming (457) pricing/view.tsx
+@shipyard/ui:build: transpiling (723) store/view.tsx
+@shipyard/shared:build: rendering chunks (50) auth/view.tsx
+@shipyard/shared:build: transpiling (428) auth/types.tsx
+@shipyard/shared:build: computing gzip size (140) http/utils.tsx
+@shipyard/shared:build: rendering chunks (249) inventory/view.tsx
+@shipyard/web:build: computing gzip size (554) orders/utils.tsx
+@shipyard/shared:build: rendering chunks (271) pricing/types.tsx
+@shipyard/shared:build: transforming (700) auth/index.tsx
+@shipyard/shared:build: rendering chunks (968) dispatch/utils.tsx
+@shipyard/shared:build: transforming (852) inventory/utils.tsx
+@shipyard/shared:build: computing gzip size (508) billing/types.tsx
+@shipyard/ui:build: transforming (880) util/types.tsx
+@shipyard/web:build: rendering chunks (909) geo/utils.tsx
+@shipyard/ui:build: transforming (208) auth/utils.tsx
+@shipyard/web:build: rendering chunks (120) billing/index.tsx
+@shipyard/web:build: rendering chunks (624) geo/utils.tsx
+@shipyard/web:build: rendering chunks (968) orders/index.tsx
+@shipyard/ui:build: rendering chunks (129) orders/utils.tsx
+@shipyard/web:build: computing gzip size (222) auth/types.tsx
+@shipyard/web:build: computing gzip size (669) billing/types.tsx
+@shipyard/web:build: computing gzip size (454) http/utils.tsx
+@shipyard/web:build: computing gzip size (162) util/view.tsx
+@shipyard/web:build: rendering chunks (54) util/index.tsx
+@shipyard/web:build: transpiling (59) orders/types.tsx
+@shipyard/ui:build: transforming (601) geo/utils.tsx
+@shipyard/web:build: rendering chunks (426) dispatch/types.tsx
+@shipyard/web:build: transpiling (397) store/index.tsx
+@shipyard/web:build: transpiling (362) db/view.tsx
+@shipyard/web:build: computing gzip size (507) db/types.tsx
+@shipyard/web:build: computing gzip size (877) db/utils.tsx
+@shipyard/web:build: rendering chunks (926) billing/view.tsx
+@shipyard/shared:build: rendering chunks (166) billing/index.tsx
+@shipyard/shared:build: transforming (821) auth/types.tsx
+@shipyard/web:build: transforming (252) notify/index.tsx
+@shipyard/ui:build: computing gzip size (94) auth/view.tsx
+@shipyard/ui:build: transforming (335) util/types.tsx
+@shipyard/shared:build: computing gzip size (856) store/view.tsx
+@shipyard/ui:build: rendering chunks (258) geo/utils.tsx
+@shipyard/shared:build: rendering chunks (783) auth/types.tsx
+@shipyard/shared:build: rendering chunks (592) auth/index.tsx
+@shipyard/shared:build: computing gzip size (133) pricing/index.tsx
+@shipyard/shared:build: transpiling (315) util/view.tsx
+@shipyard/ui:build: computing gzip size (608) geo/index.tsx
+@shipyard/shared:build: transforming (250) store/index.tsx
+@shipyard/ui:build: transpiling (810) db/types.tsx
+@shipyard/web:build: computing gzip size (590) dispatch/index.tsx
+@shipyard/ui:build: computing gzip size (646) util/view.tsx
+@shipyard/web:build: rendering chunks (840) pricing/index.tsx
+@shipyard/web:build: rendering chunks (611) dispatch/view.tsx
+@shipyard/shared:build: computing gzip size (957) http/view.tsx
+@shipyard/web:build: computing gzip size (507) geo/index.tsx
+@shipyard/web:build: transpiling (878) notify/types.tsx
+@shipyard/web:build: transpiling (607) auth/index.tsx
+@shipyard/shared:build: rendering chunks (23) inventory/types.tsx
+@shipyard/ui:build: rendering chunks (603) dispatch/index.tsx
+@shipyard/web:build: computing gzip size (925) store/types.tsx
+@shipyard/ui:build: rendering chunks (437) dispatch/utils.tsx
+@shipyard/web:build: rendering chunks (836) orders/view.tsx
+@shipyard/shared:build: rendering chunks (383) http/index.tsx
+@shipyard/web:build: transpiling (982) store/index.tsx
+@shipyard/shared:build: transforming (313) inventory/view.tsx
+@shipyard/web:build: computing gzip size (367) orders/types.tsx
+@shipyard/ui:build: computing gzip size (467) util/types.tsx
+@shipyard/web:build: transpiling (615) util/types.tsx
+@shipyard/web:build: transforming (949) orders/types.tsx
+@shipyard/web:build: computing gzip size (767) pricing/types.tsx
+@shipyard/shared:build: rendering chunks (396) auth/utils.tsx
+@shipyard/shared:build: transpiling (477) store/view.tsx
+@shipyard/ui:build: transpiling (669) geo/types.tsx
+@shipyard/ui:build: transforming (348) billing/utils.tsx
+@shipyard/web:build: transforming (582) billing/index.tsx
+@shipyard/shared:build: computing gzip size (28) billing/index.tsx
+@shipyard/ui:build: transforming (255) db/types.tsx
+@shipyard/web:build: transforming (57) auth/types.tsx
+@shipyard/shared:build: transforming (478) dispatch/utils.tsx
+@shipyard/ui:build: transforming (64) util/utils.tsx
+@shipyard/ui:build: transforming (750) db/index.tsx
+@shipyard/web:build: transpiling (278) pricing/index.tsx
+@shipyard/shared:build: rendering chunks (821) db/view.tsx
+@shipyard/web:build: transforming (272) db/view.tsx
+@shipyard/shared:build: rendering chunks (11) orders/index.tsx
+@shipyard/web:build: transforming (594) geo/utils.tsx
+@shipyard/shared:build: transforming (289) orders/index.tsx
+@shipyard/web:build: computing gzip size (333) dispatch/view.tsx
+@shipyard/shared:build: transforming (463) inventory/view.tsx
+@shipyard/shared:build: computing gzip size (770) dispatch/index.tsx
+@shipyard/ui:build: transpiling (306) billing/index.tsx
+@shipyard/ui:build: rendering chunks (242) notify/view.tsx
+@shipyard/shared:build: computing gzip size (483) auth/index.tsx
+@shipyard/shared:build: rendering chunks (141) http/types.tsx
+@shipyard/shared:build: computing gzip size (429) util/types.tsx
+@shipyard/ui:build: transforming (665) store/utils.tsx
+@shipyard/shared:build: rendering chunks (865) auth/view.tsx
+@shipyard/ui:build: rendering chunks (981) pricing/types.tsx
+@shipyard/ui:build: transforming (686) auth/index.tsx
+@shipyard/shared:build: transpiling (442) pricing/utils.tsx
+@shipyard/web:build: transpiling (149) geo/view.tsx
+@shipyard/ui:build: transpiling (66) orders/view.tsx
+@shipyard/web:build: transpiling (409) geo/index.tsx
+@shipyard/shared:build: transforming (823) inventory/view.tsx
+@shipyard/web:build: transforming (62) dispatch/utils.tsx
+@shipyard/web:build: transforming (905) geo/utils.tsx
+@shipyard/shared:build: computing gzip size (245) pricing/types.tsx
+@shipyard/web:build: transforming (873) http/index.tsx
+@shipyard/ui:build: rendering chunks (199) notify/index.tsx
+@shipyard/web:build: rendering chunks (576) notify/index.tsx
+@shipyard/ui:build: rendering chunks (433) store/types.tsx
+@shipyard/ui:build: transforming (226) orders/index.tsx
+@shipyard/web:build: rendering chunks (794) auth/types.tsx
+@shipyard/web:build: computing gzip size (792) store/index.tsx
+@shipyard/ui:build: transforming (462) orders/view.tsx
+@shipyard/shared:build: computing gzip size (630) geo/view.tsx
+@shipyard/web:build: transforming (473) util/types.tsx
+@shipyard/ui:build: rendering chunks (115) store/utils.tsx
+@shipyard/shared:build: rendering chunks (357) geo/view.tsx
+@shipyard/ui:build: computing gzip size (444) http/view.tsx
+@shipyard/ui:build: rendering chunks (628) auth/utils.tsx
+@shipyard/shared:build: rendering chunks (246) dispatch/types.tsx
+@shipyard/ui:build: transpiling (757) notify/view.tsx
+@shipyard/shared:build: transforming (45) db/types.tsx
+@shipyard/web:build: transpiling (232) util/index.tsx
+@shipyard/shared:build: transpiling (965) billing/index.tsx
+@shipyard/ui:build: rendering chunks (301) store/types.tsx
+@shipyard/web:build: rendering chunks (268) util/view.tsx
+@shipyard/shared:build: transforming (463) http/view.tsx
+@shipyard/web:build: rendering chunks (161) notify/types.tsx
+@shipyard/web:build: rendering chunks (548) http/view.tsx
+@shipyard/shared:build: rendering chunks (626) db/index.tsx
+@shipyard/shared:build: transforming (503) http/utils.tsx
+@shipyard/shared:build: transforming (368) store/utils.tsx
+@shipyard/shared:build: computing gzip size (499) http/utils.tsx
+@shipyard/web:build: rendering chunks (256) billing/view.tsx
+@shipyard/shared:build: rendering chunks (861) billing/view.tsx
+@shipyard/ui:build: transpiling (205) db/utils.tsx
+@shipyard/ui:build: rendering chunks (267) auth/index.tsx
+@shipyard/ui:build: transpiling (740) http/types.tsx
+@shipyard/shared:build: computing gzip size (690) auth/view.tsx
+@shipyard/shared:build: computing gzip size (548) store/types.tsx
+@shipyard/web:build: transforming (112) dispatch/utils.tsx
+@shipyard/ui:build: transforming (582) util/view.tsx
+@shipyard/ui:build: rendering chunks (370) pricing/index.tsx
+@shipyard/ui:build: transpiling (193) pricing/types.tsx
+@shipyard/web:build: rendering chunks (885) inventory/utils.tsx
+@shipyard/shared:build: transpiling (834) dispatch/utils.tsx
+@shipyard/ui:build: transforming (349) billing/index.tsx
+@shipyard/web:build: transpiling (640) dispatch/types.tsx
+@shipyard/web:build: transpiling (811) store/utils.tsx
+@shipyard/ui:build: computing gzip size (261) auth/view.tsx
+@shipyard/shared:build: rendering chunks (985) billing/index.tsx
+@shipyard/web:build: transforming (251) dispatch/view.tsx
+@shipyard/shared:build: rendering chunks (68) dispatch/index.tsx
+@shipyard/web:build: transpiling (786) orders/utils.tsx
+@shipyard/ui:build: transforming (498) orders/view.tsx
+@shipyard/shared:build: transforming (56) geo/types.tsx
+@shipyard/shared:build: transforming (637) util/index.tsx
+@shipyard/web:build: rendering chunks (93) geo/view.tsx
+@shipyard/shared:build: transforming (537) orders/view.tsx
+@shipyard/web:build: transpiling (124) db/types.tsx
+@shipyard/ui:build: transforming (729) notify/index.tsx
+@shipyard/ui:build: rendering chunks (961) util/types.tsx
+@shipyard/ui:build: computing gzip size (22) pricing/index.tsx
+@shipyard/shared:build: computing gzip size (820) pricing/view.tsx
+@shipyard/shared:build: transpiling (31) pricing/utils.tsx
+@shipyard/ui:build: rendering chunks (250) geo/types.tsx
+@shipyard/shared:build: transforming (624) dispatch/view.tsx
+@shipyard/shared:build: transforming (222) notify/index.tsx
+@shipyard/web:build: computing gzip size (285) billing/index.tsx
+@shipyard/web:build: rendering chunks (346) dispatch/utils.tsx
+@shipyard/shared:build: computing gzip size (883) db/index.tsx
+@shipyard/ui:build: transpiling (578) orders/utils.tsx
+@shipyard/shared:build: computing gzip size (637) orders/types.tsx
+@shipyard/web:build: rendering chunks (444) dispatch/types.tsx
+@shipyard/web:build: rendering chunks (519) geo/types.tsx
+@shipyard/ui:build: transpiling (406) util/utils.tsx
+@shipyard/web:build: transpiling (607) util/view.tsx
+@shipyard/web:build: computing gzip size (505) store/index.tsx
+@shipyard/shared:build: rendering chunks (88) dispatch/index.tsx
+@shipyard/shared:build: transforming (884) db/utils.tsx
+@shipyard/shared:build: transforming (810) auth/view.tsx
+@shipyard/web:build: transforming (2) pricing/view.tsx
+@shipyard/shared:build: computing gzip size (429) http/types.tsx
+@shipyard/shared:build: computing gzip size (59) http/types.tsx
+@shipyard/ui:build: transpiling (195) dispatch/utils.tsx
+@shipyard/shared:build: transforming (733) billing/view.tsx
+@shipyard/web:build: transpiling (161) store/view.tsx
+@shipyard/shared:build: rendering chunks (314) util/utils.tsx
+@shipyard/api:build: cache miss, executing 5f2c1a9e4b7d3c10
+@shipyard/api:build: > @shipyard/api@1.8.0 build
+@shipyard/api:build: > tsc -p .
+@shipyard/api:build: 
+@shipyard/api:build: src/orders/orderService.ts(118,11): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+@shipyard/api:build:   Type 'undefined' is not assignable to type 'string'.
+@shipyard/api:build: src/auth/session.ts(64,7): error TS2322: Type 'number' is not assignable to type 'string'.
+@shipyard/api:build: src/http/router.ts(97,25): error TS7006: Parameter 'key' implicitly has an 'any' type.
+@shipyard/api:build: 
+@shipyard/api:build: Found 3 errors in 3 files.
+@shipyard/api:build: 
+@shipyard/api:build: Errors  Files
+@shipyard/api:build:      1  src/orders/orderService.ts:118
+@shipyard/api:build:      1  src/auth/session.ts:64
+@shipyard/api:build:      1  src/http/router.ts:97
+@shipyard/api:build: ERROR: command finished with error: command (/work/shipyard/services/api) npm run build exited (2)
+
+ Tasks:    3 successful, 4 total
+Cached:    2 cached, 4 total
+  Time:    41.204s
+Failed:    @shipyard/api#build
+
+ ERROR  run failed: command  exited (2)

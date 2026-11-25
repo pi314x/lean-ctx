@@ -1,0 +1,213 @@
+
+ [2mRUN[0m  v3.2.4 /work/shipyard/services/api
+
+ [32m✓[0m tests/inventory/inventory_0.test.ts (15 tests) 342ms
+ [32m✓[0m tests/notify/notify_1.test.ts (7 tests) 213ms
+ [32m✓[0m tests/store/store_2.test.ts (20 tests) 347ms
+ [32m✓[0m tests/db/db_3.test.ts (9 tests) 354ms
+ [32m✓[0m tests/notify/notify_4.test.ts (11 tests) 82ms
+ [32m✓[0m tests/billing/billing_5.test.ts (22 tests) 246ms
+ [32m✓[0m tests/auth/auth_6.test.ts (16 tests) 336ms
+ [32m✓[0m tests/auth/auth_7.test.ts (19 tests) 16ms
+ [32m✓[0m tests/store/store_8.test.ts (4 tests) 77ms
+ [32m✓[0m tests/geo/geo_9.test.ts (17 tests) 14ms
+ [32m✓[0m tests/http/http_10.test.ts (26 tests) 197ms
+ [32m✓[0m tests/geo/geo_11.test.ts (11 tests) 182ms
+ [32m✓[0m tests/auth/auth_12.test.ts (4 tests) 224ms
+ [32m✓[0m tests/inventory/inventory_13.test.ts (9 tests) 260ms
+ [32m✓[0m tests/http/http_14.test.ts (11 tests) 297ms
+ [32m✓[0m tests/dispatch/dispatch_15.test.ts (17 tests) 85ms
+ [32m✓[0m tests/store/store_16.test.ts (11 tests) 33ms
+ [32m✓[0m tests/inventory/inventory_17.test.ts (22 tests) 279ms
+ [32m✓[0m tests/pricing/pricing_18.test.ts (5 tests) 378ms
+ [32m✓[0m tests/db/db_19.test.ts (29 tests) 58ms
+ [32m✓[0m tests/orders/orders_20.test.ts (3 tests) 147ms
+ [32m✓[0m tests/db/db_21.test.ts (20 tests) 361ms
+ [32m✓[0m tests/auth/auth_22.test.ts (23 tests) 375ms
+ [32m✓[0m tests/store/store_23.test.ts (22 tests) 75ms
+ [32m✓[0m tests/billing/billing_24.test.ts (26 tests) 51ms
+ [32m✓[0m tests/pricing/pricing_25.test.ts (18 tests) 367ms
+ [32m✓[0m tests/db/db_26.test.ts (19 tests) 137ms
+ [32m✓[0m tests/inventory/inventory_27.test.ts (12 tests) 293ms
+ [32m✓[0m tests/store/store_28.test.ts (15 tests) 338ms
+ [32m✓[0m tests/notify/notify_29.test.ts (30 tests) 357ms
+ [32m✓[0m tests/db/db_30.test.ts (18 tests) 121ms
+ [32m✓[0m tests/orders/orders_31.test.ts (22 tests) 128ms
+ [32m✓[0m tests/geo/geo_32.test.ts (28 tests) 41ms
+ [32m✓[0m tests/db/db_33.test.ts (26 tests) 55ms
+ [32m✓[0m tests/pricing/pricing_34.test.ts (7 tests) 285ms
+ [32m✓[0m tests/notify/notify_35.test.ts (9 tests) 167ms
+ [32m✓[0m tests/orders/orders_36.test.ts (21 tests) 137ms
+ [32m✓[0m tests/http/http_37.test.ts (20 tests) 356ms
+ [32m✓[0m tests/store/store_38.test.ts (25 tests) 159ms
+ [32m✓[0m tests/orders/orders_39.test.ts (27 tests) 150ms
+ [32m✓[0m tests/auth/auth_40.test.ts (23 tests) 256ms
+ [32m✓[0m tests/dispatch/dispatch_41.test.ts (28 tests) 86ms
+ [32m✓[0m tests/inventory/inventory_42.test.ts (16 tests) 77ms
+ [32m✓[0m tests/auth/auth_43.test.ts (22 tests) 285ms
+ [32m✓[0m tests/store/store_44.test.ts (10 tests) 137ms
+ [32m✓[0m tests/auth/auth_45.test.ts (9 tests) 398ms
+ [32m✓[0m tests/billing/billing_46.test.ts (30 tests) 69ms
+ [32m✓[0m tests/http/http_47.test.ts (18 tests) 120ms
+ [32m✓[0m tests/util/util_48.test.ts (15 tests) 170ms
+ [32m✓[0m tests/notify/notify_49.test.ts (14 tests) 137ms
+ [32m✓[0m tests/dispatch/dispatch_50.test.ts (12 tests) 200ms
+ [32m✓[0m tests/inventory/inventory_51.test.ts (18 tests) 237ms
+ [32m✓[0m tests/http/http_52.test.ts (12 tests) 122ms
+ [32m✓[0m tests/store/store_53.test.ts (21 tests) 91ms
+ [32m✓[0m tests/http/http_54.test.ts (22 tests) 128ms
+ [32m✓[0m tests/orders/orders_55.test.ts (11 tests) 20ms
+ [32m✓[0m tests/billing/billing_56.test.ts (8 tests) 195ms
+ [32m✓[0m tests/util/util_57.test.ts (22 tests) 366ms
+ [32m✓[0m tests/geo/geo_58.test.ts (15 tests) 65ms
+ [32m✓[0m tests/dispatch/dispatch_59.test.ts (17 tests) 337ms
+ [32m✓[0m tests/dispatch/dispatch_60.test.ts (15 tests) 62ms
+ [32m✓[0m tests/inventory/inventory_61.test.ts (25 tests) 86ms
+ [32m✓[0m tests/util/util_62.test.ts (18 tests) 394ms
+ [32m✓[0m tests/db/db_63.test.ts (27 tests) 338ms
+ [32m✓[0m tests/notify/notify_64.test.ts (4 tests) 31ms
+ [32m✓[0m tests/http/http_65.test.ts (17 tests) 272ms
+ [32m✓[0m tests/geo/geo_66.test.ts (30 tests) 327ms
+ [32m✓[0m tests/inventory/inventory_67.test.ts (26 tests) 342ms
+ [32m✓[0m tests/inventory/inventory_68.test.ts (12 tests) 181ms
+ [32m✓[0m tests/dispatch/dispatch_69.test.ts (22 tests) 142ms
+ [32m✓[0m tests/pricing/pricing_70.test.ts (20 tests) 134ms
+ [32m✓[0m tests/dispatch/dispatch_71.test.ts (7 tests) 149ms
+ [32m✓[0m tests/auth/auth_72.test.ts (5 tests) 261ms
+ [32m✓[0m tests/notify/notify_73.test.ts (29 tests) 353ms
+ [32m✓[0m tests/db/db_74.test.ts (22 tests) 61ms
+ [32m✓[0m tests/store/store_75.test.ts (6 tests) 22ms
+ [32m✓[0m tests/store/store_76.test.ts (15 tests) 229ms
+ [32m✓[0m tests/notify/notify_77.test.ts (25 tests) 315ms
+ [32m✓[0m tests/http/http_78.test.ts (21 tests) 209ms
+ [32m✓[0m tests/db/db_79.test.ts (16 tests) 186ms
+ [32m✓[0m tests/db/db_80.test.ts (12 tests) 126ms
+ [32m✓[0m tests/orders/orders_81.test.ts (17 tests) 110ms
+ [32m✓[0m tests/billing/billing_82.test.ts (18 tests) 261ms
+ [32m✓[0m tests/db/db_83.test.ts (6 tests) 5ms
+ [32m✓[0m tests/orders/orders_84.test.ts (29 tests) 31ms
+ [32m✓[0m tests/dispatch/dispatch_85.test.ts (15 tests) 203ms
+ [32m✓[0m tests/orders/orders_86.test.ts (26 tests) 26ms
+ [32m✓[0m tests/util/util_87.test.ts (9 tests) 282ms
+ [32m✓[0m tests/billing/billing_88.test.ts (5 tests) 387ms
+ [32m✓[0m tests/geo/geo_89.test.ts (21 tests) 320ms
+ [32m✓[0m tests/billing/billing_90.test.ts (25 tests) 213ms
+ [32m✓[0m tests/http/http_91.test.ts (5 tests) 42ms
+ [32m✓[0m tests/auth/auth_92.test.ts (10 tests) 270ms
+ [32m✓[0m tests/notify/notify_93.test.ts (18 tests) 391ms
+ [32m✓[0m tests/auth/auth_94.test.ts (14 tests) 138ms
+ [32m✓[0m tests/store/store_95.test.ts (26 tests) 217ms
+ [32m✓[0m tests/http/http_96.test.ts (29 tests) 381ms
+ [32m✓[0m tests/store/store_97.test.ts (17 tests) 345ms
+ [31m❯[0m tests/pricing.test.ts (9 tests | 1 failed) 41ms
+   [31m×[0m computeTax > spreads the discount over lines before tax 6ms
+     → expected 343 to be 342 // Object.is equality
+ [32m✓[0m tests/pricing/pricing_98.test.ts (22 tests) 229ms
+ [32m✓[0m tests/geo/geo_99.test.ts (11 tests) 200ms
+ [32m✓[0m tests/geo/geo_100.test.ts (18 tests) 276ms
+ [32m✓[0m tests/billing/billing_101.test.ts (18 tests) 387ms
+ [32m✓[0m tests/pricing/pricing_102.test.ts (24 tests) 126ms
+ [32m✓[0m tests/inventory/inventory_103.test.ts (21 tests) 347ms
+ [32m✓[0m tests/util/util_104.test.ts (27 tests) 129ms
+ [32m✓[0m tests/dispatch/dispatch_105.test.ts (14 tests) 138ms
+ [32m✓[0m tests/billing/billing_106.test.ts (26 tests) 249ms
+ [32m✓[0m tests/dispatch/dispatch_107.test.ts (22 tests) 63ms
+ [32m✓[0m tests/store/store_108.test.ts (29 tests) 197ms
+ [32m✓[0m tests/store/store_109.test.ts (20 tests) 310ms
+ [32m✓[0m tests/notify/notify_110.test.ts (23 tests) 77ms
+ [32m✓[0m tests/dispatch/dispatch_111.test.ts (28 tests) 220ms
+ [32m✓[0m tests/db/db_112.test.ts (5 tests) 202ms
+ [32m✓[0m tests/dispatch/dispatch_113.test.ts (21 tests) 171ms
+ [32m✓[0m tests/db/db_114.test.ts (20 tests) 288ms
+ [32m✓[0m tests/billing/billing_115.test.ts (4 tests) 70ms
+ [32m✓[0m tests/orders/orders_116.test.ts (6 tests) 153ms
+ [32m✓[0m tests/geo/geo_117.test.ts (26 tests) 275ms
+ [32m✓[0m tests/orders/orders_118.test.ts (3 tests) 111ms
+ [32m✓[0m tests/notify/notify_119.test.ts (10 tests) 343ms
+ [32m✓[0m tests/inventory/inventory_120.test.ts (28 tests) 356ms
+ [32m✓[0m tests/util/util_121.test.ts (5 tests) 253ms
+ [32m✓[0m tests/http/http_122.test.ts (16 tests) 114ms
+ [32m✓[0m tests/store/store_123.test.ts (23 tests) 210ms
+ [32m✓[0m tests/db/db_124.test.ts (19 tests) 47ms
+ [32m✓[0m tests/geo/geo_125.test.ts (22 tests) 368ms
+ [32m✓[0m tests/orders/orders_126.test.ts (4 tests) 17ms
+ [32m✓[0m tests/util/util_127.test.ts (9 tests) 95ms
+ [32m✓[0m tests/pricing/pricing_128.test.ts (19 tests) 337ms
+ [32m✓[0m tests/util/util_129.test.ts (21 tests) 16ms
+ [32m✓[0m tests/notify/notify_130.test.ts (25 tests) 153ms
+ [32m✓[0m tests/http/http_131.test.ts (24 tests) 204ms
+ [32m✓[0m tests/orders/orders_132.test.ts (5 tests) 310ms
+ [32m✓[0m tests/db/db_133.test.ts (27 tests) 318ms
+ [32m✓[0m tests/db/db_134.test.ts (29 tests) 73ms
+ [32m✓[0m tests/orders/orders_135.test.ts (18 tests) 271ms
+ [32m✓[0m tests/http/http_136.test.ts (24 tests) 99ms
+ [32m✓[0m tests/orders/orders_137.test.ts (21 tests) 243ms
+ [32m✓[0m tests/billing/billing_138.test.ts (8 tests) 370ms
+ [32m✓[0m tests/billing/billing_139.test.ts (23 tests) 23ms
+ [32m✓[0m tests/pricing/pricing_140.test.ts (19 tests) 116ms
+ [32m✓[0m tests/auth/auth_141.test.ts (12 tests) 286ms
+ [32m✓[0m tests/geo/geo_142.test.ts (10 tests) 346ms
+ [32m✓[0m tests/db/db_143.test.ts (8 tests) 259ms
+ [32m✓[0m tests/billing/billing_144.test.ts (8 tests) 342ms
+ [32m✓[0m tests/orders/orders_145.test.ts (6 tests) 399ms
+ [32m✓[0m tests/http/http_146.test.ts (16 tests) 205ms
+ [32m✓[0m tests/inventory/inventory_147.test.ts (16 tests) 271ms
+ [32m✓[0m tests/orders/orders_148.test.ts (30 tests) 333ms
+ [32m✓[0m tests/util/util_149.test.ts (8 tests) 209ms
+ [32m✓[0m tests/geo/geo_150.test.ts (15 tests) 196ms
+ [32m✓[0m tests/store/store_151.test.ts (16 tests) 17ms
+ [32m✓[0m tests/dispatch/dispatch_152.test.ts (13 tests) 173ms
+ [32m✓[0m tests/store/store_153.test.ts (17 tests) 20ms
+ [32m✓[0m tests/inventory/inventory_154.test.ts (4 tests) 361ms
+ [32m✓[0m tests/geo/geo_155.test.ts (21 tests) 325ms
+ [32m✓[0m tests/auth/auth_156.test.ts (19 tests) 221ms
+ [32m✓[0m tests/db/db_157.test.ts (17 tests) 192ms
+ [32m✓[0m tests/db/db_158.test.ts (19 tests) 10ms
+ [32m✓[0m tests/notify/notify_159.test.ts (3 tests) 278ms
+ [32m✓[0m tests/http/http_160.test.ts (13 tests) 292ms
+ [32m✓[0m tests/pricing/pricing_161.test.ts (10 tests) 249ms
+ [32m✓[0m tests/dispatch/dispatch_162.test.ts (15 tests) 22ms
+ [32m✓[0m tests/billing/billing_163.test.ts (16 tests) 179ms
+ [32m✓[0m tests/db/db_164.test.ts (24 tests) 52ms
+ [32m✓[0m tests/notify/notify_165.test.ts (19 tests) 379ms
+ [32m✓[0m tests/geo/geo_166.test.ts (16 tests) 7ms
+ [32m✓[0m tests/dispatch/dispatch_167.test.ts (4 tests) 208ms
+ [32m✓[0m tests/db/db_168.test.ts (22 tests) 224ms
+ [32m✓[0m tests/inventory/inventory_169.test.ts (26 tests) 267ms
+ [32m✓[0m tests/pricing/pricing_170.test.ts (30 tests) 387ms
+ [32m✓[0m tests/geo/geo_171.test.ts (29 tests) 326ms
+ [32m✓[0m tests/orders/orders_172.test.ts (5 tests) 398ms
+ [32m✓[0m tests/auth/auth_173.test.ts (16 tests) 351ms
+ [32m✓[0m tests/notify/notify_174.test.ts (24 tests) 134ms
+ [32m✓[0m tests/dispatch/dispatch_175.test.ts (15 tests) 370ms
+ [32m✓[0m tests/inventory/inventory_176.test.ts (10 tests) 65ms
+ [32m✓[0m tests/util/util_177.test.ts (23 tests) 24ms
+ [32m✓[0m tests/orders/orders_178.test.ts (9 tests) 250ms
+ [32m✓[0m tests/util/util_179.test.ts (20 tests) 390ms
+
+[31m⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯[0m
+
+ [31mFAIL[0m  tests/pricing.test.ts > computeTax > spreads the discount over lines before tax
+[31mAssertionError: expected 343 to be 342 // Object.is equality[0m
+
+[32m- Expected[0m
+[31m+ Received[0m
+
+[32m- 342[0m
+[31m+ 343[0m
+
+ ❯ tests/pricing.test.ts:54:72
+     52|
+     53|   it('spreads the discount over lines before tax', () => {
+     54|     expect(computeTax([item('a', 1000), item('b', 1000)], 200, 'DE')).toBe(342);
+       |                                                                        ^
+     55|   });
+     56| });
+
+[31m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[0m
+
+ Test Files  [31m1 failed[0m | [32m180 passed[0m (181)
+      Tests  [31m1 failed[0m | [32m2140 passed[0m (2141)
+   Start at  10:42:17
+   Duration  48.21s (transform 2.1s, setup 0ms, collect 9.8s, tests 31.4s, environment 12ms, prepare 18.2s)
+

@@ -1,0 +1,1520 @@
+
+ RUN  v3.2.4 /work/shipyard/services/api
+
+   ✓ tests/util/util_0.test.ts > util > merges the default config 0ms
+   ✓ tests/util/util_0.test.ts > util > expires a closed pool 10ms
+   ✓ tests/util/util_0.test.ts > util > refunds a closed pool 19ms
+   ✓ tests/util/util_0.test.ts > util > caches a closed pool 25ms
+   ✓ tests/util/util_0.test.ts > util > parses concurrent calls 21ms
+   ✓ tests/util/util_0.test.ts > util > locks a missing key 24ms
+   ✓ tests/util/util_0.test.ts > util > rejects a negative amount 32ms
+   ✓ tests/util/util_0.test.ts > util > retries an expired token 34ms
+   ✓ tests/util/util_0.test.ts > util > caches an expired token 6ms
+   ✓ tests/util/util_0.test.ts > util > locks a missing key 27ms
+   ✓ tests/util/util_0.test.ts > util > expires an expired token 22ms
+   ✓ tests/util/util_0.test.ts > util > refunds a closed pool 31ms
+   ✓ tests/util/util_0.test.ts > util > creates an empty list 3ms
+   ✓ tests/util/util_0.test.ts > util > sorts an empty list 1ms
+   ✓ tests/util/util_0.test.ts > util > validates an empty list 30ms
+   ✓ tests/util/util_0.test.ts > util > refunds an empty list 16ms
+   ✓ tests/util/util_0.test.ts > util > merges a large payload 8ms
+   ✓ tests/util/util_0.test.ts > util > rounds a negative amount 2ms
+   ✓ tests/util/util_0.test.ts > util > refunds an expired token 34ms
+   ✓ tests/util/util_0.test.ts > util > refunds concurrent calls 24ms
+   ✓ tests/util/util_0.test.ts > util > caches an expired token 7ms
+   ✓ tests/util/util_0.test.ts > util > rejects the default config 30ms
+   ✓ tests/util/util_0.test.ts > util > returns duplicate ids 38ms
+   ✓ tests/util/util_0.test.ts > util > retries an expired token 13ms
+   ✓ tests/util/util_0.test.ts > util > expires duplicate ids 36ms
+   ✓ tests/notify/notify_1.test.ts > notify > parses duplicate ids 20ms
+   ✓ tests/notify/notify_1.test.ts > notify > sorts unicode input 6ms
+   ✓ tests/notify/notify_1.test.ts > notify > parses duplicate ids 20ms
+   ✓ tests/notify/notify_1.test.ts > notify > locks an empty list 26ms
+   ✓ tests/notify/notify_1.test.ts > notify > refunds duplicate ids 10ms
+   ✓ tests/notify/notify_1.test.ts > notify > locks unicode input 38ms
+   ✓ tests/notify/notify_1.test.ts > notify > parses an expired token 15ms
+   ✓ tests/notify/notify_1.test.ts > notify > returns unicode input 38ms
+   ✓ tests/notify/notify_1.test.ts > notify > refunds a large payload 20ms
+   ✓ tests/notify/notify_1.test.ts > notify > caches concurrent calls 7ms
+   ✓ tests/notify/notify_1.test.ts > notify > validates a closed pool 27ms
+   ✓ tests/notify/notify_1.test.ts > notify > validates a closed pool 24ms
+   ✓ tests/notify/notify_1.test.ts > notify > merges concurrent calls 25ms
+   ✓ tests/notify/notify_1.test.ts > notify > retries an expired token 27ms
+   ✓ tests/notify/notify_1.test.ts > notify > refunds concurrent calls 7ms
+   ✓ tests/notify/notify_1.test.ts > notify > creates the default config 15ms
+   ✓ tests/notify/notify_1.test.ts > notify > parses an empty list 5ms
+   ✓ tests/notify/notify_1.test.ts > notify > expires unicode input 1ms
+   ✓ tests/notify/notify_1.test.ts > notify > retries a negative amount 5ms
+   ✓ tests/notify/notify_1.test.ts > notify > expires unicode input 11ms
+   ✓ tests/notify/notify_1.test.ts > notify > refunds a large payload 14ms
+   ✓ tests/notify/notify_1.test.ts > notify > refunds concurrent calls 33ms
+   ✓ tests/notify/notify_1.test.ts > notify > rejects a missing key 14ms
+   ✓ tests/notify/notify_1.test.ts > notify > sorts a closed pool 39ms
+   ✓ tests/notify/notify_1.test.ts > notify > retries a missing key 27ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > rounds duplicate ids 16ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > caches a missing key 36ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > refunds a missing key 1ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > sorts an empty list 21ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > validates an expired token 40ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > validates a negative amount 21ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > sorts a closed pool 3ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > returns duplicate ids 15ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > expires an expired token 18ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > parses a large payload 13ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > expires a closed pool 36ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > returns an expired token 20ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > validates the default config 23ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > caches duplicate ids 9ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > retries an empty list 6ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > creates a missing key 13ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > rounds an expired token 18ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > caches duplicate ids 29ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > retries a large payload 30ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > parses an expired token 10ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > rejects a closed pool 15ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > rejects duplicate ids 1ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > rounds an expired token 2ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > refunds a closed pool 7ms
+   ✓ tests/inventory/inventory_2.test.ts > inventory > merges unicode input 39ms
+   ✓ tests/db/db_3.test.ts > db > caches an empty list 16ms
+   ✓ tests/db/db_3.test.ts > db > creates a large payload 19ms
+   ✓ tests/db/db_3.test.ts > db > caches an empty list 39ms
+   ✓ tests/db/db_3.test.ts > db > rounds unicode input 5ms
+   ✓ tests/db/db_3.test.ts > db > handles a negative amount 32ms
+   ✓ tests/db/db_3.test.ts > db > locks a closed pool 36ms
+   ✓ tests/db/db_3.test.ts > db > returns the default config 20ms
+   ✓ tests/db/db_3.test.ts > db > merges unicode input 0ms
+   ✓ tests/db/db_3.test.ts > db > merges duplicate ids 38ms
+   ✓ tests/db/db_3.test.ts > db > returns a missing key 0ms
+   ✓ tests/db/db_3.test.ts > db > locks a negative amount 25ms
+   ✓ tests/db/db_3.test.ts > db > rejects a negative amount 28ms
+   ✓ tests/db/db_3.test.ts > db > merges an empty list 34ms
+   ✓ tests/db/db_3.test.ts > db > returns an expired token 15ms
+   ✓ tests/db/db_3.test.ts > db > rejects unicode input 36ms
+   ✓ tests/db/db_3.test.ts > db > locks an expired token 8ms
+   ✓ tests/db/db_3.test.ts > db > creates a closed pool 1ms
+   ✓ tests/db/db_3.test.ts > db > sorts a large payload 39ms
+   ✓ tests/db/db_3.test.ts > db > locks the default config 6ms
+   ✓ tests/db/db_3.test.ts > db > caches unicode input 2ms
+   ✓ tests/db/db_3.test.ts > db > refunds an expired token 24ms
+   ✓ tests/db/db_3.test.ts > db > expires an expired token 2ms
+   ✓ tests/db/db_3.test.ts > db > sorts a negative amount 25ms
+   ✓ tests/db/db_3.test.ts > db > caches a closed pool 9ms
+   ✓ tests/db/db_3.test.ts > db > caches a missing key 38ms
+   ✓ tests/http/http_4.test.ts > http > returns a negative amount 24ms
+   ✓ tests/http/http_4.test.ts > http > validates concurrent calls 16ms
+   ✓ tests/http/http_4.test.ts > http > parses concurrent calls 29ms
+   ✓ tests/http/http_4.test.ts > http > rejects a negative amount 26ms
+   ✓ tests/http/http_4.test.ts > http > expires a closed pool 35ms
+   ✓ tests/http/http_4.test.ts > http > retries the default config 6ms
+   ✓ tests/http/http_4.test.ts > http > retries a negative amount 16ms
+   ✓ tests/http/http_4.test.ts > http > handles duplicate ids 37ms
+   ✓ tests/http/http_4.test.ts > http > retries duplicate ids 37ms
+   ✓ tests/http/http_4.test.ts > http > rejects concurrent calls 35ms
+   ✓ tests/http/http_4.test.ts > http > returns concurrent calls 32ms
+   ✓ tests/http/http_4.test.ts > http > parses the default config 14ms
+   ✓ tests/http/http_4.test.ts > http > locks an empty list 38ms
+   ✓ tests/http/http_4.test.ts > http > rounds concurrent calls 12ms
+   ✓ tests/http/http_4.test.ts > http > returns a large payload 11ms
+   ✓ tests/http/http_4.test.ts > http > handles an empty list 29ms
+   ✓ tests/http/http_4.test.ts > http > handles unicode input 1ms
+   ✓ tests/http/http_4.test.ts > http > merges an empty list 30ms
+   ✓ tests/http/http_4.test.ts > http > validates concurrent calls 13ms
+   ✓ tests/http/http_4.test.ts > http > refunds an expired token 12ms
+   ✓ tests/http/http_4.test.ts > http > rounds a closed pool 30ms
+   ✓ tests/http/http_4.test.ts > http > expires concurrent calls 15ms
+   ✓ tests/http/http_4.test.ts > http > refunds duplicate ids 12ms
+   ✓ tests/http/http_4.test.ts > http > caches concurrent calls 11ms
+   ✓ tests/http/http_4.test.ts > http > expires a large payload 7ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > merges an expired token 40ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > sorts duplicate ids 24ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > validates a large payload 35ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > returns an empty list 24ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > creates a missing key 29ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > handles unicode input 7ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > caches duplicate ids 19ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > rounds a closed pool 33ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > returns a closed pool 14ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > returns an empty list 29ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > rounds a closed pool 20ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > returns a negative amount 26ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > returns a closed pool 32ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > refunds a negative amount 21ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > sorts concurrent calls 39ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > merges an empty list 35ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > rounds a closed pool 9ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > rejects a closed pool 16ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > validates a closed pool 16ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > caches an expired token 1ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > parses duplicate ids 39ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > validates an expired token 8ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > rejects a closed pool 11ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > parses duplicate ids 27ms
+   ✓ tests/inventory/inventory_5.test.ts > inventory > returns a large payload 8ms
+   ✓ tests/http/http_6.test.ts > http > sorts duplicate ids 26ms
+   ✓ tests/http/http_6.test.ts > http > caches the default config 7ms
+   ✓ tests/http/http_6.test.ts > http > refunds concurrent calls 24ms
+   ✓ tests/http/http_6.test.ts > http > parses concurrent calls 19ms
+   ✓ tests/http/http_6.test.ts > http > retries a negative amount 8ms
+   ✓ tests/http/http_6.test.ts > http > expires a closed pool 25ms
+   ✓ tests/http/http_6.test.ts > http > rejects a large payload 7ms
+   ✓ tests/http/http_6.test.ts > http > sorts an empty list 21ms
+   ✓ tests/http/http_6.test.ts > http > rounds unicode input 1ms
+   ✓ tests/http/http_6.test.ts > http > retries an empty list 32ms
+   ✓ tests/http/http_6.test.ts > http > retries unicode input 25ms
+   ✓ tests/http/http_6.test.ts > http > validates an expired token 34ms
+   ✓ tests/http/http_6.test.ts > http > locks a missing key 0ms
+   ✓ tests/http/http_6.test.ts > http > merges the default config 21ms
+   ✓ tests/http/http_6.test.ts > http > rejects unicode input 9ms
+   ✓ tests/http/http_6.test.ts > http > merges concurrent calls 5ms
+   ✓ tests/http/http_6.test.ts > http > parses a negative amount 29ms
+   ✓ tests/http/http_6.test.ts > http > rounds duplicate ids 20ms
+   ✓ tests/http/http_6.test.ts > http > sorts duplicate ids 28ms
+   ✓ tests/http/http_6.test.ts > http > merges a large payload 8ms
+   ✓ tests/http/http_6.test.ts > http > creates an expired token 25ms
+   ✓ tests/http/http_6.test.ts > http > returns duplicate ids 39ms
+   ✓ tests/http/http_6.test.ts > http > rounds duplicate ids 9ms
+   ✓ tests/http/http_6.test.ts > http > merges an empty list 12ms
+   ✓ tests/http/http_6.test.ts > http > validates a negative amount 40ms
+   ✓ tests/geo/geo_7.test.ts > geo > rounds a closed pool 40ms
+   ✓ tests/geo/geo_7.test.ts > geo > merges a closed pool 24ms
+   ✓ tests/geo/geo_7.test.ts > geo > sorts a large payload 22ms
+   ✓ tests/geo/geo_7.test.ts > geo > creates a large payload 8ms
+   ✓ tests/geo/geo_7.test.ts > geo > rounds unicode input 27ms
+   ✓ tests/geo/geo_7.test.ts > geo > returns the default config 12ms
+   ✓ tests/geo/geo_7.test.ts > geo > creates a missing key 7ms
+   ✓ tests/geo/geo_7.test.ts > geo > locks duplicate ids 14ms
+   ✓ tests/geo/geo_7.test.ts > geo > parses a closed pool 30ms
+   ✓ tests/geo/geo_7.test.ts > geo > returns a large payload 6ms
+   ✓ tests/geo/geo_7.test.ts > geo > refunds a closed pool 28ms
+   ✓ tests/geo/geo_7.test.ts > geo > merges a closed pool 28ms
+   ✓ tests/geo/geo_7.test.ts > geo > rounds unicode input 10ms
+   ✓ tests/geo/geo_7.test.ts > geo > caches unicode input 39ms
+   ✓ tests/geo/geo_7.test.ts > geo > handles an expired token 33ms
+   ✓ tests/geo/geo_7.test.ts > geo > parses duplicate ids 38ms
+   ✓ tests/geo/geo_7.test.ts > geo > rounds a missing key 8ms
+   ✓ tests/geo/geo_7.test.ts > geo > validates a closed pool 16ms
+   ✓ tests/geo/geo_7.test.ts > geo > merges an empty list 1ms
+   ✓ tests/geo/geo_7.test.ts > geo > refunds a large payload 5ms
+   ✓ tests/geo/geo_7.test.ts > geo > refunds a closed pool 8ms
+   ✓ tests/geo/geo_7.test.ts > geo > rejects an empty list 7ms
+   ✓ tests/geo/geo_7.test.ts > geo > returns duplicate ids 36ms
+   ✓ tests/geo/geo_7.test.ts > geo > caches concurrent calls 13ms
+   ✓ tests/geo/geo_7.test.ts > geo > validates unicode input 10ms
+   ✓ tests/notify/notify_8.test.ts > notify > retries concurrent calls 39ms
+   ✓ tests/notify/notify_8.test.ts > notify > validates an empty list 36ms
+   ✓ tests/notify/notify_8.test.ts > notify > validates a negative amount 4ms
+   ✓ tests/notify/notify_8.test.ts > notify > handles an expired token 40ms
+   ✓ tests/notify/notify_8.test.ts > notify > parses unicode input 8ms
+   ✓ tests/notify/notify_8.test.ts > notify > retries concurrent calls 13ms
+   ✓ tests/notify/notify_8.test.ts > notify > validates concurrent calls 2ms
+   ✓ tests/notify/notify_8.test.ts > notify > retries the default config 5ms
+   ✓ tests/notify/notify_8.test.ts > notify > creates unicode input 9ms
+   ✓ tests/notify/notify_8.test.ts > notify > retries duplicate ids 35ms
+   ✓ tests/notify/notify_8.test.ts > notify > refunds concurrent calls 25ms
+   ✓ tests/notify/notify_8.test.ts > notify > returns duplicate ids 8ms
+   ✓ tests/notify/notify_8.test.ts > notify > expires a closed pool 21ms
+   ✓ tests/notify/notify_8.test.ts > notify > refunds a large payload 26ms
+   ✓ tests/notify/notify_8.test.ts > notify > validates unicode input 20ms
+   ✓ tests/notify/notify_8.test.ts > notify > returns a large payload 18ms
+   ✓ tests/notify/notify_8.test.ts > notify > rejects concurrent calls 13ms
+   ✓ tests/notify/notify_8.test.ts > notify > returns a large payload 13ms
+   ✓ tests/notify/notify_8.test.ts > notify > returns the default config 1ms
+   ✓ tests/notify/notify_8.test.ts > notify > retries a closed pool 27ms
+   ✓ tests/notify/notify_8.test.ts > notify > retries an empty list 23ms
+   ✓ tests/notify/notify_8.test.ts > notify > rejects a missing key 33ms
+   ✓ tests/notify/notify_8.test.ts > notify > returns an expired token 16ms
+   ✓ tests/notify/notify_8.test.ts > notify > rounds an expired token 20ms
+   ✓ tests/notify/notify_8.test.ts > notify > merges a negative amount 15ms
+   ✓ tests/http/http_9.test.ts > http > expires duplicate ids 38ms
+   ✓ tests/http/http_9.test.ts > http > rounds a closed pool 26ms
+   ✓ tests/http/http_9.test.ts > http > handles a missing key 5ms
+   ✓ tests/http/http_9.test.ts > http > sorts the default config 19ms
+   ✓ tests/http/http_9.test.ts > http > validates unicode input 24ms
+   ✓ tests/http/http_9.test.ts > http > sorts a large payload 17ms
+   ✓ tests/http/http_9.test.ts > http > locks a closed pool 30ms
+   ✓ tests/http/http_9.test.ts > http > creates an expired token 37ms
+   ✓ tests/http/http_9.test.ts > http > returns a missing key 2ms
+   ✓ tests/http/http_9.test.ts > http > caches unicode input 34ms
+   ✓ tests/http/http_9.test.ts > http > merges a negative amount 2ms
+   ✓ tests/http/http_9.test.ts > http > locks a large payload 24ms
+   ✓ tests/http/http_9.test.ts > http > parses concurrent calls 32ms
+   ✓ tests/http/http_9.test.ts > http > rounds a closed pool 12ms
+   ✓ tests/http/http_9.test.ts > http > handles a missing key 20ms
+   ✓ tests/http/http_9.test.ts > http > returns the default config 22ms
+   ✓ tests/http/http_9.test.ts > http > refunds duplicate ids 25ms
+   ✓ tests/http/http_9.test.ts > http > rounds unicode input 6ms
+   ✓ tests/http/http_9.test.ts > http > creates an empty list 31ms
+   ✓ tests/http/http_9.test.ts > http > creates an empty list 3ms
+   ✓ tests/http/http_9.test.ts > http > parses concurrent calls 18ms
+   ✓ tests/http/http_9.test.ts > http > rejects the default config 39ms
+   ✓ tests/http/http_9.test.ts > http > retries concurrent calls 15ms
+   ✓ tests/http/http_9.test.ts > http > rejects duplicate ids 23ms
+   ✓ tests/http/http_9.test.ts > http > rejects a missing key 3ms
+   ✓ tests/auth/auth_10.test.ts > auth > handles the default config 29ms
+   ✓ tests/auth/auth_10.test.ts > auth > caches unicode input 16ms
+   ✓ tests/auth/auth_10.test.ts > auth > rounds a missing key 6ms
+   ✓ tests/auth/auth_10.test.ts > auth > retries duplicate ids 16ms
+   ✓ tests/auth/auth_10.test.ts > auth > creates a missing key 39ms
+   ✓ tests/auth/auth_10.test.ts > auth > refunds duplicate ids 18ms
+   ✓ tests/auth/auth_10.test.ts > auth > caches concurrent calls 4ms
+   ✓ tests/auth/auth_10.test.ts > auth > merges a negative amount 7ms
+   ✓ tests/auth/auth_10.test.ts > auth > sorts duplicate ids 24ms
+   ✓ tests/auth/auth_10.test.ts > auth > retries unicode input 28ms
+   ✓ tests/auth/auth_10.test.ts > auth > handles a missing key 27ms
+   ✓ tests/auth/auth_10.test.ts > auth > sorts a large payload 38ms
+   ✓ tests/auth/auth_10.test.ts > auth > handles duplicate ids 14ms
+   ✓ tests/auth/auth_10.test.ts > auth > caches a large payload 14ms
+   ✓ tests/auth/auth_10.test.ts > auth > validates duplicate ids 31ms
+   ✓ tests/auth/auth_10.test.ts > auth > retries an empty list 6ms
+   ✓ tests/auth/auth_10.test.ts > auth > rejects a closed pool 21ms
+   ✓ tests/auth/auth_10.test.ts > auth > creates the default config 30ms
+   ✓ tests/auth/auth_10.test.ts > auth > rounds concurrent calls 26ms
+   ✓ tests/auth/auth_10.test.ts > auth > rounds a closed pool 7ms
+   ✓ tests/auth/auth_10.test.ts > auth > merges concurrent calls 20ms
+   ✓ tests/auth/auth_10.test.ts > auth > locks the default config 23ms
+   ✓ tests/auth/auth_10.test.ts > auth > handles concurrent calls 6ms
+   ✓ tests/auth/auth_10.test.ts > auth > sorts duplicate ids 23ms
+   ✓ tests/auth/auth_10.test.ts > auth > locks unicode input 7ms
+   ✓ tests/notify/notify_11.test.ts > notify > validates an empty list 6ms
+   ✓ tests/notify/notify_11.test.ts > notify > validates a missing key 40ms
+   ✓ tests/notify/notify_11.test.ts > notify > locks an expired token 12ms
+   ✓ tests/notify/notify_11.test.ts > notify > retries concurrent calls 10ms
+   ✓ tests/notify/notify_11.test.ts > notify > returns unicode input 4ms
+   ✓ tests/notify/notify_11.test.ts > notify > locks a missing key 19ms
+   ✓ tests/notify/notify_11.test.ts > notify > rejects a missing key 37ms
+   ✓ tests/notify/notify_11.test.ts > notify > caches an expired token 27ms
+   ✓ tests/notify/notify_11.test.ts > notify > locks concurrent calls 30ms
+   ✓ tests/notify/notify_11.test.ts > notify > validates concurrent calls 2ms
+   ✓ tests/notify/notify_11.test.ts > notify > parses a missing key 37ms
+   ✓ tests/notify/notify_11.test.ts > notify > rounds the default config 20ms
+   ✓ tests/notify/notify_11.test.ts > notify > returns a large payload 23ms
+   ✓ tests/notify/notify_11.test.ts > notify > rounds a missing key 38ms
+   ✓ tests/notify/notify_11.test.ts > notify > locks an empty list 14ms
+   ✓ tests/notify/notify_11.test.ts > notify > sorts an expired token 9ms
+   ✓ tests/notify/notify_11.test.ts > notify > creates a closed pool 39ms
+   ✓ tests/notify/notify_11.test.ts > notify > rounds a missing key 12ms
+   ✓ tests/notify/notify_11.test.ts > notify > parses unicode input 10ms
+   ✓ tests/notify/notify_11.test.ts > notify > locks an empty list 15ms
+   ✓ tests/notify/notify_11.test.ts > notify > rejects a missing key 8ms
+   ✓ tests/notify/notify_11.test.ts > notify > returns duplicate ids 10ms
+   ✓ tests/notify/notify_11.test.ts > notify > parses the default config 8ms
+   ✓ tests/notify/notify_11.test.ts > notify > sorts an expired token 28ms
+   ✓ tests/notify/notify_11.test.ts > notify > rejects a closed pool 20ms
+   ✓ tests/orders/orders_12.test.ts > orders > merges a negative amount 3ms
+   ✓ tests/orders/orders_12.test.ts > orders > rejects an empty list 40ms
+   ✓ tests/orders/orders_12.test.ts > orders > expires a large payload 30ms
+   ✓ tests/orders/orders_12.test.ts > orders > handles a large payload 4ms
+   ✓ tests/orders/orders_12.test.ts > orders > merges a large payload 12ms
+   ✓ tests/orders/orders_12.test.ts > orders > expires concurrent calls 14ms
+   ✓ tests/orders/orders_12.test.ts > orders > rejects a negative amount 24ms
+   ✓ tests/orders/orders_12.test.ts > orders > expires the default config 0ms
+   ✓ tests/orders/orders_12.test.ts > orders > parses concurrent calls 28ms
+   ✓ tests/orders/orders_12.test.ts > orders > rejects a closed pool 24ms
+   ✓ tests/orders/orders_12.test.ts > orders > rounds an expired token 22ms
+   ✓ tests/orders/orders_12.test.ts > orders > locks a missing key 0ms
+   ✓ tests/orders/orders_12.test.ts > orders > rounds a missing key 40ms
+   ✓ tests/orders/orders_12.test.ts > orders > sorts an expired token 0ms
+   ✓ tests/orders/orders_12.test.ts > orders > sorts a closed pool 8ms
+   ✓ tests/orders/orders_12.test.ts > orders > rejects duplicate ids 16ms
+   ✓ tests/orders/orders_12.test.ts > orders > handles a negative amount 16ms
+   ✓ tests/orders/orders_12.test.ts > orders > parses a missing key 37ms
+   ✓ tests/orders/orders_12.test.ts > orders > sorts an empty list 36ms
+   ✓ tests/orders/orders_12.test.ts > orders > parses unicode input 31ms
+   ✓ tests/orders/orders_12.test.ts > orders > locks an expired token 37ms
+   ✓ tests/orders/orders_12.test.ts > orders > handles a closed pool 40ms
+   ✓ tests/orders/orders_12.test.ts > orders > rounds unicode input 33ms
+   ✓ tests/orders/orders_12.test.ts > orders > sorts an expired token 22ms
+   ✓ tests/orders/orders_12.test.ts > orders > parses an empty list 34ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > creates the default config 25ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > validates a negative amount 5ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > expires a large payload 26ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > handles a missing key 3ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > retries a missing key 14ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > merges a missing key 26ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > creates a missing key 38ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > creates the default config 9ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > returns unicode input 22ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > validates duplicate ids 27ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > expires a large payload 25ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > retries an empty list 25ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > locks a missing key 2ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > sorts a closed pool 9ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > creates an expired token 27ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > retries the default config 2ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > merges concurrent calls 5ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > locks duplicate ids 27ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > rounds a negative amount 17ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > creates unicode input 33ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > returns a negative amount 29ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > expires a missing key 36ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > validates a closed pool 31ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > returns a closed pool 23ms
+   ✓ tests/pricing/pricing_13.test.ts > pricing > creates a missing key 26ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > returns an expired token 13ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > refunds an empty list 11ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > validates an empty list 5ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > handles a closed pool 6ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > handles the default config 18ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > parses an empty list 24ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > expires the default config 5ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > refunds a closed pool 5ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > merges an empty list 17ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > caches a negative amount 13ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > creates concurrent calls 16ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > rounds concurrent calls 40ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > refunds the default config 22ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > sorts a negative amount 6ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > sorts duplicate ids 1ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > caches duplicate ids 17ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > validates concurrent calls 11ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > validates a large payload 36ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > returns unicode input 33ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > validates a missing key 29ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > parses a negative amount 25ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > sorts concurrent calls 8ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > caches a large payload 30ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > merges concurrent calls 35ms
+   ✓ tests/dispatch/dispatch_14.test.ts > dispatch > returns an empty list 23ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > validates a negative amount 33ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > expires a negative amount 18ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > caches unicode input 35ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > rejects a large payload 29ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > creates the default config 27ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > caches concurrent calls 4ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > caches a large payload 38ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > locks unicode input 33ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > creates a closed pool 29ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > expires an empty list 39ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > handles an empty list 6ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > handles duplicate ids 35ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > returns an empty list 0ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > locks the default config 35ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > locks a large payload 35ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > locks a negative amount 7ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > rounds an empty list 22ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > validates a large payload 22ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > returns concurrent calls 6ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > rounds a closed pool 27ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > expires an expired token 25ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > validates an expired token 3ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > handles a missing key 12ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > handles unicode input 4ms
+   ✓ tests/dispatch/dispatch_15.test.ts > dispatch > sorts a large payload 27ms
+   ✓ tests/notify/notify_16.test.ts > notify > retries a closed pool 35ms
+   ✓ tests/notify/notify_16.test.ts > notify > rejects duplicate ids 38ms
+   ✓ tests/notify/notify_16.test.ts > notify > merges a missing key 20ms
+   ✓ tests/notify/notify_16.test.ts > notify > parses concurrent calls 27ms
+   ✓ tests/notify/notify_16.test.ts > notify > validates unicode input 27ms
+   ✓ tests/notify/notify_16.test.ts > notify > caches concurrent calls 5ms
+   ✓ tests/notify/notify_16.test.ts > notify > creates a missing key 18ms
+   ✓ tests/notify/notify_16.test.ts > notify > rejects duplicate ids 13ms
+   ✓ tests/notify/notify_16.test.ts > notify > returns an expired token 2ms
+   ✓ tests/notify/notify_16.test.ts > notify > expires a missing key 5ms
+   ✓ tests/notify/notify_16.test.ts > notify > returns the default config 26ms
+   ✓ tests/notify/notify_16.test.ts > notify > locks a large payload 14ms
+   ✓ tests/notify/notify_16.test.ts > notify > retries a missing key 33ms
+   ✓ tests/notify/notify_16.test.ts > notify > returns a missing key 5ms
+   ✓ tests/notify/notify_16.test.ts > notify > parses unicode input 23ms
+   ✓ tests/notify/notify_16.test.ts > notify > rounds unicode input 9ms
+   ✓ tests/notify/notify_16.test.ts > notify > parses unicode input 37ms
+   ✓ tests/notify/notify_16.test.ts > notify > caches a missing key 7ms
+   ✓ tests/notify/notify_16.test.ts > notify > handles the default config 12ms
+   ✓ tests/notify/notify_16.test.ts > notify > locks a missing key 18ms
+   ✓ tests/notify/notify_16.test.ts > notify > merges a negative amount 25ms
+   ✓ tests/notify/notify_16.test.ts > notify > caches duplicate ids 1ms
+   ✓ tests/notify/notify_16.test.ts > notify > expires a negative amount 28ms
+   ✓ tests/notify/notify_16.test.ts > notify > locks duplicate ids 37ms
+   ✓ tests/notify/notify_16.test.ts > notify > returns duplicate ids 13ms
+   ✓ tests/store/store_17.test.ts > store > returns an empty list 40ms
+   ✓ tests/store/store_17.test.ts > store > retries a missing key 28ms
+   ✓ tests/store/store_17.test.ts > store > retries unicode input 34ms
+   ✓ tests/store/store_17.test.ts > store > refunds a missing key 33ms
+   ✓ tests/store/store_17.test.ts > store > sorts concurrent calls 22ms
+   ✓ tests/store/store_17.test.ts > store > retries a missing key 6ms
+   ✓ tests/store/store_17.test.ts > store > retries an empty list 24ms
+   ✓ tests/store/store_17.test.ts > store > validates an empty list 27ms
+   ✓ tests/store/store_17.test.ts > store > parses a missing key 38ms
+   ✓ tests/store/store_17.test.ts > store > rejects unicode input 5ms
+   ✓ tests/store/store_17.test.ts > store > returns the default config 1ms
+   ✓ tests/store/store_17.test.ts > store > expires duplicate ids 39ms
+   ✓ tests/store/store_17.test.ts > store > validates unicode input 25ms
+   ✓ tests/store/store_17.test.ts > store > returns an expired token 0ms
+   ✓ tests/store/store_17.test.ts > store > returns concurrent calls 30ms
+   ✓ tests/store/store_17.test.ts > store > locks an empty list 25ms
+   ✓ tests/store/store_17.test.ts > store > handles an empty list 26ms
+   ✓ tests/store/store_17.test.ts > store > rejects an expired token 0ms
+   ✓ tests/store/store_17.test.ts > store > expires concurrent calls 19ms
+   ✓ tests/store/store_17.test.ts > store > locks duplicate ids 31ms
+   ✓ tests/store/store_17.test.ts > store > validates a missing key 36ms
+   ✓ tests/store/store_17.test.ts > store > merges a large payload 27ms
+   ✓ tests/store/store_17.test.ts > store > validates a large payload 10ms
+   ✓ tests/store/store_17.test.ts > store > retries duplicate ids 40ms
+   ✓ tests/store/store_17.test.ts > store > retries an expired token 30ms
+   ✓ tests/auth/auth_18.test.ts > auth > rejects an empty list 5ms
+   ✓ tests/auth/auth_18.test.ts > auth > sorts an expired token 36ms
+   ✓ tests/auth/auth_18.test.ts > auth > caches unicode input 31ms
+   ✓ tests/auth/auth_18.test.ts > auth > creates concurrent calls 11ms
+   ✓ tests/auth/auth_18.test.ts > auth > merges concurrent calls 0ms
+   ✓ tests/auth/auth_18.test.ts > auth > refunds concurrent calls 10ms
+   ✓ tests/auth/auth_18.test.ts > auth > rejects a closed pool 21ms
+   ✓ tests/auth/auth_18.test.ts > auth > expires duplicate ids 14ms
+   ✓ tests/auth/auth_18.test.ts > auth > merges an empty list 30ms
+   ✓ tests/auth/auth_18.test.ts > auth > creates duplicate ids 12ms
+   ✓ tests/auth/auth_18.test.ts > auth > handles the default config 22ms
+   ✓ tests/auth/auth_18.test.ts > auth > parses a closed pool 38ms
+   ✓ tests/auth/auth_18.test.ts > auth > refunds the default config 21ms
+   ✓ tests/auth/auth_18.test.ts > auth > refunds a negative amount 6ms
+   ✓ tests/auth/auth_18.test.ts > auth > retries a large payload 3ms
+   ✓ tests/auth/auth_18.test.ts > auth > expires duplicate ids 0ms
+   ✓ tests/auth/auth_18.test.ts > auth > returns the default config 5ms
+   ✓ tests/auth/auth_18.test.ts > auth > locks a closed pool 15ms
+   ✓ tests/auth/auth_18.test.ts > auth > returns duplicate ids 15ms
+   ✓ tests/auth/auth_18.test.ts > auth > locks an empty list 13ms
+   ✓ tests/auth/auth_18.test.ts > auth > handles a negative amount 1ms
+   ✓ tests/auth/auth_18.test.ts > auth > sorts an expired token 20ms
+   ✓ tests/auth/auth_18.test.ts > auth > parses a negative amount 22ms
+   ✓ tests/auth/auth_18.test.ts > auth > sorts a negative amount 26ms
+   ✓ tests/auth/auth_18.test.ts > auth > retries a large payload 2ms
+   ✓ tests/db/db_19.test.ts > db > rounds an expired token 39ms
+   ✓ tests/db/db_19.test.ts > db > merges an expired token 37ms
+   ✓ tests/db/db_19.test.ts > db > rounds a closed pool 2ms
+   ✓ tests/db/db_19.test.ts > db > returns a negative amount 21ms
+   ✓ tests/db/db_19.test.ts > db > expires concurrent calls 35ms
+   ✓ tests/db/db_19.test.ts > db > retries a missing key 17ms
+   ✓ tests/db/db_19.test.ts > db > handles duplicate ids 1ms
+   ✓ tests/db/db_19.test.ts > db > refunds a negative amount 28ms
+   ✓ tests/db/db_19.test.ts > db > sorts concurrent calls 11ms
+   ✓ tests/db/db_19.test.ts > db > handles an empty list 22ms
+   ✓ tests/db/db_19.test.ts > db > returns an empty list 35ms
+   ✓ tests/db/db_19.test.ts > db > refunds a large payload 19ms
+   ✓ tests/db/db_19.test.ts > db > handles a missing key 25ms
+   ✓ tests/db/db_19.test.ts > db > rejects a missing key 1ms
+   ✓ tests/db/db_19.test.ts > db > rejects unicode input 6ms
+   ✓ tests/db/db_19.test.ts > db > rounds an empty list 35ms
+   ✓ tests/db/db_19.test.ts > db > caches a closed pool 3ms
+   ✓ tests/db/db_19.test.ts > db > creates an expired token 17ms
+   ✓ tests/db/db_19.test.ts > db > sorts unicode input 35ms
+   ✓ tests/db/db_19.test.ts > db > sorts unicode input 1ms
+   ✓ tests/db/db_19.test.ts > db > retries a missing key 40ms
+   ✓ tests/db/db_19.test.ts > db > creates unicode input 24ms
+   ✓ tests/db/db_19.test.ts > db > validates a closed pool 40ms
+   ✓ tests/db/db_19.test.ts > db > parses an expired token 1ms
+   ✓ tests/db/db_19.test.ts > db > sorts an empty list 28ms
+   ✓ tests/geo/geo_20.test.ts > geo > refunds duplicate ids 23ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles a closed pool 23ms
+   ✓ tests/geo/geo_20.test.ts > geo > creates a missing key 14ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles a large payload 20ms
+   ✓ tests/geo/geo_20.test.ts > geo > expires unicode input 12ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles a large payload 35ms
+   ✓ tests/geo/geo_20.test.ts > geo > retries the default config 31ms
+   ✓ tests/geo/geo_20.test.ts > geo > sorts concurrent calls 25ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles an expired token 8ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles a closed pool 14ms
+   ✓ tests/geo/geo_20.test.ts > geo > refunds a negative amount 39ms
+   ✓ tests/geo/geo_20.test.ts > geo > expires an empty list 38ms
+   ✓ tests/geo/geo_20.test.ts > geo > sorts an expired token 33ms
+   ✓ tests/geo/geo_20.test.ts > geo > retries an expired token 22ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles duplicate ids 16ms
+   ✓ tests/geo/geo_20.test.ts > geo > locks a closed pool 32ms
+   ✓ tests/geo/geo_20.test.ts > geo > locks an empty list 20ms
+   ✓ tests/geo/geo_20.test.ts > geo > handles a closed pool 32ms
+   ✓ tests/geo/geo_20.test.ts > geo > parses a closed pool 12ms
+   ✓ tests/geo/geo_20.test.ts > geo > refunds a large payload 29ms
+   ✓ tests/geo/geo_20.test.ts > geo > locks a closed pool 26ms
+   ✓ tests/geo/geo_20.test.ts > geo > expires a negative amount 8ms
+   ✓ tests/geo/geo_20.test.ts > geo > expires a negative amount 37ms
+   ✓ tests/geo/geo_20.test.ts > geo > rejects a large payload 28ms
+   ✓ tests/geo/geo_20.test.ts > geo > expires a large payload 28ms
+   ✓ tests/geo/geo_21.test.ts > geo > creates a large payload 40ms
+   ✓ tests/geo/geo_21.test.ts > geo > parses a missing key 4ms
+   ✓ tests/geo/geo_21.test.ts > geo > expires duplicate ids 21ms
+   ✓ tests/geo/geo_21.test.ts > geo > parses an expired token 1ms
+   ✓ tests/geo/geo_21.test.ts > geo > expires a negative amount 35ms
+   ✓ tests/geo/geo_21.test.ts > geo > locks a closed pool 27ms
+   ✓ tests/geo/geo_21.test.ts > geo > rejects an expired token 33ms
+   ✓ tests/geo/geo_21.test.ts > geo > caches a missing key 33ms
+   ✓ tests/geo/geo_21.test.ts > geo > caches concurrent calls 10ms
+   ✓ tests/geo/geo_21.test.ts > geo > expires an empty list 3ms
+   ✓ tests/geo/geo_21.test.ts > geo > expires an expired token 16ms
+   ✓ tests/geo/geo_21.test.ts > geo > creates a closed pool 29ms
+   ✓ tests/geo/geo_21.test.ts > geo > expires a negative amount 13ms
+   ✓ tests/geo/geo_21.test.ts > geo > returns a large payload 7ms
+   ✓ tests/geo/geo_21.test.ts > geo > merges an expired token 5ms
+   ✓ tests/geo/geo_21.test.ts > geo > locks concurrent calls 1ms
+   ✓ tests/geo/geo_21.test.ts > geo > parses an empty list 16ms
+   ✓ tests/geo/geo_21.test.ts > geo > handles an empty list 17ms
+   ✓ tests/geo/geo_21.test.ts > geo > merges an empty list 38ms
+   ✓ tests/geo/geo_21.test.ts > geo > sorts an expired token 3ms
+   ✓ tests/geo/geo_21.test.ts > geo > creates unicode input 34ms
+   ✓ tests/geo/geo_21.test.ts > geo > rounds an expired token 13ms
+   ✓ tests/geo/geo_21.test.ts > geo > refunds the default config 23ms
+   ✓ tests/geo/geo_21.test.ts > geo > merges a large payload 28ms
+   ✓ tests/geo/geo_21.test.ts > geo > parses duplicate ids 27ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > refunds duplicate ids 3ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > creates a negative amount 39ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > creates a negative amount 6ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > locks a negative amount 17ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > parses a negative amount 35ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > retries duplicate ids 4ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > caches unicode input 32ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > validates the default config 27ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > rejects the default config 34ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > expires duplicate ids 4ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > handles a large payload 26ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > handles concurrent calls 3ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > locks an expired token 29ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > returns an empty list 35ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > validates unicode input 1ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > rejects a closed pool 27ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > caches concurrent calls 12ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > caches an expired token 7ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > validates a missing key 5ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > returns unicode input 7ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > caches the default config 7ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > caches unicode input 12ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > locks an empty list 33ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > handles concurrent calls 10ms
+   ✓ tests/dispatch/dispatch_22.test.ts > dispatch > returns an expired token 17ms
+   ✓ tests/geo/geo_23.test.ts > geo > refunds a closed pool 2ms
+   ✓ tests/geo/geo_23.test.ts > geo > returns a closed pool 29ms
+   ✓ tests/geo/geo_23.test.ts > geo > rounds unicode input 28ms
+   ✓ tests/geo/geo_23.test.ts > geo > sorts concurrent calls 35ms
+   ✓ tests/geo/geo_23.test.ts > geo > parses a missing key 28ms
+   ✓ tests/geo/geo_23.test.ts > geo > validates an empty list 12ms
+   ✓ tests/geo/geo_23.test.ts > geo > sorts a closed pool 8ms
+   ✓ tests/geo/geo_23.test.ts > geo > refunds duplicate ids 15ms
+   ✓ tests/geo/geo_23.test.ts > geo > retries an expired token 23ms
+   ✓ tests/geo/geo_23.test.ts > geo > merges the default config 33ms
+   ✓ tests/geo/geo_23.test.ts > geo > rejects an empty list 30ms
+   ✓ tests/geo/geo_23.test.ts > geo > rounds duplicate ids 24ms
+   ✓ tests/geo/geo_23.test.ts > geo > handles unicode input 33ms
+   ✓ tests/geo/geo_23.test.ts > geo > caches the default config 4ms
+   ✓ tests/geo/geo_23.test.ts > geo > caches concurrent calls 3ms
+   ✓ tests/geo/geo_23.test.ts > geo > creates the default config 16ms
+   ✓ tests/geo/geo_23.test.ts > geo > expires an empty list 28ms
+   ✓ tests/geo/geo_23.test.ts > geo > parses an expired token 3ms
+   ✓ tests/geo/geo_23.test.ts > geo > validates unicode input 37ms
+   ✓ tests/geo/geo_23.test.ts > geo > validates a missing key 30ms
+   ✓ tests/geo/geo_23.test.ts > geo > parses concurrent calls 33ms
+   ✓ tests/geo/geo_23.test.ts > geo > creates a large payload 26ms
+   ✓ tests/geo/geo_23.test.ts > geo > creates duplicate ids 29ms
+   ✓ tests/geo/geo_23.test.ts > geo > caches unicode input 39ms
+   ✓ tests/geo/geo_23.test.ts > geo > rejects unicode input 12ms
+   ✓ tests/auth/auth_24.test.ts > auth > expires unicode input 28ms
+   ✓ tests/auth/auth_24.test.ts > auth > retries an expired token 7ms
+   ✓ tests/auth/auth_24.test.ts > auth > merges the default config 35ms
+   ✓ tests/auth/auth_24.test.ts > auth > locks a closed pool 5ms
+   ✓ tests/auth/auth_24.test.ts > auth > returns an expired token 21ms
+   ✓ tests/auth/auth_24.test.ts > auth > handles an empty list 18ms
+   ✓ tests/auth/auth_24.test.ts > auth > merges an expired token 40ms
+   ✓ tests/auth/auth_24.test.ts > auth > rejects a closed pool 24ms
+   ✓ tests/auth/auth_24.test.ts > auth > handles a large payload 12ms
+   ✓ tests/auth/auth_24.test.ts > auth > parses an expired token 25ms
+   ✓ tests/auth/auth_24.test.ts > auth > handles duplicate ids 14ms
+   ✓ tests/auth/auth_24.test.ts > auth > parses an empty list 28ms
+   ✓ tests/auth/auth_24.test.ts > auth > sorts a large payload 15ms
+   ✓ tests/auth/auth_24.test.ts > auth > rounds an empty list 37ms
+   ✓ tests/auth/auth_24.test.ts > auth > returns a large payload 3ms
+   ✓ tests/auth/auth_24.test.ts > auth > validates the default config 15ms
+   ✓ tests/auth/auth_24.test.ts > auth > sorts unicode input 22ms
+   ✓ tests/auth/auth_24.test.ts > auth > sorts the default config 12ms
+   ✓ tests/auth/auth_24.test.ts > auth > merges an expired token 37ms
+   ✓ tests/auth/auth_24.test.ts > auth > sorts the default config 10ms
+   ✓ tests/auth/auth_24.test.ts > auth > returns a closed pool 14ms
+   ✓ tests/auth/auth_24.test.ts > auth > caches an empty list 40ms
+   ✓ tests/auth/auth_24.test.ts > auth > returns concurrent calls 7ms
+   ✓ tests/auth/auth_24.test.ts > auth > caches unicode input 27ms
+   ✓ tests/auth/auth_24.test.ts > auth > expires a large payload 26ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > sorts a negative amount 30ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > creates a closed pool 20ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > returns a closed pool 30ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > refunds an empty list 10ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > expires a large payload 23ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > locks concurrent calls 20ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > sorts concurrent calls 16ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > validates unicode input 33ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > rejects an empty list 21ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > merges unicode input 27ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > merges an empty list 20ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > locks an empty list 11ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > handles unicode input 27ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > sorts a closed pool 21ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > rounds an empty list 4ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > caches unicode input 35ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > rounds an empty list 20ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > validates unicode input 7ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > handles the default config 16ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > caches duplicate ids 1ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > handles a negative amount 6ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > merges a closed pool 33ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > creates an empty list 26ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > merges duplicate ids 4ms
+   ✓ tests/inventory/inventory_25.test.ts > inventory > parses the default config 6ms
+   ✓ tests/db/db_26.test.ts > db > rejects concurrent calls 9ms
+   ✓ tests/db/db_26.test.ts > db > expires a missing key 36ms
+   ✓ tests/db/db_26.test.ts > db > rejects a large payload 39ms
+   ✓ tests/db/db_26.test.ts > db > validates an expired token 6ms
+   ✓ tests/db/db_26.test.ts > db > expires a closed pool 5ms
+   ✓ tests/db/db_26.test.ts > db > handles a negative amount 13ms
+   ✓ tests/db/db_26.test.ts > db > merges a closed pool 9ms
+   ✓ tests/db/db_26.test.ts > db > parses a closed pool 8ms
+   ✓ tests/db/db_26.test.ts > db > locks duplicate ids 10ms
+   ✓ tests/db/db_26.test.ts > db > locks the default config 9ms
+   ✓ tests/db/db_26.test.ts > db > parses a missing key 3ms
+   ✓ tests/db/db_26.test.ts > db > creates an empty list 39ms
+   ✓ tests/db/db_26.test.ts > db > rejects a large payload 34ms
+   ✓ tests/db/db_26.test.ts > db > rounds duplicate ids 21ms
+   ✓ tests/db/db_26.test.ts > db > rejects a negative amount 26ms
+   ✓ tests/db/db_26.test.ts > db > sorts an expired token 14ms
+   ✓ tests/db/db_26.test.ts > db > expires an empty list 23ms
+   ✓ tests/db/db_26.test.ts > db > rejects a large payload 28ms
+   ✓ tests/db/db_26.test.ts > db > caches a missing key 35ms
+   ✓ tests/db/db_26.test.ts > db > returns duplicate ids 3ms
+   ✓ tests/db/db_26.test.ts > db > refunds an empty list 1ms
+   ✓ tests/db/db_26.test.ts > db > creates a closed pool 12ms
+   ✓ tests/db/db_26.test.ts > db > creates duplicate ids 30ms
+   ✓ tests/db/db_26.test.ts > db > refunds a negative amount 31ms
+   ✓ tests/db/db_26.test.ts > db > handles an empty list 9ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > merges duplicate ids 39ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > parses unicode input 27ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > validates the default config 21ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > merges duplicate ids 4ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > handles a negative amount 40ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > caches a missing key 31ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > rejects an empty list 8ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > creates a negative amount 8ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > parses an expired token 29ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > validates the default config 18ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > expires duplicate ids 15ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > rounds an expired token 15ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > expires a negative amount 4ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > sorts unicode input 29ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > locks concurrent calls 21ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > merges duplicate ids 13ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > parses a negative amount 20ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > caches a closed pool 29ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > parses duplicate ids 25ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > rounds a negative amount 22ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > creates a large payload 10ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > creates a negative amount 13ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > locks concurrent calls 9ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > rounds a closed pool 36ms
+   ✓ tests/inventory/inventory_27.test.ts > inventory > returns unicode input 33ms
+   ✓ tests/util/util_28.test.ts > util > expires unicode input 40ms
+   ✓ tests/util/util_28.test.ts > util > locks concurrent calls 25ms
+   ✓ tests/util/util_28.test.ts > util > merges unicode input 20ms
+   ✓ tests/util/util_28.test.ts > util > refunds a closed pool 0ms
+   ✓ tests/util/util_28.test.ts > util > creates a negative amount 17ms
+   ✓ tests/util/util_28.test.ts > util > refunds a large payload 11ms
+   ✓ tests/util/util_28.test.ts > util > rounds a missing key 8ms
+   ✓ tests/util/util_28.test.ts > util > parses concurrent calls 35ms
+   ✓ tests/util/util_28.test.ts > util > creates the default config 12ms
+   ✓ tests/util/util_28.test.ts > util > returns concurrent calls 24ms
+   ✓ tests/util/util_28.test.ts > util > refunds a closed pool 0ms
+   ✓ tests/util/util_28.test.ts > util > sorts a large payload 2ms
+   ✓ tests/util/util_28.test.ts > util > returns the default config 10ms
+   ✓ tests/util/util_28.test.ts > util > merges unicode input 17ms
+   ✓ tests/util/util_28.test.ts > util > sorts a negative amount 37ms
+   ✓ tests/util/util_28.test.ts > util > retries concurrent calls 33ms
+   ✓ tests/util/util_28.test.ts > util > refunds duplicate ids 5ms
+   ✓ tests/util/util_28.test.ts > util > rejects an empty list 21ms
+   ✓ tests/util/util_28.test.ts > util > rounds a large payload 39ms
+   ✓ tests/util/util_28.test.ts > util > sorts an empty list 24ms
+   ✓ tests/util/util_28.test.ts > util > rejects a large payload 15ms
+   ✓ tests/util/util_28.test.ts > util > creates an expired token 20ms
+   ✓ tests/util/util_28.test.ts > util > merges a negative amount 13ms
+   ✓ tests/util/util_28.test.ts > util > parses duplicate ids 33ms
+   ✓ tests/util/util_28.test.ts > util > merges the default config 30ms
+   ✓ tests/notify/notify_29.test.ts > notify > validates unicode input 32ms
+   ✓ tests/notify/notify_29.test.ts > notify > rounds concurrent calls 31ms
+   ✓ tests/notify/notify_29.test.ts > notify > rounds an expired token 32ms
+   ✓ tests/notify/notify_29.test.ts > notify > refunds concurrent calls 15ms
+   ✓ tests/notify/notify_29.test.ts > notify > returns a closed pool 24ms
+   ✓ tests/notify/notify_29.test.ts > notify > refunds concurrent calls 29ms
+   ✓ tests/notify/notify_29.test.ts > notify > parses a large payload 15ms
+   ✓ tests/notify/notify_29.test.ts > notify > handles concurrent calls 17ms
+   ✓ tests/notify/notify_29.test.ts > notify > rejects a missing key 39ms
+   ✓ tests/notify/notify_29.test.ts > notify > validates concurrent calls 28ms
+   ✓ tests/notify/notify_29.test.ts > notify > creates the default config 14ms
+   ✓ tests/notify/notify_29.test.ts > notify > merges a negative amount 38ms
+   ✓ tests/notify/notify_29.test.ts > notify > refunds a closed pool 27ms
+   ✓ tests/notify/notify_29.test.ts > notify > returns an expired token 13ms
+   ✓ tests/notify/notify_29.test.ts > notify > parses concurrent calls 20ms
+   ✓ tests/notify/notify_29.test.ts > notify > merges duplicate ids 2ms
+   ✓ tests/notify/notify_29.test.ts > notify > parses a large payload 33ms
+   ✓ tests/notify/notify_29.test.ts > notify > merges an empty list 25ms
+   ✓ tests/notify/notify_29.test.ts > notify > validates a negative amount 18ms
+   ✓ tests/notify/notify_29.test.ts > notify > sorts unicode input 39ms
+   ✓ tests/notify/notify_29.test.ts > notify > handles a negative amount 19ms
+   ✓ tests/notify/notify_29.test.ts > notify > retries concurrent calls 20ms
+   ✓ tests/notify/notify_29.test.ts > notify > parses the default config 7ms
+   ✓ tests/notify/notify_29.test.ts > notify > parses the default config 1ms
+   ✓ tests/notify/notify_29.test.ts > notify > handles a negative amount 8ms
+   ✓ tests/db/db_30.test.ts > db > caches a missing key 2ms
+   ✓ tests/db/db_30.test.ts > db > creates the default config 32ms
+   ✓ tests/db/db_30.test.ts > db > locks a missing key 23ms
+   ✓ tests/db/db_30.test.ts > db > sorts duplicate ids 21ms
+   ✓ tests/db/db_30.test.ts > db > locks a closed pool 34ms
+   ✓ tests/db/db_30.test.ts > db > retries a closed pool 8ms
+   ✓ tests/db/db_30.test.ts > db > refunds duplicate ids 13ms
+   ✓ tests/db/db_30.test.ts > db > locks the default config 2ms
+   ✓ tests/db/db_30.test.ts > db > parses a negative amount 37ms
+   ✓ tests/db/db_30.test.ts > db > merges an empty list 18ms
+   ✓ tests/db/db_30.test.ts > db > sorts a missing key 30ms
+   ✓ tests/db/db_30.test.ts > db > locks concurrent calls 2ms
+   ✓ tests/db/db_30.test.ts > db > rounds unicode input 28ms
+   ✓ tests/db/db_30.test.ts > db > locks a negative amount 15ms
+   ✓ tests/db/db_30.test.ts > db > caches a large payload 4ms
+   ✓ tests/db/db_30.test.ts > db > refunds an expired token 23ms
+   ✓ tests/db/db_30.test.ts > db > caches unicode input 8ms
+   ✓ tests/db/db_30.test.ts > db > expires an expired token 38ms
+   ✓ tests/db/db_30.test.ts > db > caches unicode input 32ms
+   ✓ tests/db/db_30.test.ts > db > sorts a missing key 10ms
+   ✓ tests/db/db_30.test.ts > db > retries the default config 19ms
+   ✓ tests/db/db_30.test.ts > db > validates a large payload 16ms
+   ✓ tests/db/db_30.test.ts > db > parses a large payload 32ms
+   ✓ tests/db/db_30.test.ts > db > locks a missing key 31ms
+   ✓ tests/db/db_30.test.ts > db > retries an expired token 24ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > handles unicode input 33ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > refunds duplicate ids 34ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > caches concurrent calls 30ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > locks a negative amount 17ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > parses concurrent calls 17ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > validates an expired token 16ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > caches unicode input 32ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > rejects a large payload 8ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > handles an empty list 36ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > returns duplicate ids 40ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > rounds duplicate ids 13ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > parses concurrent calls 3ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > merges concurrent calls 33ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > creates a missing key 19ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > parses a negative amount 38ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > expires concurrent calls 25ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > parses duplicate ids 6ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > retries an empty list 2ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > sorts a closed pool 18ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > locks unicode input 33ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > sorts an empty list 26ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > locks an empty list 26ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > rounds an expired token 35ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > refunds a large payload 18ms
+   ✓ tests/inventory/inventory_31.test.ts > inventory > refunds unicode input 32ms
+   ✓ tests/auth/auth_32.test.ts > auth > sorts a large payload 15ms
+   ✓ tests/auth/auth_32.test.ts > auth > parses the default config 12ms
+   ✓ tests/auth/auth_32.test.ts > auth > rounds unicode input 17ms
+   ✓ tests/auth/auth_32.test.ts > auth > retries an expired token 8ms
+   ✓ tests/auth/auth_32.test.ts > auth > parses a missing key 1ms
+   ✓ tests/auth/auth_32.test.ts > auth > rejects a missing key 4ms
+   ✓ tests/auth/auth_32.test.ts > auth > rounds a closed pool 25ms
+   ✓ tests/auth/auth_32.test.ts > auth > caches a closed pool 30ms
+   ✓ tests/auth/auth_32.test.ts > auth > handles an expired token 10ms
+   ✓ tests/auth/auth_32.test.ts > auth > rejects concurrent calls 25ms
+   ✓ tests/auth/auth_32.test.ts > auth > retries the default config 3ms
+   ✓ tests/auth/auth_32.test.ts > auth > refunds unicode input 2ms
+   ✓ tests/auth/auth_32.test.ts > auth > sorts a closed pool 9ms
+   ✓ tests/auth/auth_32.test.ts > auth > merges concurrent calls 3ms
+   ✓ tests/auth/auth_32.test.ts > auth > sorts unicode input 17ms
+   ✓ tests/auth/auth_32.test.ts > auth > expires the default config 14ms
+   ✓ tests/auth/auth_32.test.ts > auth > validates the default config 11ms
+   ✓ tests/auth/auth_32.test.ts > auth > returns a negative amount 32ms
+   ✓ tests/auth/auth_32.test.ts > auth > refunds a large payload 25ms
+   ✓ tests/auth/auth_32.test.ts > auth > refunds a large payload 15ms
+   ✓ tests/auth/auth_32.test.ts > auth > retries duplicate ids 21ms
+   ✓ tests/auth/auth_32.test.ts > auth > retries an empty list 29ms
+   ✓ tests/auth/auth_32.test.ts > auth > parses an empty list 29ms
+   ✓ tests/auth/auth_32.test.ts > auth > merges unicode input 0ms
+   ✓ tests/auth/auth_32.test.ts > auth > rounds an empty list 3ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > locks concurrent calls 37ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > returns an empty list 7ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > handles a large payload 22ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > sorts the default config 13ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > creates duplicate ids 18ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > creates duplicate ids 12ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > creates a negative amount 34ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > refunds duplicate ids 33ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > refunds a negative amount 16ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > creates a closed pool 17ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > rounds an empty list 25ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > returns a missing key 23ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > returns an expired token 32ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > caches a missing key 40ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > rounds the default config 27ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > caches a missing key 22ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > expires a closed pool 2ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > retries a closed pool 27ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > merges the default config 37ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > rounds an empty list 18ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > caches unicode input 39ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > handles an expired token 37ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > parses an expired token 27ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > expires an empty list 12ms
+   ✓ tests/pricing/pricing_33.test.ts > pricing > locks concurrent calls 4ms
+   ✓ tests/db/db_34.test.ts > db > caches an empty list 32ms
+   ✓ tests/db/db_34.test.ts > db > validates a negative amount 27ms
+   ✓ tests/db/db_34.test.ts > db > returns a large payload 36ms
+   ✓ tests/db/db_34.test.ts > db > handles a negative amount 20ms
+   ✓ tests/db/db_34.test.ts > db > retries a large payload 11ms
+   ✓ tests/db/db_34.test.ts > db > rejects a negative amount 22ms
+   ✓ tests/db/db_34.test.ts > db > refunds an expired token 22ms
+   ✓ tests/db/db_34.test.ts > db > handles duplicate ids 7ms
+   ✓ tests/db/db_34.test.ts > db > handles a large payload 38ms
+   ✓ tests/db/db_34.test.ts > db > locks an expired token 19ms
+   ✓ tests/db/db_34.test.ts > db > returns a negative amount 16ms
+   ✓ tests/db/db_34.test.ts > db > retries the default config 14ms
+   ✓ tests/db/db_34.test.ts > db > returns a missing key 24ms
+   ✓ tests/db/db_34.test.ts > db > expires concurrent calls 20ms
+   ✓ tests/db/db_34.test.ts > db > caches an expired token 0ms
+   ✓ tests/db/db_34.test.ts > db > validates an expired token 1ms
+   ✓ tests/db/db_34.test.ts > db > parses a large payload 17ms
+   ✓ tests/db/db_34.test.ts > db > creates concurrent calls 27ms
+   ✓ tests/db/db_34.test.ts > db > validates the default config 3ms
+   ✓ tests/db/db_34.test.ts > db > caches an empty list 36ms
+   ✓ tests/db/db_34.test.ts > db > retries duplicate ids 38ms
+   ✓ tests/db/db_34.test.ts > db > caches the default config 36ms
+   ✓ tests/db/db_34.test.ts > db > refunds unicode input 38ms
+   ✓ tests/db/db_34.test.ts > db > refunds unicode input 30ms
+   ✓ tests/db/db_34.test.ts > db > caches the default config 2ms
+   ✓ tests/util/util_35.test.ts > util > rounds an empty list 16ms
+   ✓ tests/util/util_35.test.ts > util > returns a closed pool 7ms
+   ✓ tests/util/util_35.test.ts > util > retries an empty list 31ms
+   ✓ tests/util/util_35.test.ts > util > sorts a closed pool 10ms
+   ✓ tests/util/util_35.test.ts > util > merges an expired token 39ms
+   ✓ tests/util/util_35.test.ts > util > sorts unicode input 12ms
+   ✓ tests/util/util_35.test.ts > util > validates unicode input 0ms
+   ✓ tests/util/util_35.test.ts > util > merges a large payload 21ms
+   ✓ tests/util/util_35.test.ts > util > merges duplicate ids 12ms
+   ✓ tests/util/util_35.test.ts > util > merges a large payload 13ms
+   ✓ tests/util/util_35.test.ts > util > refunds an expired token 1ms
+   ✓ tests/util/util_35.test.ts > util > refunds a large payload 37ms
+   ✓ tests/util/util_35.test.ts > util > expires an empty list 23ms
+   ✓ tests/util/util_35.test.ts > util > merges a large payload 38ms
+   ✓ tests/util/util_35.test.ts > util > retries unicode input 6ms
+   ✓ tests/util/util_35.test.ts > util > expires a negative amount 3ms
+   ✓ tests/util/util_35.test.ts > util > handles unicode input 38ms
+   ✓ tests/util/util_35.test.ts > util > parses a closed pool 27ms
+   ✓ tests/util/util_35.test.ts > util > parses a large payload 7ms
+   ✓ tests/util/util_35.test.ts > util > parses a negative amount 12ms
+   ✓ tests/util/util_35.test.ts > util > returns an expired token 36ms
+   ✓ tests/util/util_35.test.ts > util > merges unicode input 1ms
+   ✓ tests/util/util_35.test.ts > util > rounds concurrent calls 24ms
+   ✓ tests/util/util_35.test.ts > util > validates a negative amount 37ms
+   ✓ tests/util/util_35.test.ts > util > refunds a closed pool 24ms
+   ✓ tests/billing/billing_36.test.ts > billing > rounds an empty list 22ms
+   ✓ tests/billing/billing_36.test.ts > billing > sorts unicode input 19ms
+   ✓ tests/billing/billing_36.test.ts > billing > handles a negative amount 19ms
+   ✓ tests/billing/billing_36.test.ts > billing > handles an expired token 11ms
+   ✓ tests/billing/billing_36.test.ts > billing > returns duplicate ids 27ms
+   ✓ tests/billing/billing_36.test.ts > billing > rejects duplicate ids 14ms
+   ✓ tests/billing/billing_36.test.ts > billing > merges the default config 21ms
+   ✓ tests/billing/billing_36.test.ts > billing > sorts duplicate ids 23ms
+   ✓ tests/billing/billing_36.test.ts > billing > handles a large payload 27ms
+   ✓ tests/billing/billing_36.test.ts > billing > expires concurrent calls 2ms
+   ✓ tests/billing/billing_36.test.ts > billing > merges a large payload 2ms
+   ✓ tests/billing/billing_36.test.ts > billing > rejects a large payload 28ms
+   ✓ tests/billing/billing_36.test.ts > billing > handles duplicate ids 40ms
+   ✓ tests/billing/billing_36.test.ts > billing > refunds a closed pool 8ms
+   ✓ tests/billing/billing_36.test.ts > billing > rejects an empty list 26ms
+   ✓ tests/billing/billing_36.test.ts > billing > sorts the default config 5ms
+   ✓ tests/billing/billing_36.test.ts > billing > rounds duplicate ids 0ms
+   ✓ tests/billing/billing_36.test.ts > billing > parses concurrent calls 21ms
+   ✓ tests/billing/billing_36.test.ts > billing > caches concurrent calls 37ms
+   ✓ tests/billing/billing_36.test.ts > billing > retries the default config 5ms
+   ✓ tests/billing/billing_36.test.ts > billing > parses unicode input 1ms
+   ✓ tests/billing/billing_36.test.ts > billing > rejects an expired token 1ms
+   ✓ tests/billing/billing_36.test.ts > billing > handles a missing key 27ms
+   ✓ tests/billing/billing_36.test.ts > billing > locks a closed pool 35ms
+   ✓ tests/billing/billing_36.test.ts > billing > retries the default config 12ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > refunds an expired token 19ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > validates a closed pool 11ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > sorts an expired token 31ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > locks an empty list 2ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > sorts the default config 25ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > validates a closed pool 0ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > handles a negative amount 24ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > retries unicode input 9ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > parses a negative amount 28ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > handles an expired token 30ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > sorts the default config 12ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > handles an empty list 7ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > rejects unicode input 10ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > validates a large payload 39ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > expires a closed pool 27ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > retries an expired token 38ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > handles concurrent calls 22ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > sorts the default config 16ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > retries an expired token 6ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > merges a large payload 4ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > handles a large payload 37ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > rejects concurrent calls 26ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > retries a negative amount 29ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > retries duplicate ids 25ms
+   ✓ tests/pricing/pricing_37.test.ts > pricing > caches duplicate ids 39ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses a missing key 23ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses a closed pool 13ms
+   ✓ tests/orders/orders_38.test.ts > orders > returns a large payload 38ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses concurrent calls 6ms
+   ✓ tests/orders/orders_38.test.ts > orders > validates the default config 3ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses an empty list 5ms
+   ✓ tests/orders/orders_38.test.ts > orders > merges unicode input 28ms
+   ✓ tests/orders/orders_38.test.ts > orders > creates a negative amount 19ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses a large payload 34ms
+   ✓ tests/orders/orders_38.test.ts > orders > returns unicode input 27ms
+   ✓ tests/orders/orders_38.test.ts > orders > refunds a closed pool 36ms
+   ✓ tests/orders/orders_38.test.ts > orders > creates unicode input 3ms
+   ✓ tests/orders/orders_38.test.ts > orders > expires a closed pool 34ms
+   ✓ tests/orders/orders_38.test.ts > orders > handles an expired token 35ms
+   ✓ tests/orders/orders_38.test.ts > orders > expires duplicate ids 9ms
+   ✓ tests/orders/orders_38.test.ts > orders > caches a large payload 0ms
+   ✓ tests/orders/orders_38.test.ts > orders > refunds a negative amount 11ms
+   ✓ tests/orders/orders_38.test.ts > orders > creates a missing key 31ms
+   ✓ tests/orders/orders_38.test.ts > orders > caches an expired token 12ms
+   ✓ tests/orders/orders_38.test.ts > orders > rejects a missing key 23ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses the default config 38ms
+   ✓ tests/orders/orders_38.test.ts > orders > locks the default config 6ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses concurrent calls 6ms
+   ✓ tests/orders/orders_38.test.ts > orders > merges an expired token 28ms
+   ✓ tests/orders/orders_38.test.ts > orders > parses the default config 28ms
+   ✓ tests/billing/billing_39.test.ts > billing > sorts a closed pool 27ms
+   ✓ tests/billing/billing_39.test.ts > billing > handles a closed pool 32ms
+   ✓ tests/billing/billing_39.test.ts > billing > returns a missing key 20ms
+   ✓ tests/billing/billing_39.test.ts > billing > refunds a closed pool 38ms
+   ✓ tests/billing/billing_39.test.ts > billing > sorts duplicate ids 11ms
+   ✓ tests/billing/billing_39.test.ts > billing > refunds an expired token 3ms
+   ✓ tests/billing/billing_39.test.ts > billing > locks an empty list 37ms
+   ✓ tests/billing/billing_39.test.ts > billing > retries unicode input 11ms
+   ✓ tests/billing/billing_39.test.ts > billing > merges a missing key 33ms
+   ✓ tests/billing/billing_39.test.ts > billing > caches duplicate ids 20ms
+   ✓ tests/billing/billing_39.test.ts > billing > creates the default config 36ms
+   ✓ tests/billing/billing_39.test.ts > billing > parses an empty list 5ms
+   ✓ tests/billing/billing_39.test.ts > billing > expires a negative amount 9ms
+   ✓ tests/billing/billing_39.test.ts > billing > caches a negative amount 11ms
+   ✓ tests/billing/billing_39.test.ts > billing > locks a closed pool 11ms
+   ✓ tests/billing/billing_39.test.ts > billing > caches a missing key 15ms
+   ✓ tests/billing/billing_39.test.ts > billing > refunds a large payload 21ms
+   ✓ tests/billing/billing_39.test.ts > billing > validates concurrent calls 31ms
+   ✓ tests/billing/billing_39.test.ts > billing > rejects a large payload 20ms
+   ✓ tests/billing/billing_39.test.ts > billing > refunds duplicate ids 37ms
+   ✓ tests/billing/billing_39.test.ts > billing > caches a closed pool 27ms
+   ✓ tests/billing/billing_39.test.ts > billing > retries duplicate ids 20ms
+   ✓ tests/billing/billing_39.test.ts > billing > refunds an empty list 38ms
+   ✓ tests/billing/billing_39.test.ts > billing > handles concurrent calls 39ms
+   ✓ tests/billing/billing_39.test.ts > billing > merges an expired token 37ms
+   ✓ tests/notify/notify_40.test.ts > notify > handles a missing key 7ms
+   ✓ tests/notify/notify_40.test.ts > notify > retries concurrent calls 20ms
+   ✓ tests/notify/notify_40.test.ts > notify > merges the default config 19ms
+   ✓ tests/notify/notify_40.test.ts > notify > rounds a closed pool 17ms
+   ✓ tests/notify/notify_40.test.ts > notify > expires an empty list 27ms
+   ✓ tests/notify/notify_40.test.ts > notify > sorts an empty list 29ms
+   ✓ tests/notify/notify_40.test.ts > notify > locks a negative amount 30ms
+   ✓ tests/notify/notify_40.test.ts > notify > expires a missing key 22ms
+   ✓ tests/notify/notify_40.test.ts > notify > handles the default config 38ms
+   ✓ tests/notify/notify_40.test.ts > notify > refunds concurrent calls 19ms
+   ✓ tests/notify/notify_40.test.ts > notify > locks a large payload 10ms
+   ✓ tests/notify/notify_40.test.ts > notify > refunds an expired token 25ms
+   ✓ tests/notify/notify_40.test.ts > notify > handles unicode input 10ms
+   ✓ tests/notify/notify_40.test.ts > notify > caches a large payload 40ms
+   ✓ tests/notify/notify_40.test.ts > notify > refunds a missing key 24ms
+   ✓ tests/notify/notify_40.test.ts > notify > returns an expired token 27ms
+   ✓ tests/notify/notify_40.test.ts > notify > locks a closed pool 36ms
+   ✓ tests/notify/notify_40.test.ts > notify > rejects an empty list 21ms
+   ✓ tests/notify/notify_40.test.ts > notify > refunds concurrent calls 8ms
+   ✓ tests/notify/notify_40.test.ts > notify > refunds concurrent calls 6ms
+   ✓ tests/notify/notify_40.test.ts > notify > sorts unicode input 22ms
+   ✓ tests/notify/notify_40.test.ts > notify > creates a closed pool 7ms
+   ✓ tests/notify/notify_40.test.ts > notify > expires unicode input 40ms
+   ✓ tests/notify/notify_40.test.ts > notify > returns unicode input 32ms
+   ✓ tests/notify/notify_40.test.ts > notify > retries concurrent calls 4ms
+   ✓ tests/billing/billing_41.test.ts > billing > retries a missing key 37ms
+   ✓ tests/billing/billing_41.test.ts > billing > locks duplicate ids 3ms
+   ✓ tests/billing/billing_41.test.ts > billing > rounds duplicate ids 10ms
+   ✓ tests/billing/billing_41.test.ts > billing > sorts concurrent calls 11ms
+   ✓ tests/billing/billing_41.test.ts > billing > sorts a missing key 12ms
+   ✓ tests/billing/billing_41.test.ts > billing > rejects a large payload 25ms
+   ✓ tests/billing/billing_41.test.ts > billing > returns duplicate ids 36ms
+   ✓ tests/billing/billing_41.test.ts > billing > parses duplicate ids 14ms
+   ✓ tests/billing/billing_41.test.ts > billing > retries a missing key 19ms
+   ✓ tests/billing/billing_41.test.ts > billing > retries the default config 25ms
+   ✓ tests/billing/billing_41.test.ts > billing > refunds duplicate ids 36ms
+   ✓ tests/billing/billing_41.test.ts > billing > retries an expired token 31ms
+   ✓ tests/billing/billing_41.test.ts > billing > rounds the default config 10ms
+   ✓ tests/billing/billing_41.test.ts > billing > expires a closed pool 18ms
+   ✓ tests/billing/billing_41.test.ts > billing > sorts an expired token 32ms
+   ✓ tests/billing/billing_41.test.ts > billing > caches a missing key 27ms
+   ✓ tests/billing/billing_41.test.ts > billing > retries an empty list 31ms
+   ✓ tests/billing/billing_41.test.ts > billing > refunds unicode input 14ms
+   ✓ tests/billing/billing_41.test.ts > billing > expires an expired token 17ms
+   ✓ tests/billing/billing_41.test.ts > billing > rejects duplicate ids 34ms
+   ✓ tests/billing/billing_41.test.ts > billing > handles a negative amount 11ms
+   ✓ tests/billing/billing_41.test.ts > billing > handles a missing key 27ms
+   ✓ tests/billing/billing_41.test.ts > billing > caches a missing key 19ms
+   ✓ tests/billing/billing_41.test.ts > billing > validates concurrent calls 24ms
+   ✓ tests/billing/billing_41.test.ts > billing > locks a missing key 12ms
+   × tests/auth/session.test.ts > SessionStore > touch > expires an idle session 3ms
+   ✓ tests/store/store_42.test.ts > store > caches a large payload 16ms
+   ✓ tests/store/store_42.test.ts > store > returns a negative amount 22ms
+   ✓ tests/store/store_42.test.ts > store > caches the default config 20ms
+   ✓ tests/store/store_42.test.ts > store > rejects a missing key 32ms
+   ✓ tests/store/store_42.test.ts > store > rounds a negative amount 2ms
+   ✓ tests/store/store_42.test.ts > store > sorts an expired token 33ms
+   ✓ tests/store/store_42.test.ts > store > creates a negative amount 37ms
+   ✓ tests/store/store_42.test.ts > store > validates a large payload 17ms
+   ✓ tests/store/store_42.test.ts > store > creates a missing key 40ms
+   ✓ tests/store/store_42.test.ts > store > merges an empty list 12ms
+   ✓ tests/store/store_42.test.ts > store > refunds an empty list 17ms
+   ✓ tests/store/store_42.test.ts > store > returns a closed pool 19ms
+   ✓ tests/store/store_42.test.ts > store > retries a large payload 15ms
+   ✓ tests/store/store_42.test.ts > store > retries a missing key 15ms
+   ✓ tests/store/store_42.test.ts > store > caches an empty list 24ms
+   ✓ tests/store/store_42.test.ts > store > rounds an expired token 39ms
+   ✓ tests/store/store_42.test.ts > store > retries a large payload 20ms
+   ✓ tests/store/store_42.test.ts > store > handles unicode input 1ms
+   ✓ tests/store/store_42.test.ts > store > handles duplicate ids 10ms
+   ✓ tests/store/store_42.test.ts > store > creates an empty list 17ms
+   ✓ tests/store/store_42.test.ts > store > returns a closed pool 12ms
+   ✓ tests/store/store_42.test.ts > store > returns an empty list 11ms
+   ✓ tests/store/store_42.test.ts > store > expires the default config 6ms
+   ✓ tests/store/store_42.test.ts > store > parses the default config 39ms
+   ✓ tests/store/store_42.test.ts > store > rejects unicode input 28ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > returns unicode input 6ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > expires concurrent calls 31ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > refunds concurrent calls 14ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > sorts a large payload 2ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > validates a negative amount 17ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > caches an expired token 6ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > expires a closed pool 37ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > merges a large payload 17ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > retries a negative amount 10ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > creates an empty list 37ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > handles an empty list 30ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > rejects a closed pool 29ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > returns an empty list 8ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > caches the default config 36ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > locks a negative amount 13ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > rounds a large payload 26ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > retries an expired token 26ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > parses a missing key 24ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > expires a negative amount 28ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > caches an empty list 3ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > retries unicode input 31ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > merges an expired token 9ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > validates duplicate ids 20ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > merges unicode input 39ms
+   ✓ tests/inventory/inventory_43.test.ts > inventory > refunds duplicate ids 35ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > returns unicode input 40ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > validates a missing key 16ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > validates an expired token 25ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > returns a missing key 10ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > creates a missing key 18ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > returns a closed pool 36ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > refunds an expired token 17ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > parses unicode input 16ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > handles duplicate ids 32ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > validates an expired token 0ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > returns unicode input 4ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > parses a closed pool 28ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > creates a missing key 30ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > handles concurrent calls 4ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > creates an expired token 34ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > retries concurrent calls 31ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > rejects a negative amount 2ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > rounds the default config 28ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > expires a closed pool 15ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > handles a closed pool 26ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > retries a negative amount 18ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > creates duplicate ids 28ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > sorts an expired token 34ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > locks an empty list 10ms
+   ✓ tests/inventory/inventory_44.test.ts > inventory > locks unicode input 26ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > expires duplicate ids 21ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > parses a closed pool 19ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > validates the default config 20ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > rejects duplicate ids 8ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > rounds unicode input 4ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > returns a missing key 28ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > caches a closed pool 33ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > caches a missing key 22ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > expires an expired token 11ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > expires a large payload 30ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > rejects unicode input 14ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > sorts a closed pool 21ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > returns a closed pool 31ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > rounds a large payload 20ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > rounds the default config 25ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > parses an empty list 3ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > retries a closed pool 13ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > creates duplicate ids 40ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > retries duplicate ids 8ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > sorts an empty list 0ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > retries a closed pool 13ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > sorts a negative amount 21ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > locks a negative amount 21ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > rejects concurrent calls 18ms
+   ✓ tests/pricing/pricing_45.test.ts > pricing > expires a missing key 26ms
+   ✓ tests/auth/auth_46.test.ts > auth > merges an expired token 16ms
+   ✓ tests/auth/auth_46.test.ts > auth > returns an expired token 20ms
+   ✓ tests/auth/auth_46.test.ts > auth > creates a closed pool 4ms
+   ✓ tests/auth/auth_46.test.ts > auth > expires an expired token 40ms
+   ✓ tests/auth/auth_46.test.ts > auth > creates duplicate ids 3ms
+   ✓ tests/auth/auth_46.test.ts > auth > rounds concurrent calls 19ms
+   ✓ tests/auth/auth_46.test.ts > auth > returns an empty list 31ms
+   ✓ tests/auth/auth_46.test.ts > auth > rounds duplicate ids 20ms
+   ✓ tests/auth/auth_46.test.ts > auth > creates a negative amount 5ms
+   ✓ tests/auth/auth_46.test.ts > auth > returns concurrent calls 1ms
+   ✓ tests/auth/auth_46.test.ts > auth > retries duplicate ids 2ms
+   ✓ tests/auth/auth_46.test.ts > auth > returns duplicate ids 7ms
+   ✓ tests/auth/auth_46.test.ts > auth > creates a large payload 24ms
+   ✓ tests/auth/auth_46.test.ts > auth > expires a closed pool 22ms
+   ✓ tests/auth/auth_46.test.ts > auth > rejects a closed pool 36ms
+   ✓ tests/auth/auth_46.test.ts > auth > locks an expired token 9ms
+   ✓ tests/auth/auth_46.test.ts > auth > expires duplicate ids 37ms
+   ✓ tests/auth/auth_46.test.ts > auth > caches the default config 38ms
+   ✓ tests/auth/auth_46.test.ts > auth > returns a missing key 40ms
+   ✓ tests/auth/auth_46.test.ts > auth > refunds an empty list 32ms
+   ✓ tests/auth/auth_46.test.ts > auth > creates unicode input 12ms
+   ✓ tests/auth/auth_46.test.ts > auth > handles a large payload 32ms
+   ✓ tests/auth/auth_46.test.ts > auth > handles a closed pool 29ms
+   ✓ tests/auth/auth_46.test.ts > auth > refunds unicode input 20ms
+   ✓ tests/auth/auth_46.test.ts > auth > rounds a closed pool 26ms
+   ✓ tests/store/store_47.test.ts > store > parses duplicate ids 14ms
+   ✓ tests/store/store_47.test.ts > store > handles the default config 12ms
+   ✓ tests/store/store_47.test.ts > store > caches duplicate ids 23ms
+   ✓ tests/store/store_47.test.ts > store > sorts the default config 32ms
+   ✓ tests/store/store_47.test.ts > store > rejects an empty list 6ms
+   ✓ tests/store/store_47.test.ts > store > expires a closed pool 11ms
+   ✓ tests/store/store_47.test.ts > store > creates a closed pool 12ms
+   ✓ tests/store/store_47.test.ts > store > parses an expired token 28ms
+   ✓ tests/store/store_47.test.ts > store > returns an expired token 27ms
+   ✓ tests/store/store_47.test.ts > store > merges an expired token 10ms
+   ✓ tests/store/store_47.test.ts > store > merges an empty list 4ms
+   ✓ tests/store/store_47.test.ts > store > merges a large payload 17ms
+   ✓ tests/store/store_47.test.ts > store > rounds a closed pool 19ms
+   ✓ tests/store/store_47.test.ts > store > refunds a large payload 10ms
+   ✓ tests/store/store_47.test.ts > store > handles duplicate ids 0ms
+   ✓ tests/store/store_47.test.ts > store > rejects duplicate ids 9ms
+   ✓ tests/store/store_47.test.ts > store > handles unicode input 30ms
+   ✓ tests/store/store_47.test.ts > store > handles an expired token 9ms
+   ✓ tests/store/store_47.test.ts > store > merges duplicate ids 23ms
+   ✓ tests/store/store_47.test.ts > store > sorts a negative amount 16ms
+   ✓ tests/store/store_47.test.ts > store > locks a closed pool 7ms
+   ✓ tests/store/store_47.test.ts > store > retries the default config 35ms
+   ✓ tests/store/store_47.test.ts > store > retries a large payload 4ms
+   ✓ tests/store/store_47.test.ts > store > validates a closed pool 28ms
+   ✓ tests/store/store_47.test.ts > store > retries a negative amount 18ms
+   ✓ tests/store/store_48.test.ts > store > validates a large payload 35ms
+   ✓ tests/store/store_48.test.ts > store > rejects unicode input 9ms
+   ✓ tests/store/store_48.test.ts > store > merges a closed pool 27ms
+   ✓ tests/store/store_48.test.ts > store > merges a large payload 24ms
+   ✓ tests/store/store_48.test.ts > store > rejects a large payload 23ms
+   ✓ tests/store/store_48.test.ts > store > returns a large payload 33ms
+   ✓ tests/store/store_48.test.ts > store > creates a closed pool 20ms
+   ✓ tests/store/store_48.test.ts > store > retries a closed pool 38ms
+   ✓ tests/store/store_48.test.ts > store > merges a negative amount 15ms
+   ✓ tests/store/store_48.test.ts > store > rejects concurrent calls 6ms
+   ✓ tests/store/store_48.test.ts > store > retries unicode input 29ms
+   ✓ tests/store/store_48.test.ts > store > locks an empty list 40ms
+   ✓ tests/store/store_48.test.ts > store > locks unicode input 18ms
+   ✓ tests/store/store_48.test.ts > store > retries unicode input 35ms
+   ✓ tests/store/store_48.test.ts > store > locks an expired token 3ms
+   ✓ tests/store/store_48.test.ts > store > parses duplicate ids 19ms
+   ✓ tests/store/store_48.test.ts > store > locks a negative amount 7ms
+   ✓ tests/store/store_48.test.ts > store > expires unicode input 10ms
+   ✓ tests/store/store_48.test.ts > store > retries an empty list 7ms
+   ✓ tests/store/store_48.test.ts > store > locks the default config 20ms
+   ✓ tests/store/store_48.test.ts > store > locks duplicate ids 11ms
+   ✓ tests/store/store_48.test.ts > store > rounds a negative amount 37ms
+   ✓ tests/store/store_48.test.ts > store > parses unicode input 29ms
+   ✓ tests/store/store_48.test.ts > store > parses a large payload 17ms
+   ✓ tests/store/store_48.test.ts > store > rejects an expired token 21ms
+   ✓ tests/db/db_49.test.ts > db > caches the default config 22ms
+   ✓ tests/db/db_49.test.ts > db > refunds a large payload 29ms
+   ✓ tests/db/db_49.test.ts > db > sorts duplicate ids 14ms
+   ✓ tests/db/db_49.test.ts > db > locks a large payload 15ms
+   ✓ tests/db/db_49.test.ts > db > retries an empty list 35ms
+   ✓ tests/db/db_49.test.ts > db > refunds a missing key 13ms
+   ✓ tests/db/db_49.test.ts > db > caches a negative amount 13ms
+   ✓ tests/db/db_49.test.ts > db > merges a negative amount 7ms
+   ✓ tests/db/db_49.test.ts > db > merges unicode input 18ms
+   ✓ tests/db/db_49.test.ts > db > expires a large payload 11ms
+   ✓ tests/db/db_49.test.ts > db > expires unicode input 4ms
+   ✓ tests/db/db_49.test.ts > db > validates a large payload 16ms
+   ✓ tests/db/db_49.test.ts > db > sorts unicode input 32ms
+   ✓ tests/db/db_49.test.ts > db > retries a missing key 28ms
+   ✓ tests/db/db_49.test.ts > db > rejects the default config 20ms
+   ✓ tests/db/db_49.test.ts > db > returns an expired token 11ms
+   ✓ tests/db/db_49.test.ts > db > caches the default config 14ms
+   ✓ tests/db/db_49.test.ts > db > creates the default config 25ms
+   ✓ tests/db/db_49.test.ts > db > sorts an empty list 1ms
+   ✓ tests/db/db_49.test.ts > db > sorts duplicate ids 35ms
+   ✓ tests/db/db_49.test.ts > db > rounds a negative amount 18ms
+   ✓ tests/db/db_49.test.ts > db > rounds an empty list 14ms
+   ✓ tests/db/db_49.test.ts > db > merges a missing key 3ms
+   ✓ tests/db/db_49.test.ts > db > retries a closed pool 18ms
+   ✓ tests/db/db_49.test.ts > db > refunds an empty list 0ms
+   ✓ tests/geo/geo_50.test.ts > geo > returns a closed pool 0ms
+   ✓ tests/geo/geo_50.test.ts > geo > returns a large payload 39ms
+   ✓ tests/geo/geo_50.test.ts > geo > creates a closed pool 19ms
+   ✓ tests/geo/geo_50.test.ts > geo > caches a closed pool 13ms
+   ✓ tests/geo/geo_50.test.ts > geo > parses a closed pool 1ms
+   ✓ tests/geo/geo_50.test.ts > geo > expires the default config 32ms
+   ✓ tests/geo/geo_50.test.ts > geo > validates an empty list 2ms
+   ✓ tests/geo/geo_50.test.ts > geo > rejects the default config 0ms
+   ✓ tests/geo/geo_50.test.ts > geo > rounds the default config 24ms
+   ✓ tests/geo/geo_50.test.ts > geo > validates a closed pool 14ms
+   ✓ tests/geo/geo_50.test.ts > geo > rounds duplicate ids 20ms
+   ✓ tests/geo/geo_50.test.ts > geo > validates a closed pool 36ms
+   ✓ tests/geo/geo_50.test.ts > geo > rejects a large payload 3ms
+   ✓ tests/geo/geo_50.test.ts > geo > rounds unicode input 32ms
+   ✓ tests/geo/geo_50.test.ts > geo > locks concurrent calls 19ms
+   ✓ tests/geo/geo_50.test.ts > geo > retries an empty list 2ms
+   ✓ tests/geo/geo_50.test.ts > geo > returns a closed pool 25ms
+   ✓ tests/geo/geo_50.test.ts > geo > refunds a negative amount 3ms
+   ✓ tests/geo/geo_50.test.ts > geo > locks unicode input 14ms
+   ✓ tests/geo/geo_50.test.ts > geo > locks concurrent calls 5ms
+   ✓ tests/geo/geo_50.test.ts > geo > sorts duplicate ids 0ms
+   ✓ tests/geo/geo_50.test.ts > geo > rounds the default config 29ms
+   ✓ tests/geo/geo_50.test.ts > geo > sorts unicode input 11ms
+   ✓ tests/geo/geo_50.test.ts > geo > locks an expired token 35ms
+   ✓ tests/geo/geo_50.test.ts > geo > rejects the default config 5ms
+   ✓ tests/notify/notify_51.test.ts > notify > creates duplicate ids 37ms
+   ✓ tests/notify/notify_51.test.ts > notify > sorts a negative amount 15ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles concurrent calls 28ms
+   ✓ tests/notify/notify_51.test.ts > notify > caches a missing key 34ms
+   ✓ tests/notify/notify_51.test.ts > notify > locks duplicate ids 40ms
+   ✓ tests/notify/notify_51.test.ts > notify > parses concurrent calls 8ms
+   ✓ tests/notify/notify_51.test.ts > notify > returns a missing key 22ms
+   ✓ tests/notify/notify_51.test.ts > notify > returns concurrent calls 17ms
+   ✓ tests/notify/notify_51.test.ts > notify > retries a negative amount 29ms
+   ✓ tests/notify/notify_51.test.ts > notify > locks duplicate ids 35ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles unicode input 30ms
+   ✓ tests/notify/notify_51.test.ts > notify > parses a negative amount 16ms
+   ✓ tests/notify/notify_51.test.ts > notify > sorts unicode input 32ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles unicode input 36ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles the default config 2ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles a closed pool 0ms
+   ✓ tests/notify/notify_51.test.ts > notify > parses unicode input 18ms
+   ✓ tests/notify/notify_51.test.ts > notify > retries an expired token 35ms
+   ✓ tests/notify/notify_51.test.ts > notify > validates an expired token 11ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles an empty list 32ms
+   ✓ tests/notify/notify_51.test.ts > notify > sorts a missing key 6ms
+   ✓ tests/notify/notify_51.test.ts > notify > handles a closed pool 21ms
+   ✓ tests/notify/notify_51.test.ts > notify > rejects an expired token 32ms
+   ✓ tests/notify/notify_51.test.ts > notify > validates duplicate ids 34ms
+   ✓ tests/notify/notify_51.test.ts > notify > validates concurrent calls 9ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > returns unicode input 1ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > retries an empty list 34ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > expires an expired token 7ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > retries the default config 33ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > locks an empty list 36ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > refunds an empty list 23ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > expires a large payload 28ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > creates an expired token 0ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > returns an expired token 32ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > validates concurrent calls 29ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > expires duplicate ids 31ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > validates a missing key 1ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > rounds concurrent calls 27ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > merges a negative amount 35ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > validates a negative amount 28ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > creates a negative amount 16ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > caches an empty list 40ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > locks the default config 17ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > merges a missing key 25ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > locks a negative amount 8ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > expires concurrent calls 0ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > caches an empty list 1ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > merges a missing key 0ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > refunds an empty list 5ms
+   ✓ tests/inventory/inventory_52.test.ts > inventory > parses a missing key 3ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > expires unicode input 20ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > parses unicode input 40ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > rejects unicode input 38ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > validates duplicate ids 19ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > merges an empty list 29ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > refunds an empty list 21ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > parses a large payload 28ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > validates unicode input 15ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > refunds a large payload 12ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > validates an expired token 0ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > expires a large payload 7ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > merges an expired token 33ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > creates an empty list 26ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > sorts an empty list 4ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > rejects a closed pool 28ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > rounds an empty list 2ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > rejects a closed pool 16ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > expires an empty list 8ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > sorts a large payload 36ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > expires a closed pool 35ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > caches a negative amount 15ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > expires a negative amount 34ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > merges a large payload 36ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > rounds a missing key 24ms
+   ✓ tests/pricing/pricing_53.test.ts > pricing > rejects a missing key 14ms
+   ✓ tests/http/http_54.test.ts > http > returns an expired token 10ms
+   ✓ tests/http/http_54.test.ts > http > creates unicode input 27ms
+   ✓ tests/http/http_54.test.ts > http > retries a missing key 28ms
+   ✓ tests/http/http_54.test.ts > http > rejects the default config 13ms
+   ✓ tests/http/http_54.test.ts > http > caches a closed pool 21ms
+   ✓ tests/http/http_54.test.ts > http > handles unicode input 8ms
+   ✓ tests/http/http_54.test.ts > http > locks an empty list 38ms
+   ✓ tests/http/http_54.test.ts > http > retries the default config 35ms
+   ✓ tests/http/http_54.test.ts > http > rejects concurrent calls 10ms
+   ✓ tests/http/http_54.test.ts > http > locks duplicate ids 14ms
+   ✓ tests/http/http_54.test.ts > http > handles duplicate ids 14ms
+   ✓ tests/http/http_54.test.ts > http > creates duplicate ids 3ms
+   ✓ tests/http/http_54.test.ts > http > caches duplicate ids 27ms
+   ✓ tests/http/http_54.test.ts > http > creates a large payload 28ms
+   ✓ tests/http/http_54.test.ts > http > locks unicode input 15ms
+   ✓ tests/http/http_54.test.ts > http > handles a missing key 25ms
+   ✓ tests/http/http_54.test.ts > http > parses a closed pool 28ms
+   ✓ tests/http/http_54.test.ts > http > handles the default config 7ms
+   ✓ tests/http/http_54.test.ts > http > merges a missing key 15ms
+   ✓ tests/http/http_54.test.ts > http > caches concurrent calls 25ms
+   ✓ tests/http/http_54.test.ts > http > rounds a negative amount 25ms
+   ✓ tests/http/http_54.test.ts > http > caches a negative amount 21ms
+   ✓ tests/http/http_54.test.ts > http > handles an empty list 1ms
+   ✓ tests/http/http_54.test.ts > http > validates duplicate ids 21ms
+   ✓ tests/http/http_54.test.ts > http > locks a closed pool 23ms
+   ✓ tests/util/util_55.test.ts > util > sorts an expired token 12ms
+   ✓ tests/util/util_55.test.ts > util > returns concurrent calls 31ms
+   ✓ tests/util/util_55.test.ts > util > handles a large payload 34ms
+   ✓ tests/util/util_55.test.ts > util > creates a large payload 19ms
+   ✓ tests/util/util_55.test.ts > util > returns a large payload 18ms
+   ✓ tests/util/util_55.test.ts > util > validates an empty list 35ms
+   ✓ tests/util/util_55.test.ts > util > locks an expired token 9ms
+   ✓ tests/util/util_55.test.ts > util > locks unicode input 29ms
+   ✓ tests/util/util_55.test.ts > util > locks a missing key 17ms
+   ✓ tests/util/util_55.test.ts > util > locks an expired token 34ms
+   ✓ tests/util/util_55.test.ts > util > expires the default config 10ms
+   ✓ tests/util/util_55.test.ts > util > caches the default config 17ms
+   ✓ tests/util/util_55.test.ts > util > locks concurrent calls 22ms
+   ✓ tests/util/util_55.test.ts > util > locks an expired token 13ms
+   ✓ tests/util/util_55.test.ts > util > handles a missing key 15ms
+   ✓ tests/util/util_55.test.ts > util > locks a closed pool 34ms
+   ✓ tests/util/util_55.test.ts > util > retries a closed pool 30ms
+   ✓ tests/util/util_55.test.ts > util > caches duplicate ids 40ms
+   ✓ tests/util/util_55.test.ts > util > handles duplicate ids 22ms
+   ✓ tests/util/util_55.test.ts > util > creates unicode input 1ms
+   ✓ tests/util/util_55.test.ts > util > validates an expired token 7ms
+   ✓ tests/util/util_55.test.ts > util > parses duplicate ids 31ms
+   ✓ tests/util/util_55.test.ts > util > rejects a large payload 9ms
+   ✓ tests/util/util_55.test.ts > util > rejects a negative amount 36ms
+   ✓ tests/util/util_55.test.ts > util > expires the default config 30ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > locks an expired token 30ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > rounds duplicate ids 30ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > expires duplicate ids 11ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > refunds duplicate ids 28ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > handles a closed pool 9ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > creates a closed pool 37ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > handles a negative amount 20ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > creates an expired token 35ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > creates a large payload 35ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > rounds a negative amount 19ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > locks a closed pool 21ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > locks a closed pool 38ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > creates a negative amount 11ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > parses the default config 0ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > expires a negative amount 12ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > expires an expired token 33ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > merges duplicate ids 22ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > creates duplicate ids 38ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > rejects unicode input 3ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > returns concurrent calls 25ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > rejects a negative amount 32ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > handles an expired token 6ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > rejects unicode input 21ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > parses a negative amount 38ms
+   ✓ tests/dispatch/dispatch_56.test.ts > dispatch > rejects a closed pool 31ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > handles an expired token 13ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > expires an expired token 37ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > sorts duplicate ids 3ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > sorts a closed pool 3ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > merges a large payload 34ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > rejects concurrent calls 32ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > handles unicode input 25ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > retries duplicate ids 29ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > caches concurrent calls 36ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > returns concurrent calls 22ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > returns a missing key 0ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > returns an empty list 30ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > rounds a negative amount 40ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > validates a negative amount 7ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > merges an empty list 30ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > locks a missing key 24ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > sorts the default config 27ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > rejects an empty list 6ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > rejects unicode input 9ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > sorts an empty list 5ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > merges an empty list 18ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > parses duplicate ids 15ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > sorts a large payload 20ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > caches unicode input 29ms
+   ✓ tests/inventory/inventory_57.test.ts > inventory > refunds an expired token 24ms
+   ✓ tests/store/store_58.test.ts > store > locks a missing key 29ms
+   ✓ tests/store/store_58.test.ts > store > rejects a large payload 38ms
+   ✓ tests/store/store_58.test.ts > store > rounds a negative amount 1ms
+   ✓ tests/store/store_58.test.ts > store > sorts a large payload 0ms
+   ✓ tests/store/store_58.test.ts > store > expires the default config 11ms
+   ✓ tests/store/store_58.test.ts > store > sorts the default config 32ms
+   ✓ tests/store/store_58.test.ts > store > returns an empty list 21ms
+   ✓ tests/store/store_58.test.ts > store > expires an empty list 13ms
+   ✓ tests/store/store_58.test.ts > store > rounds a closed pool 30ms
+   ✓ tests/store/store_58.test.ts > store > rounds duplicate ids 22ms
+   ✓ tests/store/store_58.test.ts > store > parses a missing key 40ms
+   ✓ tests/store/store_58.test.ts > store > creates unicode input 20ms
+   ✓ tests/store/store_58.test.ts > store > handles concurrent calls 29ms
+   ✓ tests/store/store_58.test.ts > store > retries an expired token 36ms
+   ✓ tests/store/store_58.test.ts > store > expires an expired token 23ms
+   ✓ tests/store/store_58.test.ts > store > sorts a missing key 8ms
+   ✓ tests/store/store_58.test.ts > store > rejects duplicate ids 31ms
+   ✓ tests/store/store_58.test.ts > store > rejects the default config 11ms
+   ✓ tests/store/store_58.test.ts > store > retries an empty list 37ms
+   ✓ tests/store/store_58.test.ts > store > rejects a missing key 22ms
+   ✓ tests/store/store_58.test.ts > store > validates a negative amount 6ms
+   ✓ tests/store/store_58.test.ts > store > creates a large payload 39ms
+   ✓ tests/store/store_58.test.ts > store > caches a large payload 14ms
+   ✓ tests/store/store_58.test.ts > store > caches an empty list 4ms
+   ✓ tests/store/store_58.test.ts > store > refunds duplicate ids 28ms
+   ✓ tests/notify/notify_59.test.ts > notify > validates a missing key 5ms
+   ✓ tests/notify/notify_59.test.ts > notify > sorts a negative amount 34ms
+   ✓ tests/notify/notify_59.test.ts > notify > sorts unicode input 7ms
+   ✓ tests/notify/notify_59.test.ts > notify > refunds a missing key 19ms
+   ✓ tests/notify/notify_59.test.ts > notify > merges a missing key 19ms
+   ✓ tests/notify/notify_59.test.ts > notify > caches a negative amount 28ms
+   ✓ tests/notify/notify_59.test.ts > notify > caches unicode input 30ms
+   ✓ tests/notify/notify_59.test.ts > notify > merges unicode input 2ms
+   ✓ tests/notify/notify_59.test.ts > notify > handles an expired token 25ms
+   ✓ tests/notify/notify_59.test.ts > notify > creates the default config 16ms
+   ✓ tests/notify/notify_59.test.ts > notify > handles an expired token 38ms
+   ✓ tests/notify/notify_59.test.ts > notify > caches a closed pool 23ms
+   ✓ tests/notify/notify_59.test.ts > notify > creates duplicate ids 36ms
+   ✓ tests/notify/notify_59.test.ts > notify > retries duplicate ids 24ms
+   ✓ tests/notify/notify_59.test.ts > notify > creates an expired token 12ms
+   ✓ tests/notify/notify_59.test.ts > notify > rounds unicode input 39ms
+   ✓ tests/notify/notify_59.test.ts > notify > handles duplicate ids 13ms
+   ✓ tests/notify/notify_59.test.ts > notify > sorts a negative amount 37ms
+   ✓ tests/notify/notify_59.test.ts > notify > sorts a large payload 1ms
+   ✓ tests/notify/notify_59.test.ts > notify > rounds a closed pool 4ms
+   ✓ tests/notify/notify_59.test.ts > notify > validates duplicate ids 32ms
+   ✓ tests/notify/notify_59.test.ts > notify > expires a closed pool 15ms
+   ✓ tests/notify/notify_59.test.ts > notify > rejects a negative amount 27ms
+   ✓ tests/notify/notify_59.test.ts > notify > rounds duplicate ids 36ms
+   ✓ tests/notify/notify_59.test.ts > notify > parses concurrent calls 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/auth/session.test.ts > SessionStore > touch > expires an idle session
+AssertionError: expected [Function] to throw error including 'session expired' but got 'unknown session'
+
+ ❯ tests/auth/session.test.ts:42:43
+     40|     const session = store.create('u1');
+     41|     clock.advance(31 * 60_000);
+     42|     expect(() => store.touch(session.id)).toThrow('session expired');
+       |                                           ^
+     43|   });
+
+ Test Files  1 failed | 59 passed (60)
+      Tests  1 failed | 1500 passed (1501)
+   Duration  21.07s

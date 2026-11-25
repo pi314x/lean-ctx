@@ -1,0 +1,666 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.4, pytest-8.3.2, pluggy-1.5.0
+rootdir: /work/shipyard/workers/billing
+configfile: pyproject.toml
+plugins: cov-5.0.0, xdist-3.6.1
+collected 412 items
+
+tests/test_currency_0.py .......      [  3%]
+tests/test_invoice_1.py .............                   [  5%]
+tests/test_scheduler_2.py .........                [  8%]
+tests/test_ledger_3.py ...F......                    [ 10%]
+tests/test_dunning_4.py .......               [ 13%]
+tests/test_fx_5.py ............             [ 15%]
+tests/test_exports_6.py ..........                    [ 18%]
+tests/test_currency_7.py ......          [ 20%]
+tests/test_invoice_8.py ..............          [ 23%]
+tests/test_scheduler_9.py ..............                 [ 25%]
+tests/test_ledger_10.py .............        [ 28%]
+tests/test_dunning_11.py ..............                    [ 30%]
+tests/test_fx_12.py ........  [ 33%]
+tests/test_exports_13.py ..........                    [ 35%]
+tests/test_currency_14.py ............               [ 38%]
+tests/test_invoice_15.py ........        [ 40%]
+tests/test_scheduler_16.py .......     [ 43%]
+tests/test_ledger_17.py ......         [ 45%]
+tests/test_dunning_18.py .......           [ 48%]
+tests/test_fx_19.py ...........            [ 50%]
+tests/test_exports_20.py .............            [ 53%]
+tests/test_currency_21.py ......      [ 55%]
+tests/test_invoice_22.py .............                   [ 58%]
+tests/test_scheduler_23.py ......  [ 60%]
+tests/test_ledger_24.py ......                    [ 63%]
+tests/test_dunning_25.py ........                 [ 65%]
+tests/test_fx_26.py ........                   [ 68%]
+tests/test_exports_27.py ........          [ 70%]
+tests/test_currency_28.py ...........           [ 73%]
+tests/test_invoice_29.py ...........               [ 75%]
+tests/test_scheduler_30.py .............                    [ 78%]
+tests/test_ledger_31.py ........... [ 80%]
+tests/test_dunning_32.py ......    [ 83%]
+tests/test_fx_33.py .........                [ 85%]
+tests/test_exports_34.py ........                [ 88%]
+tests/test_currency_35.py .............              [ 90%]
+tests/test_invoice_36.py .............            [ 93%]
+tests/test_scheduler_37.py ............         [ 95%]
+tests/test_ledger_38.py .......            [ 98%]
+tests/test_dunning_39.py ............                   [100%]
+
+=================================== FAILURES ===================================
+________________________ test_reverse_restores_balances ________________________
+
+ledger = <billing.ledger.Ledger object at 0x7f3a2c1d5e10>
+
+    def test_reverse_restores_balances(ledger: Ledger) -> None:
+        ledger.transfer("e6", "1000", "4000", Money(Decimal("7.50"), "EUR"), "sale")
+        ledger.reverse("e6", "customer cancelled")
+>       assert ledger.balance("1000") == Decimal("0")
+E       AssertionError: assert Decimal('15.00') == Decimal('0')
+E        +  where Decimal('15.00') = <bound method Ledger.balance of <billing.ledger.Ledger object at 0x7f3a2c1d5e10>>('1000')
+
+tests/test_ledger.py:47: AssertionError
+=============================== warnings summary ===============================
+tests/test_invoice_11.py::test_render_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_10.py::test_rounding_13
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_14.py::test_parse_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_19.py::test_parse_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_28.py::test_convert_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_2.py::test_rounding_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_1.py::test_schedule_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_21.py::test_allocate_8
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_39.py::test_rounding_7
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_33.py::test_rounding_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_26.py::test_convert_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_38.py::test_rounding_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_8.py::test_schedule_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_10.py::test_allocate_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_23.py::test_convert_3
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_16.py::test_rounding_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_30.py::test_render_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_26.py::test_schedule_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_9.py::test_schedule_8
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_36.py::test_schedule_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_19.py::test_convert_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_6.py::test_render_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_20.py::test_render_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_16.py::test_schedule_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_7.py::test_schedule_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_38.py::test_schedule_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_13.py::test_render_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_18.py::test_parse_5
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_7.py::test_allocate_29
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_15.py::test_parse_6
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_13.py::test_allocate_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_8.py::test_rounding_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_31.py::test_convert_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_3.py::test_allocate_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_29.py::test_schedule_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_37.py::test_render_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_14.py::test_schedule_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_12.py::test_schedule_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_4.py::test_parse_30
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_24.py::test_parse_2
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_18.py::test_parse_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_17.py::test_allocate_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_32.py::test_rounding_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_26.py::test_schedule_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_7.py::test_allocate_2
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_6.py::test_rounding_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_12.py::test_render_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_2.py::test_convert_9
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_22.py::test_parse_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_23.py::test_parse_29
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_36.py::test_rounding_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_14.py::test_convert_6
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_32.py::test_render_13
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_34.py::test_allocate_5
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_8.py::test_convert_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_2.py::test_parse_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_24.py::test_allocate_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_4.py::test_render_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_22.py::test_rounding_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_5.py::test_allocate_6
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_6.py::test_allocate_16
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_29.py::test_parse_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_3.py::test_convert_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_30.py::test_parse_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_28.py::test_schedule_30
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_10.py::test_render_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_4.py::test_convert_1
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_36.py::test_schedule_1
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_0.py::test_render_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_38.py::test_render_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_23.py::test_parse_29
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_24.py::test_rounding_5
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_14.py::test_allocate_8
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_6.py::test_parse_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_19.py::test_schedule_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_18.py::test_convert_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_28.py::test_rounding_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_36.py::test_allocate_14
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_38.py::test_allocate_5
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_17.py::test_rounding_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_7.py::test_convert_29
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_15.py::test_render_1
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_14.py::test_parse_29
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_37.py::test_rounding_7
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_11.py::test_rounding_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_6.py::test_render_14
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_26.py::test_convert_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_13.py::test_parse_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_19.py::test_convert_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_22.py::test_allocate_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_5.py::test_rounding_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_0.py::test_rounding_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_13.py::test_allocate_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_31.py::test_convert_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_29.py::test_convert_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_30.py::test_render_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_36.py::test_render_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_12.py::test_schedule_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_21.py::test_rounding_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_8.py::test_convert_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_8.py::test_rounding_9
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_18.py::test_rounding_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_33.py::test_rounding_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_6.py::test_rounding_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_31.py::test_allocate_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_37.py::test_render_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_30.py::test_convert_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_15.py::test_parse_13
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_3.py::test_convert_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_7.py::test_rounding_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_11.py::test_allocate_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_29.py::test_convert_3
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_34.py::test_convert_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_0.py::test_schedule_5
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_32.py::test_schedule_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_4.py::test_rounding_7
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_6.py::test_allocate_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_33.py::test_render_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_10.py::test_allocate_9
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_11.py::test_parse_9
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_38.py::test_rounding_2
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_8.py::test_convert_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_32.py::test_allocate_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_30.py::test_parse_7
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_5.py::test_convert_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_21.py::test_convert_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_7.py::test_render_9
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_29.py::test_schedule_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_38.py::test_convert_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_25.py::test_allocate_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_16.py::test_parse_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_31.py::test_schedule_6
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_35.py::test_allocate_3
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_1.py::test_rounding_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_39.py::test_allocate_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_36.py::test_allocate_30
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_25.py::test_schedule_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_15.py::test_schedule_29
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_17.py::test_schedule_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_26.py::test_convert_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_7.py::test_convert_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_37.py::test_parse_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_9.py::test_schedule_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_2.py::test_rounding_3
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_5.py::test_schedule_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_5.py::test_schedule_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_4.py::test_render_13
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_22.py::test_render_5
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_3.py::test_convert_14
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_9.py::test_rounding_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_35.py::test_allocate_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_7.py::test_parse_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_30.py::test_rounding_14
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_39.py::test_rounding_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_14.py::test_convert_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_38.py::test_convert_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_32.py::test_allocate_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_31.py::test_rounding_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_1.py::test_render_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_12.py::test_rounding_16
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_5.py::test_render_3
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_7.py::test_parse_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_27.py::test_render_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_10.py::test_render_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_6.py::test_parse_12
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_15.py::test_allocate_1
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_19.py::test_rounding_15
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_35.py::test_convert_7
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_11.py::test_convert_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_2.py::test_rounding_6
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_15.py::test_allocate_8
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_20.py::test_convert_10
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_17.py::test_allocate_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_7.py::test_render_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_24.py::test_rounding_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_22.py::test_parse_20
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_27.py::test_parse_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_26.py::test_render_23
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_26.py::test_rounding_18
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_21.py::test_convert_26
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_18.py::test_render_17
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_3.py::test_parse_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_39.py::test_parse_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_19.py::test_render_2
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_1.py::test_parse_22
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_29.py::test_parse_4
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_28.py::test_schedule_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_27.py::test_rounding_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_1.py::test_rounding_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_36.py::test_allocate_28
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_invoice_39.py::test_allocate_27
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_20.py::test_render_11
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_fx_37.py::test_rounding_24
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_exports_14.py::test_schedule_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_11.py::test_render_6
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_currency_2.py::test_render_21
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_dunning_18.py::test_parse_30
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_21.py::test_convert_16
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_scheduler_17.py::test_schedule_19
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+tests/test_ledger_31.py::test_rounding_25
+  /work/shipyard/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_ledger.py::test_reverse_restores_balances - AssertionError: assert Decimal('15.00') == Decimal('0')
+================= 1 failed, 411 passed, 200 warnings in 12.84s =================

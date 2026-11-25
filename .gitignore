@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+!bench/fixtures/**/*.log
+.env
+.env.*
+!.env.example
+.lean-context/
+lean-context.config.json
+bench/results/

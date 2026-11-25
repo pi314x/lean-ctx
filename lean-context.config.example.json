@@ -1,0 +1,31 @@
+{
+  "index": {
+    "maxFileBytes": 1000000,
+    "ignore": [],
+    "watch": true
+  },
+  "run": {
+    "timeoutMs": 300000,
+    "maxOutputBytes": 16000000,
+    "env": [],
+    "allow": [
+      {
+        "command": "git",
+        "subcommands": ["status", "log", "diff", "show", "blame", "branch", "rev-parse", "ls-files", "shortlog", "describe", "tag --list", "stash list", "remote -v"],
+        "denyArgs": ["-c", "-C", "--exec-path*", "--git-dir*", "--work-tree*", "--namespace*", "--output*", "-o", "--ext-diff", "--textconv", "--no-index", "--upload-pack*", "--receive-pack*", "--config-env*", "-D", "-d", "--delete", "-m", "-M", "--move", "--set-upstream-to*", "-u"]
+      },
+      { "command": "npm", "subcommands": ["test", "t", "ls", "run test*", "run build*", "run lint*", "run typecheck*", "run check*"], "denyArgs": ["--prefix*", "-g", "--global", "--script-shell*"] },
+      { "command": "pnpm", "subcommands": ["test", "ls", "run test*", "run build*", "run lint*", "run typecheck*"], "denyArgs": ["--dir*", "-C", "-g", "--global"] },
+      { "command": "tsc", "denyArgs": ["--outDir*", "--outFile*", "--declarationDir*", "-w", "--watch", "--build", "-b"] },
+      { "command": "vitest", "subcommands": ["run", "run *"], "denyArgs": ["--ui", "--watch", "-w", "--outputFile*"] },
+      { "command": "pytest", "denyArgs": ["-p", "--pyargs", "--rootdir*", "--basetemp*", "--junitxml*", "--resultlog*"] },
+      { "command": "cargo", "subcommands": ["test", "check", "clippy"], "denyArgs": ["--manifest-path*", "--target-dir*", "--config*", "-Z*"] },
+      { "command": "go", "subcommands": ["test", "vet"], "denyArgs": ["-exec*", "-toolexec*", "-o", "-modfile*", "-overlay*"] }
+    ]
+  },
+  "store": {
+    "maxEntries": 30,
+    "maxBytes": 128000000
+  },
+  "dedupeReads": true
+}

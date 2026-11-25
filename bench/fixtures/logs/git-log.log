@@ -1,0 +1,1200 @@
+commit a4b0bdc6e2b27c024b0ea573437b4f9a45aa3472
+Author: Sam Review <sam@example.com>
+Date:   Mon, 02 Mar 2026 09:00:00 +0000
+
+    fix(pricing): spread discount before tax rounding
+
+    No behaviour change.
+
+commit 37daec8ba1d3f5a42a67f5f6580f995ccee48963
+Author: Ada Builder <ada@example.com>
+Date:   Mon, 02 Mar 2026 01:06:48 +0000
+
+    feat(auth): rotate signing keys (#1199)
+
+    Follow-up to review comments.
+
+commit aee28c1e0309448d7160081403ee44d010c7c956
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 27 Feb 2026 19:08:17 +0000
+
+    chore: bump vitest (#1198)
+
+    Covers the edge case from the incident.
+
+commit 9c0c0ec3926d4805bf4ac4b52ebfa1cb10db29fb
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 27 Feb 2026 14:36:33 +0000
+
+    feat(auth): rotate signing keys (#1197)
+
+    Keeps totals stable across retries.
+
+commit 6f669b6622e77ae1bc78261b14654d7351a514e9
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 26 Feb 2026 10:28:07 +0000
+
+    fix(orders): re-price on place (#1196)
+
+    No behaviour change.
+
+commit 509bb553dba65adda339fb83d0230c2777152fa6
+Author: Ada Builder <ada@example.com>
+Date:   Mon, 23 Feb 2026 23:20:30 +0000
+
+    feat(geo): 2-opt improvement (#1195)
+
+    Follow-up to review comments.
+
+commit 8917335014bb0c20f16a419f48a96fff41ceadf6
+Author: Ada Builder <ada@example.com>
+Date:   Sat, 21 Feb 2026 22:00:19 +0000
+
+    refactor(http): compose middleware (#1194)
+
+    Follow-up to review comments.
+
+commit dc29d6f5a33bdab483c86cb968ab54d64ba70bce
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 19 Feb 2026 06:40:29 +0000
+
+    fix(billing): close periods monthly (#1193)
+
+    Keeps totals stable across retries.
+
+commit de14974870876dc25f7f1a51efee57dd59381719
+Author: Sam Review <sam@example.com>
+Date:   Tue, 17 Feb 2026 21:48:17 +0000
+
+    feat(geo): 2-opt improvement (#1192)
+
+    Keeps totals stable across retries.
+
+commit d325e8014ac30785362f59a4aa43cdfd2f9c6d0c
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 15 Feb 2026 15:01:06 +0000
+
+    refactor(http): compose middleware (#1191)
+
+    No behaviour change.
+
+commit 8df2b6e778d944b06f869b2f6989270fa5f9a546
+Author: Sam Review <sam@example.com>
+Date:   Fri, 13 Feb 2026 09:15:43 +0000
+
+    refactor(http): compose middleware (#1190)
+
+    No behaviour change.
+
+commit 19ef5d7c22bdd60284a2a136894407f6941a255f
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 12 Feb 2026 08:18:06 +0000
+
+    test(dispatch): dead letters (#1189)
+
+    Follow-up to review comments.
+
+commit 9a22a9a0037282134ff0efa7c2be25658a53ad21
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 12 Feb 2026 01:31:30 +0000
+
+    fix(billing): close periods monthly (#1188)
+
+    Follow-up to review comments.
+
+commit b685eea3ec3cc9782e820b4681afff270b192bc2
+Author: Lin Ops <lin@example.com>
+Date:   Wed, 11 Feb 2026 13:13:58 +0000
+
+    chore: bump vitest (#1187)
+
+    No behaviour change.
+
+commit e2c3dc73f60f7456496f7ea6045496ee045797bd
+Author: Sam Review <sam@example.com>
+Date:   Tue, 10 Feb 2026 12:44:00 +0000
+
+    chore: bump vitest (#1186)
+
+    Follow-up to review comments.
+
+commit 57184e225ddc5aaaa2f09fab6fd6a8a71b5c8dab
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 09 Feb 2026 20:16:26 +0000
+
+    chore: bump vitest (#1185)
+
+    Keeps totals stable across retries.
+
+commit fab695d2e7e4548d6cc38015e6a2230e82367af3
+Author: Sam Review <sam@example.com>
+Date:   Sat, 07 Feb 2026 06:09:31 +0000
+
+    refactor(http): compose middleware (#1184)
+
+    No behaviour change.
+
+commit e31ef43a8679a70407abe5bef48f66064d9e8a9f
+Author: Lin Ops <lin@example.com>
+Date:   Fri, 06 Feb 2026 21:18:12 +0000
+
+    chore: bump vitest (#1183)
+
+    Keeps totals stable across retries.
+
+commit 48bbda7bb7f55c24b48c1e144644b40445fc88f3
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 06 Feb 2026 01:01:40 +0000
+
+    feat(geo): 2-opt improvement (#1182)
+
+    Keeps totals stable across retries.
+
+commit 1cc00bb57ead73da0da3b7ee9f5d4b7c2b4a0650
+Author: Lin Ops <lin@example.com>
+Date:   Wed, 04 Feb 2026 09:17:40 +0000
+
+    refactor(http): compose middleware (#1181)
+
+    Keeps totals stable across retries.
+
+commit 0b5b213277462f7b0479efe6c4087bf5a236bc31
+Author: Ada Builder <ada@example.com>
+Date:   Mon, 02 Feb 2026 18:00:15 +0000
+
+    fix(orders): re-price on place (#1180)
+
+    No behaviour change.
+
+commit 941f78d9e1204666125329fb9b3236fd39a8a245
+Author: Ada Builder <ada@example.com>
+Date:   Mon, 02 Feb 2026 02:18:35 +0000
+
+    fix(orders): re-price on place (#1179)
+
+    Follow-up to review comments.
+
+commit 15e2a2fddd135de9b62e20449e70aae389e9e0ac
+Author: Lin Ops <lin@example.com>
+Date:   Fri, 30 Jan 2026 12:07:09 +0000
+
+    refactor(http): compose middleware (#1178)
+
+    Covers the edge case from the incident.
+
+commit f41dd49071b5d4421b3f847a925472efd64d14a2
+Author: Sam Review <sam@example.com>
+Date:   Tue, 27 Jan 2026 18:36:39 +0000
+
+    fix(orders): re-price on place (#1177)
+
+    Covers the edge case from the incident.
+
+commit 9b27ad0baa1a7141659198132b49add22ee87b27
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 26 Jan 2026 09:51:44 +0000
+
+    docs: runbook for 429s (#1176)
+
+    Covers the edge case from the incident.
+
+commit 55b7aced230f6922d112be4a9814f84d7455deaf
+Author: Sam Review <sam@example.com>
+Date:   Sun, 25 Jan 2026 22:46:25 +0000
+
+    chore: bump vitest (#1175)
+
+    Covers the edge case from the incident.
+
+commit b5bf59236cac1829d0cae6ffd4ee7690b2e658c9
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 25 Jan 2026 08:37:13 +0000
+
+    fix(billing): close periods monthly (#1174)
+
+    Covers the edge case from the incident.
+
+commit a69bd9c0c220f68540d8e922c5679650f39c61c5
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 22 Jan 2026 21:42:46 +0000
+
+    fix(billing): close periods monthly (#1173)
+
+    No behaviour change.
+
+commit 9c769f9a93abbaa6a67d8aa403cf93074503193a
+Author: Sam Review <sam@example.com>
+Date:   Tue, 20 Jan 2026 08:49:09 +0000
+
+    chore: bump vitest (#1172)
+
+    Covers the edge case from the incident.
+
+commit 18a36d19194c2766440ffa7c258a722ee21f97da
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 19 Jan 2026 09:43:02 +0000
+
+    chore: bump vitest (#1171)
+
+    Keeps totals stable across retries.
+
+commit b037934078e3172753c450bcc8f992fc09af20d8
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 18 Jan 2026 11:58:49 +0000
+
+    refactor(http): compose middleware (#1170)
+
+    Keeps totals stable across retries.
+
+commit 9094ab526a9e7d7b5376718ba8e107321436f602
+Author: Sam Review <sam@example.com>
+Date:   Thu, 15 Jan 2026 16:36:54 +0000
+
+    fix(orders): re-price on place (#1169)
+
+    Keeps totals stable across retries.
+
+commit 5b06e3a34f1c5c524e233927652d6dcd1ecd71ff
+Author: Lin Ops <lin@example.com>
+Date:   Wed, 14 Jan 2026 07:29:35 +0000
+
+    fix(orders): re-price on place (#1168)
+
+    Keeps totals stable across retries.
+
+commit e3382efe0d9fe56d6696da7f0dbbb2df6f5b968d
+Author: Lin Ops <lin@example.com>
+Date:   Sun, 11 Jan 2026 07:45:16 +0000
+
+    feat(auth): rotate signing keys (#1167)
+
+    No behaviour change.
+
+commit 4bfef90093074e2665c55ff571a740832cd0995c
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 08 Jan 2026 17:47:09 +0000
+
+    docs: runbook for 429s (#1166)
+
+    Covers the edge case from the incident.
+
+commit 276933e821b9d59e9aa103880499d09aba7e839e
+Author: Ada Builder <ada@example.com>
+Date:   Wed, 07 Jan 2026 11:40:31 +0000
+
+    feat(auth): rotate signing keys (#1165)
+
+    Follow-up to review comments.
+
+commit 4e4149cadb099e8c14dc39fee553a2afd88071be
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 06 Jan 2026 05:44:23 +0000
+
+    feat(geo): 2-opt improvement (#1164)
+
+    No behaviour change.
+
+commit d6aa2c95c5f26cda836906c73c098348e4223e28
+Author: Sam Review <sam@example.com>
+Date:   Mon, 05 Jan 2026 10:56:05 +0000
+
+    fix(orders): re-price on place (#1163)
+
+    Follow-up to review comments.
+
+commit f50f46bc1afbd409681146df1f057e8812022b25
+Author: Sam Review <sam@example.com>
+Date:   Sun, 04 Jan 2026 17:07:23 +0000
+
+    feat(auth): rotate signing keys (#1162)
+
+    No behaviour change.
+
+commit 40945be684ff5c8e9eff4612092b188877a6aaee
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 01 Jan 2026 22:33:57 +0000
+
+    feat(auth): rotate signing keys (#1161)
+
+    Keeps totals stable across retries.
+
+commit 27a7f84f350208a0bbcd44fab7681ff559d37df2
+Author: Sam Review <sam@example.com>
+Date:   Tue, 30 Dec 2025 07:02:43 +0000
+
+    docs: runbook for 429s (#1160)
+
+    Covers the edge case from the incident.
+
+commit ef8fe1155d86d494286e97f9e35525fae7c9f513
+Author: Sam Review <sam@example.com>
+Date:   Sun, 28 Dec 2025 18:13:01 +0000
+
+    feat(geo): 2-opt improvement (#1159)
+
+    Covers the edge case from the incident.
+
+commit e967a5a9245f3e2b7a817e949345fc5c2ea09432
+Author: Sam Review <sam@example.com>
+Date:   Fri, 26 Dec 2025 02:03:15 +0000
+
+    docs: runbook for 429s (#1158)
+
+    Keeps totals stable across retries.
+
+commit e1d8a9bc052afa31dea88c176ef406b3311d14da
+Author: Lin Ops <lin@example.com>
+Date:   Wed, 24 Dec 2025 00:33:22 +0000
+
+    feat(auth): rotate signing keys (#1157)
+
+    Follow-up to review comments.
+
+commit 1e3e068c2817335f859b14ceff53fb0bffa4ad4e
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 23 Dec 2025 01:50:04 +0000
+
+    fix(billing): close periods monthly (#1156)
+
+    No behaviour change.
+
+commit 51182ffde2d7cfebd784a1cbb5a3f0416620f7eb
+Author: Ada Builder <ada@example.com>
+Date:   Mon, 22 Dec 2025 10:01:32 +0000
+
+    feat(auth): rotate signing keys (#1155)
+
+    Covers the edge case from the incident.
+
+commit 71ef2718865778061f05bc061daded116bb903f6
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 20 Dec 2025 08:47:33 +0000
+
+    fix(orders): re-price on place (#1154)
+
+    Follow-up to review comments.
+
+commit 93a9eb2268352c43c8e55971b802b6cddf43b808
+Author: Sam Review <sam@example.com>
+Date:   Wed, 17 Dec 2025 21:20:25 +0000
+
+    fix(billing): close periods monthly (#1153)
+
+    No behaviour change.
+
+commit 3dbb1da4018c218dac35566f692ca42d5e6a5a72
+Author: Sam Review <sam@example.com>
+Date:   Wed, 17 Dec 2025 18:26:11 +0000
+
+    fix(orders): re-price on place (#1152)
+
+    Covers the edge case from the incident.
+
+commit 93223295049d613d5c136d92aa3c3eba76fac211
+Author: Sam Review <sam@example.com>
+Date:   Wed, 17 Dec 2025 10:17:47 +0000
+
+    docs: runbook for 429s (#1151)
+
+    No behaviour change.
+
+commit f7b382c1e37b845790fe46c3f4b9d1420ccde359
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 16 Dec 2025 13:04:12 +0000
+
+    test(dispatch): dead letters (#1150)
+
+    Follow-up to review comments.
+
+commit 9cc44c56aacca9d4e8631b7687e40ac9ccfced5e
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 15 Dec 2025 09:06:54 +0000
+
+    fix(billing): close periods monthly (#1149)
+
+    No behaviour change.
+
+commit 3c61109c37d517172ef9300287915b24fe3fb1b8
+Author: Sam Review <sam@example.com>
+Date:   Sun, 14 Dec 2025 11:55:36 +0000
+
+    test(dispatch): dead letters (#1148)
+
+    Follow-up to review comments.
+
+commit 4474074fe255f9fbb7ab2b2e80d043c73c0c75d5
+Author: Lin Ops <lin@example.com>
+Date:   Sun, 14 Dec 2025 01:05:56 +0000
+
+    fix(orders): re-price on place (#1147)
+
+    No behaviour change.
+
+commit bc4fac013347d5bacfe173f34a1aa4460744b9af
+Author: Ada Builder <ada@example.com>
+Date:   Sat, 13 Dec 2025 03:22:56 +0000
+
+    fix(orders): re-price on place (#1146)
+
+    Covers the edge case from the incident.
+
+commit c293b1f3d638de180b2957f123a8e58c70d6154d
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 12 Dec 2025 19:03:58 +0000
+
+    feat(geo): 2-opt improvement (#1145)
+
+    Keeps totals stable across retries.
+
+commit 9fd3f71e65ebbc16a15f0db34d45587d70a8efdd
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 12 Dec 2025 16:15:04 +0000
+
+    test(dispatch): dead letters (#1144)
+
+    No behaviour change.
+
+commit 2b27e9542678838ff0eba4820ef469149274a495
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 11 Dec 2025 06:27:16 +0000
+
+    fix(billing): close periods monthly (#1143)
+
+    No behaviour change.
+
+commit bc195a64496a586e7cf3aaa6c6f522de182dc841
+Author: Sam Review <sam@example.com>
+Date:   Wed, 10 Dec 2025 10:06:09 +0000
+
+    fix(billing): close periods monthly (#1142)
+
+    No behaviour change.
+
+commit 1ee325f5c5fa21aeec88d8e33286fe3bc1cde64b
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 08 Dec 2025 16:20:19 +0000
+
+    chore: bump vitest (#1141)
+
+    Follow-up to review comments.
+
+commit 58404b6ddeb9f4a681ed997c37338b6352b4e05b
+Author: Sam Review <sam@example.com>
+Date:   Sat, 06 Dec 2025 09:48:59 +0000
+
+    fix(orders): re-price on place (#1140)
+
+    No behaviour change.
+
+commit 940752dd8a958fde144d488af72bf66d74154800
+Author: Sam Review <sam@example.com>
+Date:   Thu, 04 Dec 2025 10:09:23 +0000
+
+    fix(billing): close periods monthly (#1139)
+
+    Follow-up to review comments.
+
+commit 7f66df65afcee7ca516c5d141def94f9eb0ba6be
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 02 Dec 2025 04:51:41 +0000
+
+    feat(geo): 2-opt improvement (#1138)
+
+    Follow-up to review comments.
+
+commit a35cc1a1b7dc31f18eb4432350a0571e1331762e
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 30 Nov 2025 19:53:46 +0000
+
+    feat(auth): rotate signing keys (#1137)
+
+    Covers the edge case from the incident.
+
+commit f34677b622e0751956146800b2b5b58b5f1dd585
+Author: Ada Builder <ada@example.com>
+Date:   Sat, 29 Nov 2025 08:30:35 +0000
+
+    test(dispatch): dead letters (#1136)
+
+    No behaviour change.
+
+commit 439d9f5bafc4ab234495585ea5658f7c51a5b5e3
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 28 Nov 2025 20:34:01 +0000
+
+    fix(orders): re-price on place (#1135)
+
+    Covers the edge case from the incident.
+
+commit 089af871f22463fac715401f64f293e51a12a5c6
+Author: Sam Review <sam@example.com>
+Date:   Fri, 28 Nov 2025 12:26:26 +0000
+
+    docs: runbook for 429s (#1134)
+
+    Covers the edge case from the incident.
+
+commit 38f89ee52147f4842ed25ac1cf6ecf0f782974e7
+Author: Sam Review <sam@example.com>
+Date:   Wed, 26 Nov 2025 10:55:13 +0000
+
+    feat(auth): rotate signing keys (#1133)
+
+    Keeps totals stable across retries.
+
+commit 4dcfe9c6dc2ec3789cd9b9e696822704e5238a27
+Author: Sam Review <sam@example.com>
+Date:   Mon, 24 Nov 2025 18:40:02 +0000
+
+    docs: runbook for 429s (#1132)
+
+    Follow-up to review comments.
+
+commit 63f7984753090168bf51d56e6394339bbcb4cff1
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 22 Nov 2025 06:19:18 +0000
+
+    docs: runbook for 429s (#1131)
+
+    Follow-up to review comments.
+
+commit a8a6f5acbf54cede39cda3b7f047cc84321a16ef
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 20 Nov 2025 22:59:26 +0000
+
+    feat(auth): rotate signing keys (#1130)
+
+    Covers the edge case from the incident.
+
+commit 57024c7cba52ba6a29122884bfba71743f0f309f
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 20 Nov 2025 01:43:49 +0000
+
+    feat(auth): rotate signing keys (#1129)
+
+    Follow-up to review comments.
+
+commit 7111b4dc51aaa93b5c9991f4ea07add9fef76094
+Author: Ada Builder <ada@example.com>
+Date:   Wed, 19 Nov 2025 22:10:50 +0000
+
+    feat(geo): 2-opt improvement (#1128)
+
+    Covers the edge case from the incident.
+
+commit c1fd3e1bc71e344a905faa764c531946c352c5c3
+Author: Sam Review <sam@example.com>
+Date:   Wed, 19 Nov 2025 13:36:58 +0000
+
+    refactor(http): compose middleware (#1127)
+
+    Keeps totals stable across retries.
+
+commit 149bb679d2f2039d39c548aea93022e8cdd35ae9
+Author: Ada Builder <ada@example.com>
+Date:   Mon, 17 Nov 2025 05:48:46 +0000
+
+    feat(auth): rotate signing keys (#1126)
+
+    Covers the edge case from the incident.
+
+commit 99c1189dba17e79406e4ce712a7be67ad4500b3d
+Author: Ada Builder <ada@example.com>
+Date:   Sat, 15 Nov 2025 07:46:08 +0000
+
+    chore: bump vitest (#1125)
+
+    No behaviour change.
+
+commit f17079e9a60f7899c86cb435e3f4800e1251105f
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 13 Nov 2025 14:41:46 +0000
+
+    fix(billing): close periods monthly (#1124)
+
+    Keeps totals stable across retries.
+
+commit 7681b411e2222c6b386ed1ffd539dc208bad96ed
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 13 Nov 2025 03:46:28 +0000
+
+    fix(billing): close periods monthly (#1123)
+
+    Follow-up to review comments.
+
+commit 3416101cb067089438bb6730feb48cb8a17080b1
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 11 Nov 2025 19:10:03 +0000
+
+    docs: runbook for 429s (#1122)
+
+    Covers the edge case from the incident.
+
+commit 0d897a3b81f86564d28675f4dd60df24a2d48fe4
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 09 Nov 2025 20:33:11 +0000
+
+    fix(billing): close periods monthly (#1121)
+
+    Keeps totals stable across retries.
+
+commit af1d0a307427c35e9612b385ff6d63c098173515
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 06 Nov 2025 21:54:07 +0000
+
+    feat(geo): 2-opt improvement (#1120)
+
+    Covers the edge case from the incident.
+
+commit 919c66d9d762b04f97ad303919239750d89fba6d
+Author: Ada Builder <ada@example.com>
+Date:   Wed, 05 Nov 2025 01:32:35 +0000
+
+    docs: runbook for 429s (#1119)
+
+    Keeps totals stable across retries.
+
+commit 9f7e234ffdb9006d7eac64aa8542953986e6f3ce
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 03 Nov 2025 05:47:04 +0000
+
+    fix(orders): re-price on place (#1118)
+
+    Keeps totals stable across retries.
+
+commit 9fa35ec02b9a8b33a8738626478b0848a6649a77
+Author: Lin Ops <lin@example.com>
+Date:   Sun, 02 Nov 2025 01:09:28 +0000
+
+    feat(auth): rotate signing keys (#1117)
+
+    Keeps totals stable across retries.
+
+commit c775f74e4d1fd000ac689cdb05fbdc3ebe4ba35b
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 31 Oct 2025 13:15:25 +0000
+
+    test(dispatch): dead letters (#1116)
+
+    Follow-up to review comments.
+
+commit 217cfdb96e06791a3eb2f7b2071b16bfd6b1b3ea
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 30 Oct 2025 07:35:36 +0000
+
+    test(dispatch): dead letters (#1115)
+
+    Keeps totals stable across retries.
+
+commit a6a90366ea8fcde56c36b85d89eca89845b1e6a2
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 28 Oct 2025 15:44:11 +0000
+
+    fix(orders): re-price on place (#1114)
+
+    Keeps totals stable across retries.
+
+commit cd4dec0a189528c2c3ca7d3c8d659d26fb75727f
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 25 Oct 2025 19:56:31 +0000
+
+    docs: runbook for 429s (#1113)
+
+    Keeps totals stable across retries.
+
+commit 1e3bab7c2578bae66037d5a66c0920070266548f
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 23 Oct 2025 02:03:01 +0000
+
+    feat(geo): 2-opt improvement (#1112)
+
+    Keeps totals stable across retries.
+
+commit 65c1aaab357d8921c3c602beaa5a61d243809ffc
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 21 Oct 2025 12:17:09 +0000
+
+    fix(billing): close periods monthly (#1111)
+
+    Follow-up to review comments.
+
+commit bbd91b605c870c21de8ff204e5d82c9818e9345e
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 21 Oct 2025 08:56:05 +0000
+
+    fix(billing): close periods monthly (#1110)
+
+    Keeps totals stable across retries.
+
+commit a103b89f68d6a984a7b57b1e2d687ecd9ab986ae
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 19 Oct 2025 09:43:42 +0000
+
+    fix(billing): close periods monthly (#1109)
+
+    No behaviour change.
+
+commit 608227cdb09a70aa36c38de2f5d9ea6963bf823c
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 16 Oct 2025 11:49:20 +0000
+
+    fix(billing): close periods monthly (#1108)
+
+    No behaviour change.
+
+commit 576b17d45c3699bd22c7be08b9ae28f9c91213ba
+Author: Sam Review <sam@example.com>
+Date:   Wed, 15 Oct 2025 18:39:14 +0000
+
+    test(dispatch): dead letters (#1107)
+
+    No behaviour change.
+
+commit 2dea982f42406672dfd28af1739d2b1dd175bd6c
+Author: Sam Review <sam@example.com>
+Date:   Mon, 13 Oct 2025 01:14:03 +0000
+
+    fix(billing): close periods monthly (#1106)
+
+    No behaviour change.
+
+commit 44699b5fe332f24b365c05b1d78fb3441aaed35a
+Author: Lin Ops <lin@example.com>
+Date:   Fri, 10 Oct 2025 03:26:38 +0000
+
+    feat(auth): rotate signing keys (#1105)
+
+    No behaviour change.
+
+commit 6f78ecab16de7ebf4beb17855a33d6200c6b6518
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 09 Oct 2025 01:20:21 +0000
+
+    test(dispatch): dead letters (#1104)
+
+    Covers the edge case from the incident.
+
+commit ccbcccac6ccd8bc425ef5299d9385a36e64d01da
+Author: Sam Review <sam@example.com>
+Date:   Wed, 08 Oct 2025 08:21:48 +0000
+
+    docs: runbook for 429s (#1103)
+
+    Keeps totals stable across retries.
+
+commit c5f33a6b8554bd7480515a9a538fbe1482849296
+Author: Sam Review <sam@example.com>
+Date:   Mon, 06 Oct 2025 21:36:33 +0000
+
+    fix(orders): re-price on place (#1102)
+
+    Covers the edge case from the incident.
+
+commit fcae3cb21252de7321191ef6a53ec0412d02a7b5
+Author: Sam Review <sam@example.com>
+Date:   Sat, 04 Oct 2025 03:45:21 +0000
+
+    refactor(http): compose middleware (#1101)
+
+    Follow-up to review comments.
+
+commit 8b445c861e049852e6cfcbf95ee42f706fa93501
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 02 Oct 2025 15:58:36 +0000
+
+    refactor(http): compose middleware (#1100)
+
+    Covers the edge case from the incident.
+
+commit 2e2afc84a515a87c80b836b2db82ce710a21b8af
+Author: Ada Builder <ada@example.com>
+Date:   Wed, 01 Oct 2025 03:05:20 +0000
+
+    docs: runbook for 429s (#1099)
+
+    Follow-up to review comments.
+
+commit 026b70275712ca9ce92a27f17c0caa251a2feef4
+Author: Lin Ops <lin@example.com>
+Date:   Sun, 28 Sep 2025 21:28:10 +0000
+
+    test(dispatch): dead letters (#1098)
+
+    No behaviour change.
+
+commit 77a429f158060e24540f680bfb8fe13dc3aa6fe0
+Author: Lin Ops <lin@example.com>
+Date:   Sun, 28 Sep 2025 13:16:58 +0000
+
+    fix(orders): re-price on place (#1097)
+
+    Covers the edge case from the incident.
+
+commit 6c9fab530851f0e1331fdd8eb6d6200d00b435df
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 27 Sep 2025 03:15:22 +0000
+
+    fix(orders): re-price on place (#1096)
+
+    Follow-up to review comments.
+
+commit 7866915ce84f930bdc9fb54e3ba52ad490169510
+Author: Sam Review <sam@example.com>
+Date:   Thu, 25 Sep 2025 04:41:45 +0000
+
+    chore: bump vitest (#1095)
+
+    Covers the edge case from the incident.
+
+commit 8a3f41919cbe449adaedcc29d92757c357db7f4e
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 23 Sep 2025 19:44:17 +0000
+
+    feat(auth): rotate signing keys (#1094)
+
+    No behaviour change.
+
+commit a32193344bc6e93ed7ff62740d79777f3b667221
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 23 Sep 2025 05:45:10 +0000
+
+    chore: bump vitest (#1093)
+
+    No behaviour change.
+
+commit 9fa804278084fb1b7ddfcb92521efa6954a04afb
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 22 Sep 2025 18:05:02 +0000
+
+    test(dispatch): dead letters (#1092)
+
+    Keeps totals stable across retries.
+
+commit 2c0ab50ef340f2abd461efcd91d11c7c94a5985c
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 22 Sep 2025 05:57:33 +0000
+
+    fix(billing): close periods monthly (#1091)
+
+    Keeps totals stable across retries.
+
+commit a4e2a0227b37c6891dc176a65765fd4561e6bb36
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 20 Sep 2025 06:38:14 +0000
+
+    fix(orders): re-price on place (#1090)
+
+    No behaviour change.
+
+commit 77345726986bdd0a5e231978bf94d5860482c22a
+Author: Lin Ops <lin@example.com>
+Date:   Fri, 19 Sep 2025 09:45:53 +0000
+
+    refactor(http): compose middleware (#1089)
+
+    Keeps totals stable across retries.
+
+commit 851da6e1ab59e2da845592fee7dfd87de4a0618b
+Author: Lin Ops <lin@example.com>
+Date:   Wed, 17 Sep 2025 14:54:59 +0000
+
+    fix(orders): re-price on place (#1088)
+
+    No behaviour change.
+
+commit 4cb0000da7779c3264047f38f4b4f4911fe237ad
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 16 Sep 2025 17:26:12 +0000
+
+    feat(geo): 2-opt improvement (#1087)
+
+    Follow-up to review comments.
+
+commit 551c38984437ea577221743f9455c08cb698b624
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 15 Sep 2025 09:07:34 +0000
+
+    feat(auth): rotate signing keys (#1086)
+
+    Covers the edge case from the incident.
+
+commit 767554b360c451a3defc9ca1a84081940bd5f339
+Author: Sam Review <sam@example.com>
+Date:   Sun, 14 Sep 2025 12:14:43 +0000
+
+    feat(auth): rotate signing keys (#1085)
+
+    Keeps totals stable across retries.
+
+commit 5504f7c65cf379e6a742d8da065f9d83ad9f0ca5
+Author: Sam Review <sam@example.com>
+Date:   Sun, 14 Sep 2025 02:53:13 +0000
+
+    fix(billing): close periods monthly (#1084)
+
+    No behaviour change.
+
+commit 5daec04a1abf440ba62b225589f7bc6b64b8df0d
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 11 Sep 2025 15:58:43 +0000
+
+    fix(billing): close periods monthly (#1083)
+
+    Follow-up to review comments.
+
+commit 5ccd5ee774a23505af3a6d31905a217230d9587a
+Author: Lin Ops <lin@example.com>
+Date:   Wed, 10 Sep 2025 12:13:36 +0000
+
+    feat(auth): rotate signing keys (#1082)
+
+    Follow-up to review comments.
+
+commit b09512bf0f9727aac4022851d2384f1ae97bb130
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 08 Sep 2025 12:08:07 +0000
+
+    fix(orders): re-price on place (#1081)
+
+    No behaviour change.
+
+commit 0fa6cbf5c02e64f07b1aec1fca16485b67a4ec41
+Author: Lin Ops <lin@example.com>
+Date:   Fri, 05 Sep 2025 22:24:08 +0000
+
+    fix(orders): re-price on place (#1080)
+
+    No behaviour change.
+
+commit cadffbc4d9c3fb85bb7915b9dcabb194074e52bf
+Author: Ada Builder <ada@example.com>
+Date:   Wed, 03 Sep 2025 22:43:14 +0000
+
+    feat(auth): rotate signing keys (#1079)
+
+    No behaviour change.
+
+commit 74a634a389c61c56853c9eb2638ca2df128b6817
+Author: Lin Ops <lin@example.com>
+Date:   Tue, 02 Sep 2025 05:07:37 +0000
+
+    test(dispatch): dead letters (#1078)
+
+    No behaviour change.
+
+commit a5ddd7819bf4dc4861cfcc30f1caf23ed9962cf8
+Author: Sam Review <sam@example.com>
+Date:   Sat, 30 Aug 2025 15:08:38 +0000
+
+    docs: runbook for 429s (#1077)
+
+    Keeps totals stable across retries.
+
+commit fcae5fe1ff06764fe18746776991fc4daffb6b78
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 30 Aug 2025 06:20:24 +0000
+
+    feat(geo): 2-opt improvement (#1076)
+
+    Covers the edge case from the incident.
+
+commit f32da9e9731076f2d1975c93d22deab2d87e4108
+Author: Sam Review <sam@example.com>
+Date:   Thu, 28 Aug 2025 03:29:48 +0000
+
+    test(dispatch): dead letters (#1075)
+
+    Keeps totals stable across retries.
+
+commit de647d0f9863ceafa9c0e6228090880ff150b0d6
+Author: Sam Review <sam@example.com>
+Date:   Tue, 26 Aug 2025 15:46:00 +0000
+
+    fix(billing): close periods monthly (#1074)
+
+    Covers the edge case from the incident.
+
+commit 46c2f5cdea44cd67e8984dc5e01f4816d448196c
+Author: Lin Ops <lin@example.com>
+Date:   Mon, 25 Aug 2025 10:19:52 +0000
+
+    fix(orders): re-price on place (#1073)
+
+    Covers the edge case from the incident.
+
+commit da3af9a28f724345ab5dc2133767c51013b452e3
+Author: Ada Builder <ada@example.com>
+Date:   Sat, 23 Aug 2025 21:26:06 +0000
+
+    test(dispatch): dead letters (#1072)
+
+    Follow-up to review comments.
+
+commit 323376acb229b7ec99a429c7282c49a50af592ae
+Author: Lin Ops <lin@example.com>
+Date:   Fri, 22 Aug 2025 16:47:01 +0000
+
+    refactor(http): compose middleware (#1071)
+
+    No behaviour change.
+
+commit 900cdad51e872280aa44eb82f6c81e91037fd81e
+Author: Ada Builder <ada@example.com>
+Date:   Thu, 21 Aug 2025 09:01:10 +0000
+
+    docs: runbook for 429s (#1070)
+
+    Follow-up to review comments.
+
+commit b97e59aea5991ac1fc588d1776fcadcbe00f2661
+Author: Sam Review <sam@example.com>
+Date:   Wed, 20 Aug 2025 04:45:10 +0000
+
+    test(dispatch): dead letters (#1069)
+
+    No behaviour change.
+
+commit c83047a66509312c5c82ca803db9da50d3d4ae09
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 19 Aug 2025 13:48:14 +0000
+
+    feat(geo): 2-opt improvement (#1068)
+
+    Covers the edge case from the incident.
+
+commit ec9ee67c09249608857767c57ed89df7d35523eb
+Author: Sam Review <sam@example.com>
+Date:   Sun, 17 Aug 2025 00:59:15 +0000
+
+    fix(billing): close periods monthly (#1067)
+
+    No behaviour change.
+
+commit 04cfb10483c71f9ba39dbd7ceb0835880f24bd06
+Author: Sam Review <sam@example.com>
+Date:   Fri, 15 Aug 2025 03:35:15 +0000
+
+    feat(geo): 2-opt improvement (#1066)
+
+    No behaviour change.
+
+commit 9cfdbd9c382562e66b4200964ee7144422ef8787
+Author: Ada Builder <ada@example.com>
+Date:   Fri, 15 Aug 2025 00:16:49 +0000
+
+    fix(billing): close periods monthly (#1065)
+
+    Keeps totals stable across retries.
+
+commit 3058e8ac54cec5b7220ca05c1b7ccbf80b531cbc
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 12 Aug 2025 19:57:23 +0000
+
+    fix(orders): re-price on place (#1064)
+
+    Covers the edge case from the incident.
+
+commit 6054ded6a064cad0345833e89de9c1d742a97d52
+Author: Sam Review <sam@example.com>
+Date:   Mon, 11 Aug 2025 09:09:03 +0000
+
+    chore: bump vitest (#1063)
+
+    No behaviour change.
+
+commit 915d63ca52ffed6ca55822ac71291d35f66b4510
+Author: Ada Builder <ada@example.com>
+Date:   Sat, 09 Aug 2025 12:45:41 +0000
+
+    chore: bump vitest (#1062)
+
+    No behaviour change.
+
+commit 10d575e7940fcf6d2cc2998a678de496ca1cedab
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 07 Aug 2025 05:59:26 +0000
+
+    fix(billing): close periods monthly (#1061)
+
+    Covers the edge case from the incident.
+
+commit 0693c62f26f457bb55f21ada1fd4bf00fb75eeb0
+Author: Sam Review <sam@example.com>
+Date:   Mon, 04 Aug 2025 10:28:16 +0000
+
+    feat(geo): 2-opt improvement (#1060)
+
+    No behaviour change.
+
+commit b65386e95be1aec00f6332110abdf086cc9b25fb
+Author: Ada Builder <ada@example.com>
+Date:   Sun, 03 Aug 2025 01:49:36 +0000
+
+    test(dispatch): dead letters (#1059)
+
+    Follow-up to review comments.
+
+commit 059a4d605fea913dab3d008c288062df8a79b3af
+Author: Lin Ops <lin@example.com>
+Date:   Sat, 02 Aug 2025 10:52:14 +0000
+
+    docs: runbook for 429s (#1058)
+
+    Follow-up to review comments.
+
+commit 25378850060b6eb39f828646279ed4958c6a49d5
+Author: Sam Review <sam@example.com>
+Date:   Wed, 30 Jul 2025 14:15:45 +0000
+
+    feat(geo): 2-opt improvement (#1057)
+
+    Keeps totals stable across retries.
+
+commit 48d3da18369a50881225049e13820ae97d5265f6
+Author: Sam Review <sam@example.com>
+Date:   Mon, 28 Jul 2025 10:40:50 +0000
+
+    feat(geo): 2-opt improvement (#1056)
+
+    Keeps totals stable across retries.
+
+commit a4ba2144e746be85d3a089bfefd1b8fef9af8778
+Author: Sam Review <sam@example.com>
+Date:   Sat, 26 Jul 2025 19:25:21 +0000
+
+    chore: bump vitest (#1055)
+
+    Follow-up to review comments.
+
+commit a03146158a0d62c82d9beafc079537636379e8ef
+Author: Lin Ops <lin@example.com>
+Date:   Thu, 24 Jul 2025 05:23:26 +0000
+
+    feat(auth): rotate signing keys (#1054)
+
+    Keeps totals stable across retries.
+
+commit c94ac806d2237ae724dc8d663e52bf4db09befd0
+Author: Ada Builder <ada@example.com>
+Date:   Tue, 22 Jul 2025 06:53:33 +0000
+
+    docs: runbook for 429s (#1053)
+
+    No behaviour change.
+
+commit f922d95efc90c16bfcfd5641d734346028f2bd67
+Author: Lin Ops <lin@example.com>
+Date:   Sun, 20 Jul 2025 00:43:33 +0000
+
+    feat(geo): 2-opt improvement (#1052)
+
+    Keeps totals stable across retries.
+
+commit 62b6b3e6ebb7a4c330aa53a5f6d3c07310f2967e
+Author: Sam Review <sam@example.com>
+Date:   Thu, 17 Jul 2025 06:50:25 +0000
+
+    docs: runbook for 429s (#1051)
+
+    Follow-up to review comments.
+

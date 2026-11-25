@@ -1,0 +1,18 @@
+[package]
+name = "geo-routing"
+version = "0.4.2"
+edition = "2021"
+description = "Distances, coordinate parsing and delivery route optimisation"
+license = "MIT"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+
+[dev-dependencies]
+approx = "0.5"
+
+[profile.release]
+lto = true
+codegen-units = 1

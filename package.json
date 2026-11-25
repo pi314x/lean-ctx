@@ -1,0 +1,54 @@
+{
+  "name": "lean-context",
+  "version": "0.1.0",
+  "description": "A local MCP server that gives coding agents ranked snippets, outlines and distilled command output instead of whole files and raw logs, and measures the tokens it saves.",
+  "private": true,
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "tokens",
+    "context",
+    "code-search",
+    "ai-agents"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "bin": {
+    "lean-context": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "lean-context.config.example.json",
+    "examples",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.build.json && vitest run",
+    "bench": "tsx bench/run.ts",
+    "perf": "tsx bench/perf.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "ignore": "^7.0.5",
+    "picomatch": "^4.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^22.20.5",
+    "@types/picomatch": "^4.0.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1"
+  }
+}

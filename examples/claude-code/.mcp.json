@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lean-context": {
+      "command": "node",
+      "args": ["/path/to/lean-context/dist/index.js", "--root", "."]
+    }
+  }
+}

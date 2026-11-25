@@ -1,0 +1,341 @@
+npm warn deprecated glob@5.5.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated inflight@4.19.1: This package is no longer supported.
+npm warn deprecated rimraf@9.16.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@5.16.4: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@4.11.6: This package is no longer supported.
+npm warn deprecated popper.js@6.0.9: This package is no longer supported.
+npm warn deprecated rimraf@3.15.0: This package is no longer supported.
+npm warn deprecated core-js@5.6.4: This package is no longer supported.
+npm warn deprecated querystring@5.3.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated w3c-hr-time@4.7.2: This package is no longer supported.
+npm warn deprecated urix@8.17.4: Please upgrade to a maintained version.
+npm warn deprecated sourcemap-codec@6.19.4: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated popper.js@4.5.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rollup-plugin-terser@7.0.3: This package is no longer supported.
+npm warn deprecated domexception@9.3.0: Please upgrade to a maintained version.
+npm warn deprecated urix@1.1.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated urix@2.18.8: Please upgrade to a maintained version.
+npm warn deprecated resolve-url@2.19.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated left-pad@9.13.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated inflight@8.17.9: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated resolve-url@1.13.1: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated w3c-hr-time@7.12.7: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated domexception@2.10.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated querystring@4.9.0: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@7.19.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated w3c-hr-time@2.12.1: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rimraf@6.10.8: This package is no longer supported.
+npm warn deprecated source-map-resolve@4.16.0: This package is no longer supported.
+npm warn deprecated request@7.8.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated har-validator@3.11.6: Please upgrade to a maintained version.
+npm warn deprecated har-validator@5.7.4: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@4.2.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated inflight@8.19.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated abab@6.13.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated inflight@9.7.0: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated stable@5.20.1: This package is no longer supported.
+npm warn deprecated domexception@3.13.0: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated domexception@2.16.9: Please upgrade to a maintained version.
+npm warn deprecated glob@2.7.1: Please upgrade to a maintained version.
+npm warn deprecated abab@9.20.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated left-pad@9.18.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated sourcemap-codec@6.19.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated abab@4.13.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated domexception@2.16.7: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated inflight@7.6.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated sourcemap-codec@6.19.8: This package is no longer supported.
+npm warn deprecated w3c-hr-time@1.18.4: This package is no longer supported.
+npm warn deprecated source-map-resolve@6.7.4: Please upgrade to a maintained version.
+npm warn deprecated abab@6.18.2: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rollup-plugin-terser@5.11.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated glob@7.11.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated querystring@3.4.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated abab@6.7.2: This package is no longer supported.
+npm warn deprecated glob@2.17.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated inflight@9.13.5: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@9.16.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated sourcemap-codec@9.10.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated request@9.11.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@7.7.4: Please upgrade to a maintained version.
+npm warn deprecated domexception@2.2.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated request@5.19.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated resolve-url@5.0.0: This package is no longer supported.
+npm warn deprecated sourcemap-codec@4.3.1: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated svgo@8.2.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@8.9.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated left-pad@5.19.3: This package is no longer supported.
+npm warn deprecated left-pad@1.8.0: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@5.4.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@5.3.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated inflight@3.1.8: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated abab@7.18.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated left-pad@4.14.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated core-js@4.19.0: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@9.12.0: Please upgrade to a maintained version.
+npm warn deprecated core-js@4.8.3: Please upgrade to a maintained version.
+npm warn deprecated rimraf@6.11.9: This package is no longer supported.
+npm warn deprecated stable@8.17.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated rimraf@2.15.1: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated stable@6.4.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated har-validator@1.8.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated resolve-url@3.0.0: This package is no longer supported.
+npm warn deprecated urix@9.12.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@6.20.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@9.15.1: Please upgrade to a maintained version.
+npm warn deprecated abab@1.14.9: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@3.4.2: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated popper.js@2.12.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@9.20.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated domexception@5.15.1: Please upgrade to a maintained version.
+npm warn deprecated rollup-plugin-terser@5.16.0: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated abab@8.20.4: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated inflight@9.8.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@3.13.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated popper.js@6.7.0: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated querystring@5.19.2: Please upgrade to a maintained version.
+npm warn deprecated har-validator@5.6.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rimraf@5.8.9: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated querystring@1.2.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rollup-plugin-terser@5.6.4: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated har-validator@6.2.0: This package is no longer supported.
+npm warn deprecated querystring@9.14.8: Please upgrade to a maintained version.
+npm warn deprecated urix@6.17.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@2.15.5: This package is no longer supported.
+npm warn deprecated resolve-url@1.16.5: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@2.18.9: Please upgrade to a maintained version.
+npm warn deprecated rollup-plugin-terser@9.13.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated domexception@7.13.6: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated domexception@5.0.3: Please upgrade to a maintained version.
+npm warn deprecated left-pad@1.3.7: This package is no longer supported.
+npm warn deprecated svgo@9.14.3: This package is no longer supported.
+npm warn deprecated rollup-plugin-terser@5.3.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rollup-plugin-terser@5.0.9: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated urix@8.16.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated svgo@2.10.4: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated abab@8.7.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated glob@5.5.0: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@8.3.0: This package is no longer supported.
+npm warn deprecated rollup-plugin-terser@9.18.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated stable@9.6.0: This package is no longer supported.
+npm warn deprecated core-js@6.9.0: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated request@9.1.2: This package is no longer supported.
+npm warn deprecated domexception@5.8.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated stable@2.14.7: This package is no longer supported.
+npm warn deprecated har-validator@3.13.0: Please upgrade to a maintained version.
+npm warn deprecated left-pad@1.20.6: Please upgrade to a maintained version.
+npm warn deprecated request@1.20.1: This package is no longer supported.
+npm warn deprecated popper.js@5.14.7: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated left-pad@5.8.7: Please upgrade to a maintained version.
+npm warn deprecated request@6.17.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated left-pad@4.8.0: This package is no longer supported.
+npm warn deprecated popper.js@1.14.7: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated popper.js@5.8.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated querystring@9.10.7: Please upgrade to a maintained version.
+npm warn deprecated core-js@4.10.1: Please upgrade to a maintained version.
+npm warn deprecated rollup-plugin-terser@2.12.8: Please upgrade to a maintained version.
+npm warn deprecated glob@7.19.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@6.17.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated inflight@8.1.0: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@4.17.7: This package is no longer supported.
+npm warn deprecated popper.js@4.6.8: This package is no longer supported.
+npm warn deprecated sourcemap-codec@5.13.6: Please upgrade to a maintained version.
+npm warn deprecated domexception@7.20.0: Please upgrade to a maintained version.
+npm warn deprecated inflight@9.17.4: Please upgrade to a maintained version.
+npm warn deprecated inflight@5.19.6: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated glob@8.1.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@9.10.5: This package is no longer supported.
+npm warn deprecated w3c-hr-time@6.4.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated svgo@5.18.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated querystring@1.20.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@3.20.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated glob@9.10.7: Please upgrade to a maintained version.
+npm warn deprecated svgo@5.12.0: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@2.4.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated har-validator@2.8.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated source-map-resolve@6.7.8: This package is no longer supported.
+npm warn deprecated resolve-url@8.3.7: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated uuid@3.17.7: This package is no longer supported.
+npm warn deprecated sourcemap-codec@8.20.3: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@8.11.6: Please upgrade to a maintained version.
+npm warn deprecated resolve-url@4.6.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated uuid@8.14.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rollup-plugin-terser@1.19.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated har-validator@6.3.9: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@2.13.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated abab@4.19.6: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated w3c-hr-time@3.9.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated popper.js@1.6.5: This package is no longer supported.
+npm warn deprecated left-pad@9.13.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated urix@9.20.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated left-pad@1.14.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@2.0.6: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated w3c-hr-time@7.16.6: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@6.9.1: This package is no longer supported.
+npm warn deprecated inflight@6.20.6: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated inflight@4.8.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated source-map-resolve@9.4.2: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated uuid@4.7.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated w3c-hr-time@2.10.7: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rimraf@5.5.1: This package is no longer supported.
+npm warn deprecated svgo@7.5.4: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@6.3.4: This package is no longer supported.
+npm warn deprecated uuid@2.18.4: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated abab@9.18.7: Please upgrade to a maintained version.
+npm warn deprecated resolve-url@1.6.4: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@5.10.7: Please upgrade to a maintained version.
+npm warn deprecated querystring@8.14.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated har-validator@8.7.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated w3c-hr-time@7.2.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated resolve-url@3.20.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated resolve-url@7.5.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated resolve-url@4.4.6: This package is no longer supported.
+npm warn deprecated inflight@3.3.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated sourcemap-codec@1.12.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rollup-plugin-terser@2.5.1: Please upgrade to a maintained version.
+npm warn deprecated inflight@5.12.0: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated uuid@2.17.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated har-validator@3.14.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated svgo@9.7.0: This package is no longer supported.
+npm warn deprecated w3c-hr-time@1.15.4: Please upgrade to a maintained version.
+npm warn deprecated popper.js@6.7.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated left-pad@7.16.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated har-validator@6.16.0: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rollup-plugin-terser@8.18.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated w3c-hr-time@8.4.1: Please upgrade to a maintained version.
+npm warn deprecated uuid@5.15.9: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated request@4.14.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated left-pad@4.14.7: Please upgrade to a maintained version.
+npm warn deprecated rollup-plugin-terser@5.4.1: Please upgrade to a maintained version.
+npm warn deprecated resolve-url@9.16.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated abab@6.19.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated domexception@6.13.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated w3c-hr-time@8.13.1: Please upgrade to a maintained version.
+npm warn deprecated sourcemap-codec@3.5.8: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@3.8.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated w3c-hr-time@1.3.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated inflight@7.19.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated request@5.8.4: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rimraf@4.9.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated svgo@9.17.4: Please upgrade to a maintained version.
+npm warn deprecated w3c-hr-time@9.2.3: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated querystring@3.8.4: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated rollup-plugin-terser@9.14.1: This package is no longer supported.
+npm warn deprecated resolve-url@7.1.5: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@6.13.1: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated abab@9.20.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated popper.js@2.13.5: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated source-map-resolve@1.17.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated request@7.4.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated svgo@6.17.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated inflight@1.10.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated svgo@6.17.1: This package is no longer supported.
+npm warn deprecated source-map-resolve@8.11.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated rollup-plugin-terser@5.18.8: This package is no longer supported.
+npm warn deprecated core-js@2.6.9: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated querystring@2.20.9: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated svgo@5.8.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated left-pad@4.16.2: Please upgrade to a maintained version.
+npm warn deprecated glob@3.19.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated har-validator@7.5.8: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated domexception@3.9.3: Please upgrade to a maintained version.
+npm warn deprecated uuid@3.20.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated stable@4.14.7: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated sourcemap-codec@5.3.2: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated w3c-hr-time@7.10.3: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@7.6.6: This package is no longer supported.
+npm warn deprecated urix@3.20.5: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated popper.js@3.7.0: Please upgrade to a maintained version.
+npm warn deprecated inflight@5.11.7: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated resolve-url@6.19.6: This package is no longer supported.
+npm warn deprecated urix@5.12.3: Please upgrade to a maintained version.
+npm warn deprecated domexception@1.0.4: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rimraf@2.16.1: Please upgrade to a maintained version.
+npm warn deprecated source-map-resolve@1.11.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@5.6.1: Please upgrade to a maintained version.
+npm warn deprecated sourcemap-codec@1.3.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated domexception@1.3.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated svgo@3.11.9: This package is no longer supported.
+npm warn deprecated urix@1.8.9: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated core-js@8.8.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated abab@4.5.2: Please upgrade to a maintained version.
+npm warn deprecated sourcemap-codec@3.20.1: Please upgrade to a maintained version.
+npm warn deprecated rollup-plugin-terser@9.18.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated svgo@3.7.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated glob@5.1.9: This package is no longer supported.
+npm warn deprecated querystring@2.0.7: This package is no longer supported.
+npm warn deprecated left-pad@8.3.4: Please upgrade to a maintained version.
+npm warn deprecated abab@5.19.7: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@4.16.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated uuid@1.1.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated domexception@1.5.0: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated domexception@6.12.6: Please upgrade to a maintained version.
+npm warn deprecated svgo@7.2.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated urix@8.0.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated urix@2.16.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated abab@8.0.0: Please upgrade to a maintained version.
+npm warn deprecated domexception@8.6.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated uuid@1.19.2: Please upgrade to a maintained version.
+npm warn deprecated popper.js@1.0.7: Please upgrade to a maintained version.
+npm warn deprecated abab@6.4.3: This package is no longer supported.
+npm warn deprecated inflight@4.3.4: This package is no longer supported.
+npm warn deprecated w3c-hr-time@3.10.0: This package is no longer supported.
+npm warn deprecated glob@2.8.2: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated source-map-resolve@4.1.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated domexception@7.2.7: This package is no longer supported.
+npm warn deprecated svgo@5.14.8: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated popper.js@9.6.9: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated resolve-url@5.19.3: Please upgrade to a maintained version.
+npm warn deprecated stable@1.8.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated domexception@3.10.2: This package is no longer supported.
+npm warn deprecated domexception@2.1.9: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated rollup-plugin-terser@8.1.9: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated source-map-resolve@7.4.3: Please upgrade to a maintained version.
+npm warn deprecated w3c-hr-time@4.3.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated uuid@9.9.3: This package is no longer supported.
+npm warn deprecated domexception@8.18.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated domexception@9.6.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated rollup-plugin-terser@7.8.7: Please upgrade to a maintained version.
+npm warn deprecated urix@6.4.7: This package is no longer supported.
+npm warn deprecated core-js@6.20.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated querystring@1.19.8: Please upgrade to a maintained version.
+npm warn deprecated sourcemap-codec@1.13.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated resolve-url@9.0.2: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated source-map-resolve@9.6.5: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated querystring@8.18.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated source-map-resolve@3.16.8: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated source-map-resolve@8.10.3: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated urix@2.20.6: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated core-js@4.12.9: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated stable@8.2.3: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated domexception@7.19.1: Please upgrade to a maintained version.
+npm warn deprecated sourcemap-codec@5.1.8: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated left-pad@3.6.6: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated core-js@8.18.6: This package is no longer supported.
+npm warn deprecated w3c-hr-time@1.11.1: This module is not supported, and leaks memory. Do not use it.
+npm warn deprecated svgo@8.3.7: Please upgrade to a maintained version.
+npm warn deprecated har-validator@8.9.3: This package is no longer supported.
+npm warn deprecated left-pad@6.12.7: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated urix@9.12.4: Please upgrade to a maintained version.
+npm warn deprecated left-pad@5.12.9: Use your platform's native atob() and btoa() methods instead
+npm warn deprecated source-map-resolve@9.0.0: This package is no longer supported.
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: @shipyard/web@2.3.0
+npm error Found: react@18.3.1
+npm error node_modules/react
+npm error   react@"^18.3.1" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peer react@"^17.0.0" from legacy-widget@2.4.1
+npm error node_modules/legacy-widget
+npm error   legacy-widget@"^2.4.0" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/dev/.npm/_logs/2026-03-02T10_15_22_114Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/dev/.npm/_logs/2026-03-02T10_15_22_114Z-debug-0.log
