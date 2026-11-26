@@ -1,4 +1,4 @@
-import { existsSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Client } from '@modelcontextprotocol/client';
 import { StdioClientTransport } from '@modelcontextprotocol/client/stdio';
@@ -74,5 +74,32 @@ describe('stdio end to end: the built server, a real MCP client, every tool', ()
 
     const invalid = await client.callTool({ name: 'ctx_search', arguments: { query: 42 } });
     expect(invalid.isError).toBe(true);
+  }, 60_000);
+});
+
+describe('stdio end to end: the ledger is switched on by the environment of the real process', () => {
+  it('appends a line per accounted call to CTX_LEDGER_FILE, under the session the host chose', async () => {
+    if (!existsSync(SERVER)) throw new Error('dist/index.js is missing: run `npm run build` first (npm test does).');
+    const dir = tempDir('lean-context-e2e-ledger-');
+    const ledger = join(dir, 'ledger.jsonl');
+    const client = new Client({ name: 'e2e-ledger', version: '0.0.0' });
+    await client.connect(
+      new StdioClientTransport({
+        command: process.execPath,
+        args: [SERVER, '--root', FIXTURE, '--cache-dir', join(dir, 'cache'), '--no-watch'],
+        env: { CTX_LEDGER_FILE: ledger, CTX_LEDGER_SESSION: 'e2e-session' },
+        stderr: 'pipe'
+      })
+    );
+    try {
+      await client.callTool({ name: 'ctx_search', arguments: { query: 'token bucket rate limiting' } });
+      await client.callTool({ name: 'ctx_stats', arguments: {} });
+    } finally {
+      await client.close();
+    }
+    const lines = readFileSync(ledger, 'utf8').trim().split('\n').map((line) => JSON.parse(line) as Record<string, unknown>);
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toMatchObject({ v: 1, session: 'e2e-session', layer: 'context', kind: 'ctx_search', counter: 'heuristic-v1' });
+    expect(lines[0]!.baseline).toBeGreaterThan(0);
   }, 60_000);
 });

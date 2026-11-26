@@ -8,6 +8,7 @@ import { distill } from './distill/reduce.js';
 import { fmt, numbered, snippet } from './format.js';
 import { READ_TOOL_LINE_CAP, type ProjectIndex, type SymbolRow } from './index-db.js';
 import { langOf } from './lang.js';
+import type { LedgerRecorder } from './ledger.js';
 import { PathError } from './paths.js';
 import { RunRefused, checkCommand, execute, resolveExecutable, scrubEnv, type RunOutcome } from './runner.js';
 import { search } from './search.js';
@@ -112,7 +113,8 @@ export class Engine {
   constructor(
     readonly index: ProjectIndex,
     readonly config: Config,
-    readonly counter: TokenCounter
+    readonly counter: TokenCounter,
+    private readonly ledger?: LedgerRecorder
   ) {
     this.store = new OutputStore(config.store.maxEntries, config.store.maxBytes);
   }
@@ -140,6 +142,8 @@ export class Engine {
       s.baseline += result.baseline;
       s.returned += returned;
       this.session.set(tool, s);
+      // A zero baseline is kept: ctx_expand fetches more of an output that ctx_run already counted in full, so it is added cost, and dropping it would put the ledger's saving above ctx_stats.
+      this.ledger?.record({ kind: tool, sent: returned, baseline: result.baseline });
     }
     return result.isError === true ? { text: result.text, isError: true } : { text: result.text };
   }

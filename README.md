@@ -150,6 +150,10 @@ Each call records `returned` (tokens sent) and `baseline` (what an agent without
 
 Token counts come from a pluggable `TokenCounter`. The default is a documented heuristic (`heuristic-v1`), not Claude's tokenizer; it has not been calibrated against it and likely over-counts. `ctx_stats` always prints the method. Never read these numbers as billing.
 
+### Sharing the accounting (optional)
+
+Set `CTX_LEDGER_FILE=<path>` and every accounted call is also appended, as one JSON line, to a [ctx-ledger](https://github.com/pi314x/ctx-ledger) file: the tokens returned (`sent`), the baseline and the counter name, so the savings of this server can be summed with those of [mcp-gate](https://github.com/pi314x/mcp-gate) and the others. `ctx_expand` is written with a baseline of `0`: it fetches more of an output that `ctx_run` already counted in full, so it adds cost and must lower the saving, exactly as it does in `ctx_stats`. A line holds counts and ids only (never a query, a path or command output), and a ledger that cannot be written never fails a tool call. `CTX_LEDGER_SESSION` and `CTX_LEDGER_TASK` give several servers one session or task id. It is off unless the file is set. `src/ledger.ts` is a byte-identical copy of ctx-ledger's canonical writer, and ctx-ledger's tests fail if it drifts.
+
 ## How retrieval works
 
 - **Index**: SQLite via Node's built-in `node:sqlite` with an FTS5 table (`bm25()` ranking). Verified on Node 22.23: FTS5, `bm25()` and contentless-delete tables are available, so there is no native addon and no hand-written inverted index.

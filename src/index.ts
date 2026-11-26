@@ -5,6 +5,7 @@ import { loadConfig } from './config.js';
 import { Engine } from './engine.js';
 import { serveOverHttp } from './http.js';
 import { ProjectIndex } from './index-db.js';
+import { ledgerFromEnv } from './ledger.js';
 import { messageOf, stderrLog } from './log.js';
 import { createServer } from './server.js';
 import { defaultCounter } from './tokens.js';
@@ -135,6 +136,7 @@ async function main(): Promise<number> {
     return 0;
   }
 
+  const ledger = ledgerFromEnv('context', defaultCounter.method);
   let handle: { close(): Promise<void> };
   if (args.http) {
     const token = process.env.LEAN_CONTEXT_TOKEN !== undefined && process.env.LEAN_CONTEXT_TOKEN !== '' ? process.env.LEAN_CONTEXT_TOKEN : undefined;
@@ -152,7 +154,8 @@ async function main(): Promise<number> {
       new Engine(
         index,
         { ...config, store: { ...config.store, maxBytes: Math.min(config.store.maxBytes, HTTP_STORE_MAX_BYTES) }, ...(shared && { dedupeReads: false }) },
-        defaultCounter
+        defaultCounter,
+        ledger
       );
     const http = await serveOverHttp(newEngine, { host: args.host, port: args.port, ...(token !== undefined && { token }), allowedHosts });
     handle = http;
@@ -161,7 +164,7 @@ async function main(): Promise<number> {
       stderrLog('warning: no LEAN_CONTEXT_TOKEN set, so any process on this machine that can reach this port can read the project and run allowed commands');
     }
   } else {
-    const engine = new Engine(index, config, defaultCounter);
+    const engine = new Engine(index, config, defaultCounter, ledger);
     handle = serveStdio(() => createServer(engine), { onerror: (error) => stderrLog(`stdio: ${messageOf(error)}`) });
     stderrLog(`ready on stdio, root ${root}, ${config.run.allow.length} ctx_run rule(s)`);
   }

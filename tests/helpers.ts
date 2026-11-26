@@ -6,6 +6,7 @@ import { defaultConfig, parseConfig, type Config } from '../src/config.js';
 import type { Embedder } from '../src/embed.js';
 import { Engine } from '../src/engine.js';
 import { ProjectIndex } from '../src/index-db.js';
+import type { LedgerRecorder } from '../src/ledger.js';
 import { silentLog } from '../src/log.js';
 import { defaultCounter } from '../src/tokens.js';
 
@@ -39,7 +40,10 @@ export function tempRepo(files: Record<string, string>): string {
   return root;
 }
 
-export function engineFor(root: string, options: { config?: unknown; embedder?: Embedder; cacheDir?: string } = {}): { engine: Engine; index: ProjectIndex; config: Config } {
+export function engineFor(
+  root: string,
+  options: { config?: unknown; embedder?: Embedder; cacheDir?: string; ledger?: LedgerRecorder } = {}
+): { engine: Engine; index: ProjectIndex; config: Config } {
   const config = options.config === undefined ? defaultConfig() : parseConfig(options.config);
   const index = new ProjectIndex({
     root,
@@ -50,7 +54,7 @@ export function engineFor(root: string, options: { config?: unknown; embedder?: 
     ...(options.embedder !== undefined && { embedder: options.embedder })
   });
   cleanups.push(() => index.close());
-  return { engine: new Engine(index, config, defaultCounter), index, config };
+  return { engine: new Engine(index, config, defaultCounter, options.ledger), index, config };
 }
 
 export const tokens = (text: string): number => defaultCounter.count(text);

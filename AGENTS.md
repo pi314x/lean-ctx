@@ -22,6 +22,7 @@ After changing dependencies run `npm ci`, not another `npm install`: with npm 11
 ## Layout
 
 - `src/engine.ts`: the tools, their zod schemas, budgets and the baseline accounting. All tool behaviour lives here, independent of MCP.
+- `src/ledger.ts`: a **byte-identical copy** of `ctx-ledger/canonical/ledger.ts` (opt-in accounting via `CTX_LEDGER_FILE`; this project already has its own counter, so it has no `ledger-tokens.ts`). Never edit it here: change the canonical file, copy it out, and run ctx-ledger's tests, which fail on drift. `Engine.call` is the only writer; it records the same baseline `ctx_stats` does, including `0` for `ctx_expand`.
 - `src/server.ts`, `src/index.ts`: MCP wiring (low-level `Server`) and the CLI.
 - `src/http.ts`: the Streamable HTTP endpoint (both protocol eras, per-client engines, token, Host and Origin checks).
 - `src/index-db.ts`, `src/db.ts`: the SQLite index (files, chunks, FTS5, symbols, vectors, stats) and freshness.
