@@ -30,8 +30,8 @@ describe('read-guard hook (PreToolUse)', () => {
       runHook({ tool_name: 'Read', tool_input: { file_path: join(cwd, 'small.ts') }, cwd }),
       runHook({ tool_name: 'Read', tool_input: { file_path: big, offset: 1, limit: 50 }, cwd }),
       runHook({ tool_name: 'Grep', tool_input: { pattern: 'x' }, cwd }),
-      runHook({ tool_name: 'Read', tool_input: { file_path: big }, cwd }, { LEAN_CONTEXT_READ_GUARD: 'off' }),
-      runHook({ tool_name: 'Read', tool_input: { file_path: big }, cwd }, { LEAN_CONTEXT_READ_MAX_TOKENS: '1000000' }),
+      runHook({ tool_name: 'Read', tool_input: { file_path: big }, cwd }, { LEAN_CTX_READ_GUARD: 'off' }),
+      runHook({ tool_name: 'Read', tool_input: { file_path: big }, cwd }, { LEAN_CTX_READ_MAX_TOKENS: '1000000' }),
       runHook('not json')
     ];
     for (const result of allowed) {

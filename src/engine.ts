@@ -89,7 +89,7 @@ export interface ToolResult {
 interface Accounted {
   text: string;
   isError?: boolean;
-  /** What a plausible agent without lean-context would have paid for the same information (see docs/accounting.md). */
+  /** What a plausible agent without lean-ctx would have paid for the same information (see docs/accounting.md). */
   baseline: number;
 }
 
@@ -544,7 +544,7 @@ export class Engine {
     };
     const sessionRows = [...this.session.entries()].map(([tool, s]) => ({ tool, ...s })).sort((a, b) => (a.tool < b.tool ? -1 : 1));
     const text = [
-      `Token estimates (method: ${this.counter.method}; not the model's tokenizer, not billing). Baseline = what an agent without lean-context would plausibly have read for the same calls; see docs/accounting.md.`,
+      `Token estimates (method: ${this.counter.method}; not the model's tokenizer, not billing). Baseline = what an agent without lean-ctx would plausibly have read for the same calls; see docs/accounting.md.`,
       'This session:',
       ...(sessionRows.length > 0 ? table(sessionRows) : ['  no calls yet']),
       'All sessions in this project:',

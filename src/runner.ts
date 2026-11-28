@@ -66,7 +66,7 @@ export function checkCommand(rules: RunRule[], command: string, args: string[], 
   if (candidates.length === 0) {
     const allowed = [...new Set(rules.map((rule) => rule.command))];
     throw new RunRefused(
-      `"${command}" is not on the ctx_run allowlist${allowed.length > 0 ? ` (allowed: ${allowed.join(', ')})` : ' (the allowlist is empty: add rules under run.allow in lean-context.config.json)'}. Use your own shell tool if the user permits it.`
+      `"${command}" is not on the ctx_run allowlist${allowed.length > 0 ? ` (allowed: ${allowed.join(', ')})` : ' (the allowlist is empty: add rules under run.allow in lean-ctx.config.json)'}. Use your own shell tool if the user permits it.`
     );
   }
   let reason = '';
@@ -250,7 +250,7 @@ export function execute(
         ms: Math.round(performance.now() - started)
       });
     };
-    child.on('error', (error) => finish(null, null, `\n[lean-context] could not start the command: ${error.message}`));
+    child.on('error', (error) => finish(null, null, `\n[lean-ctx] could not start the command: ${error.message}`));
     child.on('close', (code, signal) => finish(code, signal));
   });
 }

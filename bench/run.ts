@@ -1,6 +1,6 @@
 /**
  * The benchmark: the same information need answered by a baseline agent (grep, then whole files / raw output)
- * and by lean-context, with token counts and recall against ground truth.
+ * and by lean-ctx, with token counts and recall against ground truth.
  *
  *   npm run bench                        bundled fixture repo + bundled logs
  *   npm run bench -- --repo ../my-app    your codebase (tasks generated from its symbols) + bundled logs
@@ -245,7 +245,7 @@ async function runNavigation(engine: Engine, corpus: Corpus, tasks: NavTask[], b
       }
     }
 
-    // lean-context: ctx_search; then expand hits in rank order (ctx_symbol, else ctx_read) until the answer is in hand.
+    // lean-ctx: ctx_search; then expand hits in rank order (ctx_symbol, else ctx_read) until the answer is in hand.
     const searched = await engine.measure('ctx_search', { query: task.query, budget_tokens: budget });
     const leanSearch = searched.returned;
     const leanSearchRecall = contains(searched.text, task.expect);
@@ -306,7 +306,7 @@ async function main(): Promise<void> {
   else if (args.repo === undefined) navTasks = taskFile.navigation;
   else navTasks = autoTasks(corpus, 30);
 
-  const cacheDir = join(tmpdir(), `lean-context-bench-${createHash('md5').update(root).digest('hex').slice(0, 10)}`);
+  const cacheDir = join(tmpdir(), `lean-ctx-bench-${createHash('md5').update(root).digest('hex').slice(0, 10)}`);
   // A fresh index every run, so results never depend on a cache built by an older version.
   rmSync(cacheDir, { recursive: true, force: true });
   const index = new ProjectIndex({ root, cacheDir, counter, walk: { maxFileBytes: 1_000_000, maxFiles: 100_000, ignore: [] }, log: silentLog });

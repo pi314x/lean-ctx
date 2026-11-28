@@ -2,7 +2,7 @@ export type Logger = (message: string) => void;
 
 /** Diagnostics always go to stderr: on stdio, stdout is the protocol channel. */
 export const stderrLog: Logger = (message) => {
-  process.stderr.write(`[lean-context] ${message}\n`);
+  process.stderr.write(`[lean-ctx] ${message}\n`);
 };
 
 export const silentLog: Logger = () => undefined;

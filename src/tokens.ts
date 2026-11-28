@@ -1,5 +1,5 @@
 /**
- * Token estimation. Every number lean-context reports is an estimate from a `TokenCounter`;
+ * Token estimation. Every number lean-ctx reports is an estimate from a `TokenCounter`;
  * it is not the model's tokenizer and must never be presented as billing.
  */
 export interface TokenCounter {

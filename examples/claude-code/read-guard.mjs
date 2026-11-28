@@ -8,8 +8,8 @@
 // with exit code 0. The reason is shown to the model. See README "Enforcement hook" for what was and was not verified.
 //
 // Settings (environment variables):
-//   LEAN_CONTEXT_READ_MAX_TOKENS  deny above this many estimated tokens (default 6000)
-//   LEAN_CONTEXT_READ_GUARD=off   disable the guard
+//   LEAN_CTX_READ_MAX_TOKENS  deny above this many estimated tokens (default 6000)
+//   LEAN_CTX_READ_GUARD=off   disable the guard
 import { statSync } from 'node:fs';
 import { isAbsolute, relative, resolve } from 'node:path';
 
@@ -28,7 +28,7 @@ function readStdin() {
 }
 
 function decide(input, env) {
-  if (env.LEAN_CONTEXT_READ_GUARD === 'off') return undefined;
+  if (env.LEAN_CTX_READ_GUARD === 'off') return undefined;
   if (input?.tool_name !== 'Read') return undefined;
   const toolInput = input.tool_input ?? {};
   if (toolInput.offset !== undefined || toolInput.limit !== undefined) return undefined;
@@ -44,7 +44,7 @@ function decide(input, env) {
   } catch {
     return undefined;
   }
-  const limit = Number.parseInt(env.LEAN_CONTEXT_READ_MAX_TOKENS ?? '6000', 10);
+  const limit = Number.parseInt(env.LEAN_CTX_READ_MAX_TOKENS ?? '6000', 10);
   const estimate = Math.round(size / BYTES_PER_TOKEN);
   if (!Number.isFinite(limit) || estimate <= limit) return undefined;
   const rel = relative(cwd, abs).replace(/\\/g, '/');

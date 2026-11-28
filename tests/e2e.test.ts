@@ -17,7 +17,7 @@ describe('stdio end to end: the built server, a real MCP client, every tool', ()
 
   beforeAll(async () => {
     if (!existsSync(SERVER)) throw new Error('dist/index.js is missing: run `npm run build` first (npm test does).');
-    const dir = tempDir('lean-context-e2e-');
+    const dir = tempDir('lean-ctx-e2e-');
     const config = join(dir, 'config.json');
     writeFileSync(config, JSON.stringify({ run: { allow: [{ command: 'git', subcommands: ['--version'] }, { command: 'node', subcommands: ['--version'] }] } }));
     client = new Client({ name: 'e2e', version: '0.0.0' });
@@ -80,7 +80,7 @@ describe('stdio end to end: the built server, a real MCP client, every tool', ()
 describe('stdio end to end: the ledger is switched on by the environment of the real process', () => {
   it('appends a line per accounted call to CTX_LEDGER_FILE, under the session the host chose', async () => {
     if (!existsSync(SERVER)) throw new Error('dist/index.js is missing: run `npm run build` first (npm test does).');
-    const dir = tempDir('lean-context-e2e-ledger-');
+    const dir = tempDir('lean-ctx-e2e-ledger-');
     const ledger = join(dir, 'ledger.jsonl');
     const client = new Client({ name: 'e2e-ledger', version: '0.0.0' });
     await client.connect(

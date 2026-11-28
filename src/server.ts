@@ -4,7 +4,7 @@ import { schemas, type Engine, type ToolName } from './engine.js';
 import { messageOf } from './log.js';
 import { NAME, VERSION } from './version.js';
 
-export const INSTRUCTIONS = `lean-context returns just enough code and command output, and keeps the rest one call away. Prefer it to whole-file reads, grep chains and raw shell output:
+export const INSTRUCTIONS = `lean-ctx returns just enough code and command output, and keeps the rest one call away. Prefer it to whole-file reads, grep chains and raw shell output:
 - Finding code: ctx_search (ranked snippets with path:lines and the enclosing symbol) instead of grep followed by reading files.
 - Understanding a file: ctx_outline first; ctx_symbol for one function, class or method; ctx_read with start/end for exact lines. Read a whole file only when you are about to edit most of it.
 - Tests, builds, type checks, git: ctx_run returns the failures, errors and a summary; the full output stays under a handle that ctx_expand can grep or slice. Do not re-run a command just to see more of its output.

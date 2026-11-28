@@ -4,7 +4,7 @@ Guidance for agents (and humans) working in this repo.
 
 ## What this is
 
-`lean-context` is a local MCP server (stdio, or Streamable HTTP with `--http`) that makes coding agents spend fewer tokens: ranked code search, outlines, single symbols, ranged reads, and distilled command output with the full output kept under a handle. Seven `ctx_*` tools. Every call is accounted against a naive baseline. TypeScript, MCP SDK 2.x, Node 22.5+ (`node:sqlite`).
+`lean-ctx` is a local MCP server (stdio, or Streamable HTTP with `--http`) that makes coding agents spend fewer tokens: ranked code search, outlines, single symbols, ranged reads, and distilled command output with the full output kept under a handle. Seven `ctx_*` tools. Every call is accounted against a naive baseline. TypeScript, MCP SDK 2.x, Node 22.5+ (`node:sqlite`).
 
 ## Commands
 
@@ -51,4 +51,4 @@ After changing dependencies run `npm ci`, not another `npm install`: with npm 11
 - No new abstractions, flags or error handling for cases that cannot happen.
 - Error messages tell the agent what to do next.
 - Commits, docs and markdown are written in English.
-- Never commit secrets: `lean-context.config.json` and `.env*` are ignored; only `*.example.*` files are tracked.
+- Never commit secrets: `lean-ctx.config.json` and `.env*` are ignored; only `*.example.*` files are tracked.

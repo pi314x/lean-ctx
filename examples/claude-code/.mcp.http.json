@@ -1,9 +1,9 @@
 {
   "mcpServers": {
-    "lean-context": {
+    "lean-ctx": {
       "type": "http",
       "url": "http://127.0.0.1:3838/mcp",
-      "headers": { "Authorization": "Bearer ${LEAN_CONTEXT_TOKEN}" }
+      "headers": { "Authorization": "Bearer ${LEAN_CTX_TOKEN}" }
     }
   }
 }

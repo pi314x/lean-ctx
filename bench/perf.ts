@@ -27,7 +27,7 @@ for (let i = 0; i < argv.length; i += 1) {
   i += 1;
 }
 root = resolve(root);
-const cacheDir = join(tmpdir(), `lean-context-perf-${createHash('md5').update(root).digest('hex').slice(0, 10)}`);
+const cacheDir = join(tmpdir(), `lean-ctx-perf-${createHash('md5').update(root).digest('hex').slice(0, 10)}`);
 rmSync(cacheDir, { recursive: true, force: true });
 
 const index = new ProjectIndex({ root, cacheDir, counter: defaultCounter, walk: { maxFileBytes: 1_000_000, maxFiles: 200_000, ignore }, log: silentLog, watch: true });

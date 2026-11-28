@@ -146,7 +146,7 @@ describe('ctx_outline, ctx_symbol, ctx_read', () => {
   });
 
   it('refuses a symlink (or junction) that escapes the root', async () => {
-    const outside = tempDir('lean-context-outside-');
+    const outside = tempDir('lean-ctx-outside-');
     writeFileSync(join(outside, 'secret.txt'), 'top secret\n');
     const root = tempRepo({ 'ok.txt': 'fine\n' });
     try {
@@ -250,7 +250,7 @@ describe('ctx_run and ctx_expand', () => {
 describe('ctx_stats', () => {
   it('accounts every call and persists across engines on the same index', async () => {
     const root = tempRepo({ 'a.ts': `export function alpha() {\n${'  work();\n'.repeat(300)}}\n` });
-    const cacheDir = tempDir('lean-context-cache-');
+    const cacheDir = tempDir('lean-ctx-cache-');
     {
       const { engine, index } = engineFor(root, { cacheDir });
       await call(engine, 'ctx_outline', { path: 'a.ts' });
@@ -316,8 +316,8 @@ describe('indexing', () => {
 
   it('creates a cache directory that ignores itself', () => {
     const root = tempRepo({ 'a.ts': 'export const a = 1;\n' });
-    const { index } = engineFor(root, { cacheDir: join(root, '.lean-context') });
+    const { index } = engineFor(root, { cacheDir: join(root, '.lean-ctx') });
     index.refresh();
-    expect(index.file('.lean-context/index.db')).toBeUndefined();
+    expect(index.file('.lean-ctx/index.db')).toBeUndefined();
   });
 });

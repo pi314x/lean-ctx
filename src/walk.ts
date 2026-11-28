@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import ignore, { type Ignore } from 'ignore';
 import type { PathGuard } from './paths.js';
 
-export const CACHE_DIR = '.lean-context';
+export const CACHE_DIR = '.lean-ctx';
 
 /** Always skipped, on top of `.gitignore`: dependencies, build output, caches, lockfiles, minified and binary files. */
 export const DEFAULT_IGNORES = [

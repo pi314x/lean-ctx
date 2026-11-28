@@ -98,7 +98,7 @@ export function pathTokens(path: string): string[] {
 
 /**
  * The project index: files, chunks with a BM25 full-text table, symbols, and the persisted savings statistics.
- * One SQLite file under `<root>/.lean-context/` (or `cacheDir`).
+ * One SQLite file under `<root>/.lean-ctx/` (or `cacheDir`).
  */
 export class ProjectIndex {
   readonly root: string;

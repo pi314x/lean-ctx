@@ -13,7 +13,7 @@ import { messageOf, stderrLog } from './log.js';
 import { createServer } from './server.js';
 
 export const MCP_PATH = '/mcp';
-export const SCOPE_HEADER = 'x-lean-context-scope';
+export const SCOPE_HEADER = 'x-lean-ctx-scope';
 
 /** Builds the engine for one client. `shared` is true for clients that cannot be told apart. */
 export type EngineFactory = (shared: boolean) => Engine;
@@ -96,7 +96,7 @@ interface LegacySession {
 /**
  * Serves one endpoint to both protocol eras. A 2025-era client gets a real session (one transport and one engine
  * per `Mcp-Session-Id`). A 2026-07-28 client is stateless: its engine is found by auth identity or the
- * `x-lean-context-scope` header, and clients with neither share one engine that never answers "unchanged since
+ * `x-lean-ctx-scope` header, and clients with neither share one engine that never answers "unchanged since
  * earlier", because it cannot know who saw what.
  *
  * Every client gets its own engine over the one shared index, because an engine remembers what it returned

@@ -5,6 +5,6 @@ dist/
 .env
 .env.*
 !.env.example
-.lean-context/
-lean-context.config.json
+.lean-ctx/
+lean-ctx.config.json
 bench/results/

@@ -1,12 +1,12 @@
 {
-  "name": "lean-context",
+  "name": "lean-ctx",
   "version": "0.1.0",
   "description": "A local MCP server that gives coding agents ranked snippets, outlines and distilled command output instead of whole files and raw logs, and measures the tokens it saves.",
   "private": true,
   "license": "MIT",
   "keywords": [
     "mcp",
-    "model-context-protocol",
+    "model-ctx-protocol",
     "mcp-server",
     "tokens",
     "context",
@@ -18,11 +18,11 @@
     "node": ">=22.5"
   },
   "bin": {
-    "lean-context": "dist/index.js"
+    "lean-ctx": "dist/index.js"
   },
   "files": [
     "dist",
-    "lean-context.config.example.json",
+    "lean-ctx.config.example.json",
     "examples",
     "README.md"
   ],

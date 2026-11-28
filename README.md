@@ -1,12 +1,12 @@
-# lean-context
+# lean-ctx
 
 **A local MCP server that gives coding agents just enough code and command output, and keeps the rest one call away.** It measures what that saves.
 
-An agent that greps, then reads three whole files to find one function, then pastes a 2,000-line test run into its context, pays for all of it, every turn it stays in context. lean-context replaces those habits with cheaper ones: ranked snippets instead of grep-and-read, outlines and single symbols instead of whole files, distilled command output instead of raw logs. Runs offline, no API key, no outbound network, no native build step.
+An agent that greps, then reads three whole files to find one function, then pastes a 2,000-line test run into its context, pays for all of it, every turn it stays in context. lean-ctx replaces those habits with cheaper ones: ranked snippets instead of grep-and-read, outlines and single symbols instead of whole files, distilled command output instead of raw logs. Runs offline, no API key, no outbound network, no native build step.
 
 ```
 ┌────────────┐  ctx_search "where is the JWT verified"   ┌──────────────┐   SQLite FTS5 index   ┌───────────┐
-│ MCP client │ ───────────────────────────────────────►  │ lean-context │ ◄───────────────────► │ your repo │
+│ MCP client │ ───────────────────────────────────────►  │ lean-ctx │ ◄───────────────────► │ your repo │
 │ (the model)│ ◄── jwt.ts:76-128 verifyToken + 8 lines ─ │              │ ── spawn, no shell ─► │ npm test  │
 └────────────┘                                           └──────────────┘                       └───────────┘
 ```
@@ -15,7 +15,7 @@ An agent that greps, then reads three whole files to find one function, then pas
 
 From `npm run bench` (details, method and limits in [docs/benchmark.md](docs/benchmark.md)); token counts are estimates:
 
-| | baseline | lean-context | median saving | recall |
+| | baseline | lean-ctx | median saving | recall |
 |---|---|---|---:|---|
 | 35 navigation tasks, find and read the answer | grep, read top-3 files | `ctx_search` + `ctx_symbol` | **79.4%** | 34/35 (baseline 35/35) |
 | same, against the best case for grep | grep, read files until the right one (oracle stop) | same | **55.5%** | |
@@ -33,7 +33,7 @@ Bundled fixture: 45 files, 35 navigation tasks and 10 command outputs. The bench
 
 **Finding the answer** (35 tasks; tokens summed over all tasks; the median is per task):
 
-| Model | Counted as | Baseline | Baseline tokens | lean-context tokens | Saved (total) | Median per task |
+| Model | Counted as | Baseline | Baseline tokens | lean-ctx tokens | Saved (total) | Median per task |
 |---|---|---|---:|---:|---:|---:|
 | Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 | estimate: o200k_base x 1.2 | grep, read top 3 files | 111,818 | 25,517 | 86,301 (77.2%) | 78.4% |
 | | | grep, read until the right file (best case) | 54,516 | 25,517 | 28,999 (53.2%) | 51.5% |
@@ -78,22 +78,22 @@ npx tsx bench/models.ts --write         # re-run under each tokenizer and rewrit
 
 ## How it differs from mcp-gate, and using both
 
-[mcp-gate](https://github.com/pi314x/mcp-gate) saves tokens on **tool definitions**: it hides MCP tools a task does not need. lean-context saves tokens on **what the agent reads and what commands print**. They do not overlap: mcp-gate shrinks the fixed cost per turn, lean-context the variable cost per action. Use both: put mcp-gate in front of your many MCP servers, and register lean-context directly (it has seven small tools; routing it through the gate would only add a step).
+[mcp-gate](https://github.com/pi314x/mcp-gate) saves tokens on **tool definitions**: it hides MCP tools a task does not need. lean-ctx saves tokens on **what the agent reads and what commands print**. They do not overlap: mcp-gate shrinks the fixed cost per turn, lean-ctx the variable cost per action. Use both: put mcp-gate in front of your many MCP servers, and register lean-ctx directly (it has seven small tools; routing it through the gate would only add a step).
 
 ## Quick start (Claude Code)
 
 Requires Node 22.5 or later (for the built-in `node:sqlite`).
 
 ```bash
-cd /path/to/lean-context
+cd /path/to/lean-ctx
 npm install
 npm run build
 
 # in your project (optional, enables ctx_run; review the allowlist first)
-cp /path/to/lean-context/lean-context.config.example.json ./lean-context.config.json
+cp /path/to/lean-ctx/lean-ctx.config.example.json ./lean-ctx.config.json
 
 # register it for this project
-claude mcp add lean-context -- node /path/to/lean-context/dist/index.js --root "$PWD"
+claude mcp add lean-ctx -- node /path/to/lean-ctx/dist/index.js --root "$PWD"
 ```
 
 Then, optionally:
@@ -102,21 +102,21 @@ Then, optionally:
 - Install the read guard hook: copy [examples/claude-code/read-guard.mjs](examples/claude-code/read-guard.mjs) to `.claude/hooks/` in your project and merge [examples/claude-code/settings.json](examples/claude-code/settings.json) into `.claude/settings.json`.
 - A project `.mcp.json` example is in [examples/claude-code/.mcp.json](examples/claude-code/.mcp.json).
 
-`node dist/index.js --index --root <dir>` builds the index and prints what it found, without serving. The index lives in `<root>/.lean-context/`, which contains a `.gitignore` of `*`, so it never shows up in git and your own `.gitignore` is not touched.
+`node dist/index.js --index --root <dir>` builds the index and prints what it found, without serving. The index lives in `<root>/.lean-ctx/`, which contains a `.gitignore` of `*`, so it never shows up in git and your own `.gitignore` is not touched.
 
 ### Over Streamable HTTP
 
 stdio is the default and is what a host that spawns the process uses. For a host that connects to a URL, or to serve several clients from one index, run it as an HTTP server:
 
 ```bash
-export LEAN_CONTEXT_TOKEN=$(node -p "require('crypto').randomBytes(24).toString('hex')")   # recommended; see the security notes below
-node /path/to/lean-context/dist/index.js --http --root "$PWD"      # http://127.0.0.1:3838/mcp
+export LEAN_CTX_TOKEN=$(node -p "require('crypto').randomBytes(24).toString('hex')")   # recommended; see the security notes below
+node /path/to/lean-ctx/dist/index.js --http --root "$PWD"      # http://127.0.0.1:3838/mcp
 
-claude mcp add --transport http lean-context http://127.0.0.1:3838/mcp \
-  --header "Authorization: Bearer $LEAN_CONTEXT_TOKEN"
+claude mcp add --transport http lean-ctx http://127.0.0.1:3838/mcp \
+  --header "Authorization: Bearer $LEAN_CTX_TOKEN"
 ```
 
-`--host` and `--port` change the address (`LEAN_CONTEXT_HOST`, `LEAN_CONTEXT_PORT`); `--port 0` picks a free port and logs the URL. `/healthz` answers health checks. A project `.mcp.json` example is in [examples/claude-code/.mcp.http.json](examples/claude-code/.mcp.http.json). `npm run start:http` is the same as `node dist/index.js --http`.
+`--host` and `--port` change the address (`LEAN_CTX_HOST`, `LEAN_CTX_PORT`); `--port 0` picks a free port and logs the URL. `/healthz` answers health checks. A project `.mcp.json` example is in [examples/claude-code/.mcp.http.json](examples/claude-code/.mcp.http.json). `npm run start:http` is the same as `node dist/index.js --http`.
 
 The one endpoint serves both protocol eras. What each client keeps to itself:
 
@@ -124,9 +124,9 @@ The one endpoint serves both protocol eras. What each client keeps to itself:
 |---|---|---|
 | **stdio** | the process | everything: one process, one client |
 | **Streamable HTTP, 2025-era client** | its `Mcp-Session-Id` | an engine of its own: the "unchanged since earlier" memory, stored `ctx_run` output (its handles), the session statistics |
-| **Streamable HTTP, 2026-07-28 client** | stateless, so a scope: the authenticated client id, else the `x-lean-context-scope` header, else one shared scope | the same, per scope; the shared scope never answers "unchanged" |
+| **Streamable HTTP, 2026-07-28 client** | stateless, so a scope: the authenticated client id, else the `x-lean-ctx-scope` header, else one shared scope | the same, per scope; the shared scope never answers "unchanged" |
 
-The index, its file watcher and the lifetime statistics are shared by all clients. State is per client because an engine remembers what it returned: shared across clients, it would tell one of them "unchanged since earlier" about lines only another client received, and one client could read another's command output. Without a token or a scope header, stateless clients cannot be told apart and share one scope, which is why that scope never makes the "unchanged" claim. When several clients share an endpoint, give each its own `x-lean-context-scope`, or put authentication in front.
+The index, its file watcher and the lifetime statistics are shared by all clients. State is per client because an engine remembers what it returned: shared across clients, it would tell one of them "unchanged since earlier" about lines only another client received, and one client could read another's command output. Without a token or a scope header, stateless clients cannot be told apart and share one scope, which is why that scope never makes the "unchanged" claim. When several clients share an endpoint, give each its own `x-lean-ctx-scope`, or put authentication in front.
 
 ## Tools
 
@@ -146,7 +146,7 @@ Known output formats for `ctx_run`: vitest, jest, tsc, pytest, cargo test, go te
 
 ## How savings are accounted
 
-Each call records `returned` (tokens sent) and `baseline` (what an agent without lean-context would plausibly have paid for the same information: the whole files of the top hits for a search, the whole file for an outline or symbol, the raw output for a command, nothing for `ctx_expand`). Baselines are capped like the real tools cap them (Read: 2,000 lines, Bash: 30,000 characters). Full definitions: [docs/accounting.md](docs/accounting.md).
+Each call records `returned` (tokens sent) and `baseline` (what an agent without lean-ctx would plausibly have paid for the same information: the whole files of the top hits for a search, the whole file for an outline or symbol, the raw output for a command, nothing for `ctx_expand`). Baselines are capped like the real tools cap them (Read: 2,000 lines, Bash: 30,000 characters). Full definitions: [docs/accounting.md](docs/accounting.md).
 
 Token counts come from a pluggable `TokenCounter`. The default is a documented heuristic (`heuristic-v1`), not Claude's tokenizer; it has not been calibrated against it and likely over-counts. `ctx_stats` always prints the method. Never read these numbers as billing.
 
@@ -172,7 +172,7 @@ Declarations are found by per-language rules over text with strings and comments
 
 `ctx_run` executes programs, so it is **deny by default**: with no configuration it refuses everything.
 
-- Only commands that match a rule in `run.allow` of the configuration file run. A rule names a bare program (no paths), optionally the allowed leading arguments (`"status"`, `"run test*"`), and argument patterns that are always refused (`-c`, `--output*`, `--no-index`, …). See [lean-context.config.example.json](lean-context.config.example.json) for a conservative list: read-only git, test/build scripts, `tsc`, `vitest`, `pytest`, `cargo test|check|clippy`, `go test|vet`.
+- Only commands that match a rule in `run.allow` of the configuration file run. A rule names a bare program (no paths), optionally the allowed leading arguments (`"status"`, `"run test*"`), and argument patterns that are always refused (`-c`, `--output*`, `--no-index`, …). See [lean-ctx.config.example.json](lean-ctx.config.example.json) for a conservative list: read-only git, test/build scripts, `tsc`, `vitest`, `pytest`, `cargo test|check|clippy`, `go test|vet`.
 - Commands run through `spawn` **without a shell**, so `;`, `&&`, `|`, `$(...)` and backticks are plain characters in an argument. On Windows, `.cmd` shims written by npm are resolved to the Node script they wrap and run with `node`; any other batch file goes through `cmd.exe` only if no argument contains a character cmd.exe interprets (`& | < > ^ % ! " ( )`), otherwise it is refused.
 - Arguments that are absolute paths, start with `~`, contain `..` or point outside the project root are refused; NUL and line breaks are refused; `cwd` must be inside the root.
 - The environment is reduced to a fixed list of harmless variables (PATH, HOME, TEMP, locale, toolchain homes) plus names you add in `run.env`. Tokens, keys and cloud credentials in your shell are not passed on. `CI=1`, `NO_COLOR=1`, `GIT_PAGER=cat` and similar are set.
@@ -182,7 +182,7 @@ Declarations are found by per-language rules over text with strings and comments
 What this does **not** protect against, honestly:
 
 - An allowed command runs code from the repository. `npm test`, `pytest` or `cargo test` execute whatever the project's tests and scripts do; `npm run build*` runs any script whose name starts with `build`. Allowing them means trusting the repository as much as you would when running them yourself.
-- The configuration is read once at start. By default it is `<root>/lean-context.config.json`, which an agent that can write files could edit for the *next* start. If that matters, keep the configuration outside the project and pass `--config`.
+- The configuration is read once at start. By default it is `<root>/lean-ctx.config.json`, which an agent that can write files could edit for the *next* start. If that matters, keep the configuration outside the project and pass `--config`.
 - Tools like `tsc` or `npm run build` write build output; the allowlist limits what runs, not what an allowed program writes inside the project.
 - Argument checks are pattern-based per program; they cover the known dangerous git flags but cannot know every flag of every tool. Keep the allowlist short.
 
@@ -192,22 +192,22 @@ What this does **not** protect against, honestly:
 
 Over HTTP the server can read the project and run the commands you allowed, for whoever can reach the port. So:
 
-- It binds to `127.0.0.1` by default and validates the `Host` and `Origin` headers (DNS-rebinding protection). Name extra hosts in `LEAN_CONTEXT_ALLOWED_HOSTS` (comma separated) when a reverse proxy fronts it.
-- It **refuses to start on any other address without `LEAN_CONTEXT_TOKEN`**. With a token, every MCP request must carry `Authorization: Bearer <token>`, compared in constant time. The token comes from the environment, not a flag, so it stays out of process listings.
+- It binds to `127.0.0.1` by default and validates the `Host` and `Origin` headers (DNS-rebinding protection). Name extra hosts in `LEAN_CTX_ALLOWED_HOSTS` (comma separated) when a reverse proxy fronts it.
+- It **refuses to start on any other address without `LEAN_CTX_TOKEN`**. With a token, every MCP request must carry `Authorization: Bearer <token>`, compared in constant time. The token comes from the environment, not a flag, so it stays out of process listings.
 - Without a token on loopback it starts, and warns on stderr: any process on this machine that can reach the port can read the project and run allowed commands. On a shared machine, set a token. Requests without an `Origin` header (anything that is not a browser) are accepted, so the token is what stops them.
-- There is no TLS. For access beyond the machine, put a TLS-terminating reverse proxy in front, keep lean-context on loopback and name the proxy's host in `LEAN_CONTEXT_ALLOWED_HOSTS`.
+- There is no TLS. For access beyond the machine, put a TLS-terminating reverse proxy in front, keep lean-ctx on loopback and name the proxy's host in `LEAN_CTX_ALLOWED_HOSTS`.
 - Bounds: at most 50 clients with their own state per protocol era (the least recently used goes first), idle clients are dropped after 30 minutes, a request body over 1 MiB is refused, and each client's stored command output is capped at 32 MB instead of the stdio default of 128 MB.
 - Everything in the `ctx_run` model above applies unchanged: the allowlist, no shell, the reduced environment, the path checks.
 
 ## Enforcement hook (optional)
 
-Instructions only work when the model follows them. `examples/claude-code/read-guard.mjs` is a `PreToolUse` hook for Claude Code that denies the built-in `Read` tool on a file estimated above 6,000 tokens (`LEAN_CONTEXT_READ_MAX_TOKENS`) when no `offset`/`limit` is given, and tells the model to use `ctx_outline`, `ctx_symbol`, `ctx_read`, or `Read` with offset and limit. Images, PDFs and notebooks pass. `LEAN_CONTEXT_READ_GUARD=off` disables it.
+Instructions only work when the model follows them. `examples/claude-code/read-guard.mjs` is a `PreToolUse` hook for Claude Code that denies the built-in `Read` tool on a file estimated above 6,000 tokens (`LEAN_CTX_READ_MAX_TOKENS`) when no `offset`/`limit` is given, and tells the model to use `ctx_outline`, `ctx_symbol`, `ctx_read`, or `Read` with offset and limit. Images, PDFs and notebooks pass. `LEAN_CTX_READ_GUARD=off` disables it.
 
 The contract used: the hook gets JSON on stdin with `tool_name`, `tool_input` (`file_path`, `offset`, `limit`) and `cwd`; to deny, it prints `{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":"…"}}` and exits 0; to allow, it prints nothing. The script and this contract are tested here by feeding it JSON (`tests/hook.test.ts`). **Not verified in a live Claude Code session**: that the reason text reaches the model exactly as written, how `$CLAUDE_PROJECT_DIR` expands in the hook command on Windows, and that a ranged `Read` satisfies Claude Code's "read before edit" check (it is expected to). Nothing was installed into any real Claude Code settings.
 
 ## Configuration
 
-`--config FILE`, `LEAN_CONTEXT_CONFIG`, or `<root>/lean-context.config.json` if present. Unknown keys are rejected with the path of the offending key.
+`--config FILE`, `LEAN_CTX_CONFIG`, or `<root>/lean-ctx.config.json` if present. Unknown keys are rejected with the path of the offending key.
 
 | Key | Default | Meaning |
 |---|---|---|

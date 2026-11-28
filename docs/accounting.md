@@ -1,9 +1,9 @@
 # How savings are accounted
 
-Every `ctx_*` call (except `ctx_stats`) records two numbers in the project's index database (`.lean-context/index.db`, table `stats`):
+Every `ctx_*` call (except `ctx_stats`) records two numbers in the project's index database (`.lean-ctx/index.db`, table `stats`):
 
 - **returned**: the estimated tokens of the text the tool actually returned.
-- **baseline**: the estimated tokens an agent *without* lean-context would plausibly have paid for the same information, using the built-in tools of a typical coding agent (Read, Grep, Bash).
+- **baseline**: the estimated tokens an agent *without* lean-ctx would plausibly have paid for the same information, using the built-in tools of a typical coding agent (Read, Grep, Bash).
 
 `ctx_stats` shows both per tool, for the current session and for all sessions of the project. These are **estimates, not billing**: see "Token counting" below.
 
@@ -25,7 +25,7 @@ The rule is to be conservative: when in doubt, the baseline is the cheaper plaus
 | `ctx_expand` | **0**. | The raw output was already counted at `ctx_run` time; every token fetched later is pure cost of the lean path and lowers the net saving. |
 | `ctx_stats` | Not recorded. | |
 
-What is deliberately *not* counted in favour of lean-context: the grep calls a baseline agent makes before reading, re-reads after context compaction, re-running a command because its output was truncated, and the follow-up reads after a wrong file. The benchmark (`docs/benchmark.md`) models some of these explicitly and reports them separately.
+What is deliberately *not* counted in favour of lean-ctx: the grep calls a baseline agent makes before reading, re-reads after context compaction, re-running a command because its output was truncated, and the follow-up reads after a wrong file. The benchmark (`docs/benchmark.md`) models some of these explicitly and reports them separately.
 
 ## Token counting
 

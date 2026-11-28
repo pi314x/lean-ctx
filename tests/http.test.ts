@@ -124,10 +124,10 @@ describe('Streamable HTTP, 2026-07-28 client (stateless)', () => {
     expect(textOf(await client.callTool({ name: 'ctx_search', arguments: { query: 'beta' } }))).toMatch(/src\/b\.ts:\d+-\d+/);
   });
 
-  it('separates clients by the x-lean-context-scope header', async () => {
+  it('separates clients by the x-lean-ctx-scope header', async () => {
     const handle = await httpServer();
-    const alice = await connect(handle, { era: 'modern', headers: { 'x-lean-context-scope': 'alice' } });
-    const bob = await connect(handle, { era: 'modern', headers: { 'x-lean-context-scope': 'bob' } });
+    const alice = await connect(handle, { era: 'modern', headers: { 'x-lean-ctx-scope': 'alice' } });
+    const bob = await connect(handle, { era: 'modern', headers: { 'x-lean-ctx-scope': 'bob' } });
     await alice.callTool(READ);
     expect(textOf(await alice.callTool(READ))).toMatch(/^Unchanged since/);
     expect(textOf(await bob.callTool(READ))).toMatch(/^src\/a\.ts:1-3 of 3/);
@@ -180,7 +180,7 @@ describe('HTTP endpoint', () => {
 describe('the built CLI over HTTP', () => {
   function start(args: string[], env: Record<string, string> = {}): { child: ChildProcess; url: Promise<string>; exit: Promise<{ code: number | null; stderr: string }> } {
     if (!existsSync(SERVER)) throw new Error('dist/index.js is missing: run `npm run build` first (npm test does).');
-    const dir = tempDir('lean-context-http-');
+    const dir = tempDir('lean-ctx-http-');
     const config = join(dir, 'config.json');
     writeFileSync(config, JSON.stringify(CONFIG));
     const child = spawn(process.execPath, [SERVER, ...args, '--root', FIXTURE, '--config', config, '--cache-dir', join(dir, 'cache'), '--no-watch'], {
@@ -203,7 +203,7 @@ describe('the built CLI over HTTP', () => {
   }
 
   it('serves tools over HTTP on a port it picked, with the token it was given', async () => {
-    const { url } = start(['--http', '--port', '0'], { LEAN_CONTEXT_TOKEN: 'cli-token-123' });
+    const { url } = start(['--http', '--port', '0'], { LEAN_CTX_TOKEN: 'cli-token-123' });
     const address = await url;
     expect((await fetch(address, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' })).status).toBe(401);
     const client = new Client({ name: 'cli', version: '0.0.0' }, { versionNegotiation: { mode: 'legacy' } });
@@ -232,10 +232,10 @@ describe('the built CLI over HTTP', () => {
   }, 60_000);
 
   it('refuses to listen beyond loopback without a token', async () => {
-    const { exit } = start(['--http', '--host', '0.0.0.0', '--port', '0'], { LEAN_CONTEXT_TOKEN: '' });
+    const { exit } = start(['--http', '--host', '0.0.0.0', '--port', '0'], { LEAN_CTX_TOKEN: '' });
     const { code, stderr } = await exit;
     expect(code).toBe(1);
-    expect(stderr).toMatch(/refusing to listen on 0\.0\.0\.0 without LEAN_CONTEXT_TOKEN/);
+    expect(stderr).toMatch(/refusing to listen on 0\.0\.0\.0 without LEAN_CTX_TOKEN/);
   }, 60_000);
 
   it('rejects an invalid port', async () => {

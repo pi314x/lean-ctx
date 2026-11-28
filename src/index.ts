@@ -14,24 +14,24 @@ import { NAME, VERSION } from './version.js';
 const HELP = `${NAME} ${VERSION}: ranked snippets, outlines and distilled command output for coding agents, over MCP (stdio or Streamable HTTP).
 
 Usage:
-  lean-context [--root DIR] [--config FILE]   serve over stdio (for hosts that spawn it)
-  lean-context --http [--host H] [--port N]   serve over Streamable HTTP at http://HOST:PORT/mcp
-  lean-context --index [--root DIR]           build or update the index, print a report, exit
+  lean-ctx [--root DIR] [--config FILE]   serve over stdio (for hosts that spawn it)
+  lean-ctx --http [--host H] [--port N]   serve over Streamable HTTP at http://HOST:PORT/mcp
+  lean-ctx --index [--root DIR]           build or update the index, print a report, exit
 
 Options:
-  --root DIR        project root (default: $LEAN_CONTEXT_ROOT, else the current directory)
-  --config FILE     configuration file (default: $LEAN_CONTEXT_CONFIG, else <root>/lean-context.config.json if present)
-  --cache-dir DIR   where the index lives (default: <root>/.lean-context, which ignores itself)
+  --root DIR        project root (default: $LEAN_CTX_ROOT, else the current directory)
+  --config FILE     configuration file (default: $LEAN_CTX_CONFIG, else <root>/lean-ctx.config.json if present)
+  --cache-dir DIR   where the index lives (default: <root>/.lean-ctx, which ignores itself)
   --no-watch        do not watch the tree; re-scan before queries instead
   --http            serve over Streamable HTTP instead of stdio
-  --host HOST       HTTP bind address (default: $LEAN_CONTEXT_HOST, else 127.0.0.1)
-  --port N          HTTP port (default: $LEAN_CONTEXT_PORT, else 3838)
+  --host HOST       HTTP bind address (default: $LEAN_CTX_HOST, else 127.0.0.1)
+  --port N          HTTP port (default: $LEAN_CTX_PORT, else 3838)
   --index           index and exit
   --help            this text
 
 HTTP environment:
-  LEAN_CONTEXT_TOKEN          require "Authorization: Bearer <token>" on every request (required off loopback)
-  LEAN_CONTEXT_ALLOWED_HOSTS  extra host names the endpoint answers to, comma separated (a reverse proxy's name)
+  LEAN_CTX_TOKEN          require "Authorization: Bearer <token>" on every request (required off loopback)
+  LEAN_CTX_ALLOWED_HOSTS  extra host names the endpoint answers to, comma separated (a reverse proxy's name)
 `;
 
 const LOOPBACK = new Set(['127.0.0.1', '::1', '[::1]', 'localhost']);
@@ -58,15 +58,15 @@ function parsePort(text: string): number {
 
 function parseArgs(argv: string[], env: NodeJS.ProcessEnv): Args {
   const args: Args = {
-    root: env.LEAN_CONTEXT_ROOT ?? process.cwd(),
+    root: env.LEAN_CTX_ROOT ?? process.cwd(),
     watch: true,
     index: false,
     help: false,
     http: false,
-    host: env.LEAN_CONTEXT_HOST !== undefined && env.LEAN_CONTEXT_HOST !== '' ? env.LEAN_CONTEXT_HOST : '127.0.0.1',
-    port: env.LEAN_CONTEXT_PORT !== undefined && env.LEAN_CONTEXT_PORT !== '' ? parsePort(env.LEAN_CONTEXT_PORT) : 3838
+    host: env.LEAN_CTX_HOST !== undefined && env.LEAN_CTX_HOST !== '' ? env.LEAN_CTX_HOST : '127.0.0.1',
+    port: env.LEAN_CTX_PORT !== undefined && env.LEAN_CTX_PORT !== '' ? parsePort(env.LEAN_CTX_PORT) : 3838
   };
-  if (env.LEAN_CONTEXT_CONFIG !== undefined && env.LEAN_CONTEXT_CONFIG !== '') args.config = env.LEAN_CONTEXT_CONFIG;
+  if (env.LEAN_CTX_CONFIG !== undefined && env.LEAN_CTX_CONFIG !== '') args.config = env.LEAN_CTX_CONFIG;
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     const value = (): string => {
@@ -117,7 +117,7 @@ async function main(): Promise<number> {
     return 0;
   }
   const root = resolve(args.root);
-  const config = await loadConfig(args.config ?? join(root, 'lean-context.config.json'), args.config !== undefined);
+  const config = await loadConfig(args.config ?? join(root, 'lean-ctx.config.json'), args.config !== undefined);
   const index = new ProjectIndex({
     root,
     ...(args.cacheDir !== undefined && { cacheDir: resolve(args.cacheDir) }),
@@ -139,13 +139,13 @@ async function main(): Promise<number> {
   const ledger = ledgerFromEnv('context', defaultCounter.method);
   let handle: { close(): Promise<void> };
   if (args.http) {
-    const token = process.env.LEAN_CONTEXT_TOKEN !== undefined && process.env.LEAN_CONTEXT_TOKEN !== '' ? process.env.LEAN_CONTEXT_TOKEN : undefined;
+    const token = process.env.LEAN_CTX_TOKEN !== undefined && process.env.LEAN_CTX_TOKEN !== '' ? process.env.LEAN_CTX_TOKEN : undefined;
     if (token === undefined && !LOOPBACK.has(args.host)) {
       throw new Error(
-        `refusing to listen on ${args.host} without LEAN_CONTEXT_TOKEN: the endpoint can run allowed commands and read the project. Set the token, or bind to 127.0.0.1.`
+        `refusing to listen on ${args.host} without LEAN_CTX_TOKEN: the endpoint can run allowed commands and read the project. Set the token, or bind to 127.0.0.1.`
       );
     }
-    const allowedHosts = (process.env.LEAN_CONTEXT_ALLOWED_HOSTS ?? '')
+    const allowedHosts = (process.env.LEAN_CTX_ALLOWED_HOSTS ?? '')
       .split(',')
       .map((name) => name.trim())
       .filter((name) => name !== '');
@@ -161,7 +161,7 @@ async function main(): Promise<number> {
     handle = http;
     stderrLog(`ready on ${http.url}, root ${root}, ${config.run.allow.length} ctx_run rule(s)`);
     if (token === undefined) {
-      stderrLog('warning: no LEAN_CONTEXT_TOKEN set, so any process on this machine that can reach this port can read the project and run allowed commands');
+      stderrLog('warning: no LEAN_CTX_TOKEN set, so any process on this machine that can reach this port can read the project and run allowed commands');
     }
   } else {
     const engine = new Engine(index, config, defaultCounter, ledger);

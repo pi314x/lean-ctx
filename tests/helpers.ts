@@ -23,7 +23,7 @@ afterEach(() => {
   }
 });
 
-export function tempDir(prefix = 'lean-context-test-'): string {
+export function tempDir(prefix = 'lean-ctx-test-'): string {
   const dir = mkdtempSync(join(tmpdir(), prefix));
   cleanups.push(() => rmSync(dir, { recursive: true, force: true }));
   return dir;
@@ -47,7 +47,7 @@ export function engineFor(
   const config = options.config === undefined ? defaultConfig() : parseConfig(options.config);
   const index = new ProjectIndex({
     root,
-    cacheDir: options.cacheDir ?? tempDir('lean-context-cache-'),
+    cacheDir: options.cacheDir ?? tempDir('lean-ctx-cache-'),
     counter: defaultCounter,
     walk: { maxFileBytes: config.index.maxFileBytes, maxFiles: config.index.maxFiles, ignore: config.index.ignore },
     log: silentLog,

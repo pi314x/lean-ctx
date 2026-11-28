@@ -18,7 +18,7 @@ const LIB_FRAME = /node_modules[\\/]|\(node:internal|at node:|<anonymous>|site-p
 
 const P_SUMMARY_CAP = 0.45;
 const P_ERROR = 100;
-const P_CONTEXT = 85;
+const P_CTX = 85;
 const P_WARN = 55;
 const P_TAIL = 50;
 const P_HEAD = 45;
@@ -81,7 +81,7 @@ export function distill(raw: string, command: string, budget: number, counter: T
     }
     if (ERROR.test(line) && !NOT_ERROR.test(line)) {
       priority[i] = P_ERROR;
-      for (let k = Math.max(0, i - CONTEXT_BEFORE); k < i; k += 1) priority[k] = Math.max(priority[k] as number, lines[k]?.trim() === '' ? 0 : P_CONTEXT - 10);
+      for (let k = Math.max(0, i - CONTEXT_BEFORE); k < i; k += 1) priority[k] = Math.max(priority[k] as number, lines[k]?.trim() === '' ? 0 : P_CTX - 10);
       let libFrames = 0;
       for (let k = i + 1; k < n && k <= i + CONTEXT_AFTER; k += 1) {
         const next = lines[k] as string;
@@ -89,7 +89,7 @@ export function distill(raw: string, command: string, budget: number, counter: T
         if (FRAME.test(next) || /^\s{2,}\S/.test(next)) {
           const lib = LIB_FRAME.test(next);
           if (lib) libFrames += 1;
-          priority[k] = Math.max(priority[k] as number, lib ? (libFrames <= 1 ? P_CONTEXT - 20 : P_LIB) : P_CONTEXT);
+          priority[k] = Math.max(priority[k] as number, lib ? (libFrames <= 1 ? P_CTX - 20 : P_LIB) : P_CTX);
         } else break;
       }
     } else if (WARN.test(line)) {
@@ -109,9 +109,9 @@ export function distill(raw: string, command: string, budget: number, counter: T
     const line = lines[i] as string;
     const p = priority[i] as number;
     if (line.trim() === '') continue;
-    const key = p >= P_CONTEXT - 20 ? `x:${exactKey(line)}` : `t:${lineTemplate(line)}`;
+    const key = p >= P_CTX - 20 ? `x:${exactKey(line)}` : `t:${lineTemplate(line)}`;
     const first = firstByKey.get(key);
-    if (first !== undefined && !(p >= P_CONTEXT && FRAME.test(line) && !LIB_FRAME.test(line))) {
+    if (first !== undefined && !(p >= P_CTX && FRAME.test(line) && !LIB_FRAME.test(line))) {
       first.count += 1;
       first.priority = Math.max(first.priority, Math.min(p, P_WARN));
       continue;

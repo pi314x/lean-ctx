@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "lean-context": {
+    "lean-ctx": {
       "command": "node",
-      "args": ["/path/to/lean-context/dist/index.js", "--root", "."]
+      "args": ["/path/to/lean-ctx/dist/index.js", "--root", "."]
     }
   }
 }

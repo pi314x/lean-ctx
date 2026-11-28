@@ -52,7 +52,7 @@ const ROWS: { counter: CounterName; models: string; basis: string }[] = [
 ];
 
 function run(counter: CounterName): Report {
-  const dir = mkdtempSync(join(tmpdir(), 'lean-context-models-'));
+  const dir = mkdtempSync(join(tmpdir(), 'lean-ctx-models-'));
   const json = join(dir, 'report.json');
   try {
     // The exit code reports the acceptance bars, which can differ per counter; the JSON is what matters here.
@@ -81,7 +81,7 @@ out.push(
 out.push('');
 out.push(`**Finding the answer** (${nav.tasks} tasks; tokens summed over all tasks; the median is per task):`);
 out.push('');
-out.push('| Model | Counted as | Baseline | Baseline tokens | lean-context tokens | Saved (total) | Median per task |');
+out.push('| Model | Counted as | Baseline | Baseline tokens | lean-ctx tokens | Saved (total) | Median per task |');
 out.push('|---|---|---|---:|---:|---:|---:|');
 for (const row of ROWS) {
   const s = get(row.counter).navigation.summary;
